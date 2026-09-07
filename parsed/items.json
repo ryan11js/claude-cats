@@ -1,0 +1,229 @@
+{
+ "items": {
+  "30": {
+   "name": "PurpleSeed",
+   "votes": 28,
+   "total": 28,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "31": {
+   "name": "RedSeed",
+   "votes": 29,
+   "total": 29,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "32": {
+   "name": "BlueSeed",
+   "votes": 26,
+   "total": 26,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "33": {
+   "name": "GreenSeed",
+   "votes": 22,
+   "total": 22,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "34": {
+   "name": "YellowSeed",
+   "votes": 27,
+   "total": 27,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "35": {
+   "name": "PurpleFruit",
+   "votes": 104,
+   "total": 104,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "36": {
+   "name": "RedFruit",
+   "votes": 105,
+   "total": 107,
+   "agreement": 0.9813,
+   "alternatives": {
+    "GreenFruit": 1,
+    "AkuFruit": 1
+   }
+  },
+  "37": {
+   "name": "BlueFruit",
+   "votes": 112,
+   "total": 113,
+   "agreement": 0.9912,
+   "alternatives": {
+    "GreenFruit": 1
+   }
+  },
+  "38": {
+   "name": "GreenFruit",
+   "votes": 109,
+   "total": 111,
+   "agreement": 0.982,
+   "alternatives": {
+    "RedFruit": 1,
+    "BlueFruit": 1
+   }
+  },
+  "39": {
+   "name": "YellowFruit",
+   "votes": 106,
+   "total": 106,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "40": {
+   "name": "EpicFruit",
+   "votes": 146,
+   "total": 146,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "41": {
+   "name": "ElderSeed",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "42": {
+   "name": "ElderFruit",
+   "votes": 15,
+   "total": 15,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "43": {
+   "name": "EpicSeed",
+   "votes": 37,
+   "total": 37,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "44": {
+   "name": "GoldFruit",
+   "votes": 8,
+   "total": 8,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "160": {
+   "name": "AkuSeed",
+   "votes": 4,
+   "total": 4,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "161": {
+   "name": "AkuFruit",
+   "votes": 24,
+   "total": 25,
+   "agreement": 0.96,
+   "alternatives": {
+    "RedFruit": 1
+   }
+  },
+  "164": {
+   "name": "GoldSeed",
+   "votes": 9,
+   "total": 9,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "167": {
+   "name": "PurpleStone",
+   "votes": 28,
+   "total": 28,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "168": {
+   "name": "RedStone",
+   "votes": 28,
+   "total": 28,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "169": {
+   "name": "BlueStone",
+   "votes": 21,
+   "total": 21,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "170": {
+   "name": "GreenStone",
+   "votes": 20,
+   "total": 20,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "171": {
+   "name": "YellowStone",
+   "votes": 21,
+   "total": 21,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "179": {
+   "name": "PurpleGem",
+   "votes": 12,
+   "total": 12,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "180": {
+   "name": "RedGem",
+   "votes": 14,
+   "total": 14,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "181": {
+   "name": "BlueGem",
+   "votes": 10,
+   "total": 10,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "182": {
+   "name": "GreenGem",
+   "votes": 10,
+   "total": 10,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "183": {
+   "name": "YellowGem",
+   "votes": 7,
+   "total": 7,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "184": {
+   "name": "EpicStone",
+   "votes": 6,
+   "total": 6,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "0": {
+   "name": "XP",
+   "votes": 304,
+   "total": 304,
+   "agreement": 1.0,
+   "alternatives": null
+  }
+ },
+ "aligned_blocks": 304,
+ "skipped_blocks": 2,
+ "low_confidence": [
+  "161"
+ ]
+}

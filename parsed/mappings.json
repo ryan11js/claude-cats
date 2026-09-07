@@ -1,0 +1,622 @@
+{
+ "mapping": {
+  "trait:8": {
+   "name": "target:Traitless",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 204,
+   "wiki_rows": 204,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:7": {
+   "name": "target:Relic",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 207,
+   "wiki_rows": 207,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:6": {
+   "name": "target:Zombie",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 342,
+   "wiki_rows": 342,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:5": {
+   "name": "target:Alien",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 439,
+   "wiki_rows": 439,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:4": {
+   "name": "target:Angel",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 420,
+   "wiki_rows": 420,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:3": {
+   "name": "target:Metal",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 179,
+   "wiki_rows": 179,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:2": {
+   "name": "target:Dark",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 448,
+   "wiki_rows": 448,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:11": {
+   "name": "target:Aku",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 256,
+   "wiki_rows": 256,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:1": {
+   "name": "target:Floating",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 399,
+   "wiki_rows": 399,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "trait:0": {
+   "name": "target:Red",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 500,
+   "wiki_rows": 500,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:0": {
+   "name": "ability:Immune to Waves",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 149,
+   "wiki_rows": 149,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:9": {
+   "name": "ability:Savage Blow",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 53,
+   "wiki_rows": 53,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:8": {
+   "name": "ability:Shield Piercing",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 44,
+   "wiki_rows": 44,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:7": {
+   "name": "ability:Barrier Breaker",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 84,
+   "wiki_rows": 84,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:6": {
+   "name": "ability:Soulstrike",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 9,
+   "wiki_rows": 9,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:5": {
+   "name": "ability:Zombie Killer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 216,
+   "wiki_rows": 216,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:45": {
+   "name": "ability:Explosion",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 25,
+   "wiki_rows": 25,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:44": {
+   "name": "ability:Metal Killer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 10,
+   "wiki_rows": 10,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:43": {
+   "name": "ability:Conjure",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 38,
+   "wiki_rows": 38,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:42": {
+   "name": "ability:Sage Slayer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 31,
+   "wiki_rows": 31,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:40": {
+   "name": "ability:Counter-Surge",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 5,
+   "wiki_rows": 5,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:4": {
+   "name": "ability:Critical",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 114,
+   "wiki_rows": 114,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:37": {
+   "name": "ability:Kamikaze",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 10,
+   "wiki_rows": 10,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:33": {
+   "name": "ability:Curse",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 42,
+   "wiki_rows": 42,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:32": {
+   "name": "ability:Dodge Attack",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 56,
+   "wiki_rows": 56,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:30": {
+   "name": "ability:Knockback",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 273,
+   "wiki_rows": 273,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:3": {
+   "name": "ability:Base Destroyer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 1,
+   "wiki_rows": 1,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:29": {
+   "name": "ability:Insane Damage",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 37,
+   "wiki_rows": 37,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:28": {
+   "name": "ability:Massive Damage",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 309,
+   "wiki_rows": 309,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:27": {
+   "name": "ability:Insanely Tough",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 15,
+   "wiki_rows": 15,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:26": {
+   "name": "ability:Resistant",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 265,
+   "wiki_rows": 265,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:25": {
+   "name": "ability:Strong Against",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 306,
+   "wiki_rows": 306,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:24": {
+   "name": "ability:Attacks Only",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 27,
+   "wiki_rows": 27,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:23": {
+   "name": "ability:Slow",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 275,
+   "wiki_rows": 275,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:22": {
+   "name": "ability:Freeze",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 229,
+   "wiki_rows": 229,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:21": {
+   "name": "ability:Weaken",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 194,
+   "wiki_rows": 194,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:20": {
+   "name": "ability:EVA Angel Killer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 34,
+   "wiki_rows": 34,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:2": {
+   "name": "ability:Survive",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 57,
+   "wiki_rows": 57,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:19": {
+   "name": "ability:Witch Killer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 21,
+   "wiki_rows": 21,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:18": {
+   "name": "ability:Behemoth Slayer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 45,
+   "wiki_rows": 45,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:17": {
+   "name": "ability:Colossus Slayer",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 57,
+   "wiki_rows": 57,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:16": {
+   "name": "ability:Wave Shield",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 17,
+   "wiki_rows": 17,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:15": {
+   "name": "ability:Surge Attacks",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 49,
+   "wiki_rows": 49,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:14": {
+   "name": "ability:Mini-Surge",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 11,
+   "wiki_rows": 11,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:13": {
+   "name": "ability:Wave Attack",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 68,
+   "wiki_rows": 68,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:12": {
+   "name": "ability:Mini-Wave",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 38,
+   "wiki_rows": 38,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:11": {
+   "name": "ability:Metal",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 5,
+   "wiki_rows": 5,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:10": {
+   "name": "ability:Money Up",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 40,
+   "wiki_rows": 40,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ability:1": {
+   "name": "ability:Strengthen",
+   "containment": 1.0,
+   "jaccard": 1.0,
+   "bcinfo_rows": 63,
+   "wiki_rows": 63,
+   "bcinfo_only": 0,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ld:long": {
+   "name": "ability:Long Distance",
+   "containment": 1.0,
+   "jaccard": 0.7153,
+   "bcinfo_rows": 196,
+   "wiki_rows": 274,
+   "bcinfo_only": 0,
+   "wiki_only": 78,
+   "confident": true
+  },
+  "immune:3": {
+   "name": "ability:Immune to Knockback",
+   "containment": 1.0,
+   "jaccard": 0.6957,
+   "bcinfo_rows": 115,
+   "wiki_rows": 80,
+   "bcinfo_only": 35,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:9": {
+   "name": "ability:Immune to Boss Shockwave",
+   "containment": 1.0,
+   "jaccard": 0.6667,
+   "bcinfo_rows": 3,
+   "wiki_rows": 2,
+   "bcinfo_only": 1,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "ld:omni": {
+   "name": "ability:Omni Strike",
+   "containment": 1.0,
+   "jaccard": 0.5818,
+   "bcinfo_rows": 64,
+   "wiki_rows": 110,
+   "bcinfo_only": 0,
+   "wiki_only": 46,
+   "confident": true
+  },
+  "immune:1": {
+   "name": "ability:Immune to Freeze",
+   "containment": 1.0,
+   "jaccard": 0.5255,
+   "bcinfo_rows": 137,
+   "wiki_rows": 72,
+   "bcinfo_only": 65,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:2": {
+   "name": "ability:Immune to Slow",
+   "containment": 1.0,
+   "jaccard": 0.4815,
+   "bcinfo_rows": 162,
+   "wiki_rows": 78,
+   "bcinfo_only": 84,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:7": {
+   "name": "ability:Immune to Curse",
+   "containment": 1.0,
+   "jaccard": 0.4655,
+   "bcinfo_rows": 116,
+   "wiki_rows": 54,
+   "bcinfo_only": 62,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:6": {
+   "name": "ability:Immune to Warp",
+   "containment": 1.0,
+   "jaccard": 0.4634,
+   "bcinfo_rows": 123,
+   "wiki_rows": 57,
+   "bcinfo_only": 66,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:4": {
+   "name": "ability:Immune to Surge",
+   "containment": 1.0,
+   "jaccard": 0.4082,
+   "bcinfo_rows": 98,
+   "wiki_rows": 40,
+   "bcinfo_only": 58,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:8": {
+   "name": "ability:Immune to Toxic",
+   "containment": 1.0,
+   "jaccard": 0.3864,
+   "bcinfo_rows": 44,
+   "wiki_rows": 17,
+   "bcinfo_only": 27,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:5": {
+   "name": "ability:Immune to Weaken",
+   "containment": 1.0,
+   "jaccard": 0.3103,
+   "bcinfo_rows": 116,
+   "wiki_rows": 36,
+   "bcinfo_only": 80,
+   "wiki_only": 0,
+   "confident": true
+  },
+  "immune:10": {
+   "name": "ability:Immune to Explosions",
+   "containment": 1.0,
+   "jaccard": 0.1765,
+   "bcinfo_rows": 17,
+   "wiki_rows": 3,
+   "bcinfo_only": 14,
+   "wiki_only": 0,
+   "confident": true
+  }
+ },
+ "rows_compared": 2140,
+ "unmatched_bcinfo_features": [
+  "ld:any"
+ ],
+ "unmatched_wiki_labels": [
+  "ability:Multi-Hit"
+ ],
+ "note": "Derived by aligning battlecatsinfo numeric codes with Miraheze English text across every (unit, form) row present in both. jaccard=1.0 means the two independently maintained sources agree exactly."
+}

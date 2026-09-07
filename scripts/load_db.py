@@ -1,0 +1,328 @@
+"""Build db/bc.sqlite from everything in parsed/.
+
+Numbers come from battlecatsinfo, prose from the two wikis, names for talents and
+items from the derived mapping files. The DB is built into a temporary file and
+only swapped into place at the end, so a failed run never leaves a half-loaded
+database behind.
+
+Usage:
+    python scripts/load_db.py
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sqlite3
+from pathlib import Path
+
+from common import DB, PARSED, load_all_manifests, log, read_json
+
+SCHEMA = Path(__file__).parent / "schema.sql"
+FORM_IDX = {"normal": 0, "evolved": 1, "true": 2, "ultra": 3}
+
+METRICS = [
+    ("dps", "30 * sum(attack_power) / attack_frequency_frames",
+     "Damage per second at level 1. Ported from battlecatsinfo unit.mjs.",
+     "game-accurate"),
+    ("dps_at_max", "dps * level_multiplier(max_base + max_plus)",
+     "DPS at the unit's maximum level, the state XSkull rates units in.",
+     "game-accurate"),
+    ("level_multiplier", "0.8 + sum over 10-level bands of min(lv-n,10)*curve/100",
+     "Stat multiplier at max level. Ported from battlecatsinfo getLevelMulti.",
+     "game-accurate"),
+    ("bulk", "hp_at_max / knockbacks",
+     "XSkull's definition: total HP divided by total knockback count.",
+     "game-accurate"),
+    ("dps_per_1k_cost", "dps_at_max / cost * 1000",
+     "Damage output bought per 1000 money. FIRST DRAFT - needs your review.",
+     "heuristic-needs-review"),
+    ("dps_x_range", "dps_at_max * range",
+     "Proxy for area denial: damage weighted by how far out it applies. "
+     "FIRST DRAFT - needs your review.",
+     "heuristic-needs-review"),
+    ("bulk_per_1k_cost", "bulk / cost * 1000",
+     "Survivability bought per 1000 money. FIRST DRAFT - needs your review.",
+     "heuristic-needs-review"),
+    ("cost_per_second", "cost / recharge_seconds",
+     "Money drain to keep this unit permanently on the field. "
+     "FIRST DRAFT - needs your review.",
+     "heuristic-needs-review"),
+    ("burst", "attack_at_max",
+     "Damage landed in one full attack cycle at max level.",
+     "game-accurate"),
+    ("dpv", "dps_at_max / recharge_seconds",
+     "Damage per second per second of recharge - rewards fast-cycling units. "
+     "FIRST DRAFT - needs your review.",
+     "heuristic-needs-review"),
+]
+
+
+def safe_div(a, b):
+    try:
+        return round(a / b, 4) if a is not None and b else None
+    except (TypeError, ZeroDivisionError):
+        return None
+
+
+def main() -> None:
+    units = json.loads((PARSED / "units.json").read_text(encoding="utf-8"))
+    wiki = json.loads((PARSED / "wiki_units.json").read_text(encoding="utf-8"))
+    talent_names = (read_json(PARSED / "talents.json", {}) or {}).get("talents", {})
+    manifest = load_all_manifests()
+
+    DB.mkdir(parents=True, exist_ok=True)
+    final = DB / "bc.sqlite"
+    tmp = DB / "bc.sqlite.building"
+    if tmp.exists():
+        tmp.unlink()
+
+    con = sqlite3.connect(tmp)
+    con.executescript(SCHEMA.read_text(encoding="utf-8"))
+    cur = con.cursor()
+
+    cur.executemany("INSERT INTO metric_doc VALUES (?,?,?,?)", METRICS)
+
+    # --- units and forms -------------------------------------------------
+    wiki_by_id = {int(k): v for k, v in wiki.items()}
+    n_forms = 0
+    for uid_s, u in units.items():
+        uid = int(uid_s)
+        w = wiki_by_id.get(uid, {})
+        tals = u.get("talents") or []
+        cur.execute(
+            "INSERT INTO unit VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                uid,
+                u.get("name_en"),
+                u.get("name_fandom"),
+                w.get("wiki_title"),
+                w.get("url"),
+                u.get("rarity"),
+                u.get("rarity_idx"),
+                u.get("form_count"),
+                u.get("max_base_level"),
+                u.get("max_plus_level"),
+                u.get("max_total_level"),
+                u.get("orb_count"),
+                1 if u.get("is_limited") else 0,
+                u.get("version_added"),
+                u.get("xp_to_max_base"),
+                1 if "true" in u.get("forms", {}) else 0,
+                1 if "ultra" in u.get("forms", {}) else 0,
+                1 if tals else 0,
+                1 if any(t["kind"] == "ultra_talent" for t in tals) else 0,
+            ),
+        )
+
+        for form, f in u.get("forms", {}).items():
+            n_forms += 1
+            hp_max = f.get("hp_at_max") or f.get("hp")
+            dps_max = f.get("dps_at_max") or f.get("dps")
+            kb = f.get("knockbacks") or 0
+            cost = f.get("cost") or 0
+            bulk = safe_div(hp_max, kb)
+            ld = f.get("long_distance") or {}
+            row = {
+                "unit_id": uid,
+                "form": form,
+                "form_idx": FORM_IDX.get(form, 9),
+                "form_name": f.get("name_en"),
+                "hp": f.get("hp"),
+                "attack_power": f.get("attack_power"),
+                "attack_hits": len(f.get("attack_power_hits") or []),
+                "attack_frequency_f": f.get("attack_frequency_f"),
+                "attack_frequency_s": f.get("attack_frequency_s"),
+                "foreswing_f": f.get("foreswing_f"),
+                "backswing_f": f.get("backswing_f"),
+                "range": f.get("range"),
+                "speed": f.get("speed"),
+                "knockbacks": kb,
+                "cost": cost,
+                "recharge_f": f.get("recharge_f"),
+                "recharge_s": f.get("recharge_s"),
+                "attack_type": f.get("attack_type"),
+                "ld_start": ld.get("start"),
+                "ld_range": ld.get("range"),
+                "level_multiplier": f.get("level_multiplier_at_max"),
+                "hp_at_max": hp_max,
+                "attack_at_max": f.get("attack_power_at_max"),
+                "dps": f.get("dps"),
+                "dps_at_max": dps_max,
+                "dps_per_1k_cost": safe_div(dps_max * 1000 if dps_max else None, cost),
+                "dps_x_range": (
+                    round(dps_max * f["range"], 2) if dps_max and f.get("range") else None
+                ),
+                "bulk": bulk,
+                "bulk_per_1k_cost": safe_div(bulk * 1000 if bulk else None, cost),
+                "cost_per_second": safe_div(cost, f.get("recharge_s")),
+                "burst": f.get("attack_power_at_max"),
+                "dpv": safe_div(dps_max, f.get("recharge_s")),
+            }
+            cur.execute(
+                f"INSERT INTO unit_form ({','.join(row)}) "
+                f"VALUES ({','.join(':' + k for k in row)})",
+                row,
+            )
+            for t in f.get("traits") or []:
+                cur.execute("INSERT OR IGNORE INTO unit_form_trait VALUES (?,?,?)", (uid, form, t))
+            for a in f.get("abilities") or []:
+                cur.execute(
+                    "INSERT OR IGNORE INTO unit_form_ability VALUES (?,?,?,?)",
+                    (uid, form, a, json.dumps(f.get("ability_params") or {})),
+                )
+            for im in f.get("immunities") or []:
+                cur.execute(
+                    "INSERT OR IGNORE INTO unit_form_immunity VALUES (?,?,?)", (uid, form, im)
+                )
+
+        for t in tals:
+            info = talent_names.get(str(t["type_id"]), {})
+            cur.execute(
+                "INSERT OR REPLACE INTO talent VALUES (?,?,?,?,?,?,?,?)",
+                (
+                    uid, t["slot"], t["type_id"],
+                    info.get("name") or t.get("name_en") or t.get("name_zh"),
+                    info.get("source"),
+                    t["kind"], t["max_level"], t["np_cost_total"],
+                ),
+            )
+
+        for to_form in ("true", "ultra"):
+            ev = (u.get("evolution") or {}).get(to_form) or {}
+            if not ev.get("xp") and not ev.get("materials"):
+                continue
+            cur.execute("INSERT OR REPLACE INTO evolution VALUES (?,?,?)",
+                        (uid, to_form, ev.get("xp")))
+            for m in ev.get("materials") or []:
+                cur.execute(
+                    "INSERT OR REPLACE INTO evolution_material VALUES (?,?,?,?,?)",
+                    (uid, to_form, m["item_id"], m["name"], m["qty"]),
+                )
+
+    log(f"[db] {len(units)} units, {n_forms} forms")
+
+    # --- XSkull ratings ---------------------------------------------------
+    ratings = read_json(PARSED / "ratings_resolved.json", {}) or {}
+    n_rat = n_chg = 0
+    for r in ratings.get("ratings") or []:
+        try:
+            cur.execute(
+                "INSERT OR IGNORE INTO rating "
+                "(unit_id, display_name, variant, variant_label, scope, banner_slug,"
+                " tier, tier_rank, resolved_by, source_url) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                (
+                    r.get("unit_id"), r["display_name"], r["variant"], r.get("variant_label"),
+                    r.get("scope") or "banner", r.get("banner_slug"), r["tier"], r["tier_rank"],
+                    r.get("resolved_by"),
+                    f"https://www.battlecatstierlist.com{r.get('banner_slug') or ''}",
+                ),
+            )
+            n_rat += cur.rowcount
+        except sqlite3.IntegrityError:
+            pass
+    for c in ratings.get("changes") or []:
+        direction = None
+        if c.get("from_rank") and c.get("to_rank"):
+            direction = "up" if c["to_rank"] < c["from_rank"] else "down"
+        cur.execute(
+            "INSERT INTO rating_change "
+            "(unit_id, display_name, variant, changed_on, from_tier, to_tier,"
+            " from_rank, to_rank, direction, reasoning) VALUES (?,?,?,?,?,?,?,?,?,?)",
+            (
+                c.get("unit_id"), c["display_name"], c.get("variant"), c["changed_on"],
+                c.get("from_tier"), c.get("to_tier"), c.get("from_rank"), c.get("to_rank"),
+                direction, c.get("reasoning"),
+            ),
+        )
+        n_chg += 1
+    log(f"[db] {n_rat} ratings, {n_chg} rating changes")
+
+    # --- prose corpus ----------------------------------------------------
+    doc_id = 0
+    for uid_s, w in wiki.items():
+        uid = int(uid_s)
+        for section, body in (w.get("prose") or {}).items():
+            if not body or len(body) < 20:
+                continue
+            doc_id += 1
+            cur.execute(
+                "INSERT INTO doc VALUES (?,?,?,?,?,?,?,?)",
+                (doc_id, "miraheze", uid, w.get("wiki_title"), section,
+                 w.get("url"), "CC BY-SA 4.0", body),
+            )
+    n_wiki_docs = doc_id
+
+    # XSkull's per-unit overviews and his methodology pages.
+    for card in ratings.get("cards") or []:
+        if not (card.get("description") or "").strip():
+            continue
+        doc_id += 1
+        cur.execute(
+            "INSERT INTO doc VALUES (?,?,?,?,?,?,?,?)",
+            (doc_id, "xskull", card.get("unit_id"), card["display_name"], "unit_overview",
+             f"https://www.battlecatstierlist.com{card.get('slug') or ''}",
+             "(c) XSkull - stored locally, not for redistribution", card["description"]),
+        )
+    n_cards = doc_id - n_wiki_docs
+
+    for d in read_json(PARSED / "tierlist_docs.json", []) or []:
+        if not (d.get("body") or "").strip():
+            continue
+        doc_id += 1
+        cur.execute(
+            "INSERT INTO doc VALUES (?,?,?,?,?,?,?,?)",
+            (doc_id, "xskull", None, d["title"], d["section"], d["url"],
+             "(c) XSkull - stored locally, not for redistribution", d["body"]),
+        )
+    n_xskull = doc_id - n_wiki_docs
+    log(f"[db] {n_wiki_docs} Miraheze prose sections, {n_cards} XSkull unit overviews, "
+        f"{n_xskull - n_cards} XSkull pages")
+
+    # Fandom stage guides - the 4-crown SoL/UL strategy content Miraheze lacks.
+    for g in read_json(PARSED / "fandom_guides.json", []) or []:
+        doc_id += 1
+        cur.execute(
+            "INSERT INTO doc VALUES (?,?,?,?,?,?,?,?)",
+            (doc_id, "fandom", None, g["title"], g["section"], g.get("url"),
+             "CC BY-SA", g["body"]),
+        )
+    log(f"[db] {doc_id - n_wiki_docs - n_xskull} Fandom stage guides")
+
+    cur.execute(
+        "INSERT INTO doc_fts(rowid, title, section, body) "
+        "SELECT doc_id, title, section, body FROM doc"
+    )
+
+    cfg = (manifest.get("bcinfo") or {}).get("config") or {}
+    meta = {
+        "built_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
+        "game_version_jp": cfg.get("japan"),
+        "game_version_tw": cfg.get("taiwan"),
+        "bcinfo_db_ver": str(cfg.get("db_ver")),
+        "bcinfo_commit": (manifest.get("bcinfo") or {}).get("commit"),
+        "tierlist_game_version": (manifest.get("tierlist") or {}).get("_game_version"),
+        "miraheze_articles": str(len(manifest.get("miraheze") or {})),
+        "fandom_articles": str(len(manifest.get("fandom") or {})),
+        "units": str(len(units)),
+        "unit_forms": str(n_forms),
+    }
+    cur.executemany("INSERT OR REPLACE INTO meta VALUES (?,?)",
+                    [(k, str(v)) for k, v in meta.items()])
+
+    con.commit()
+    cur.execute("ANALYZE")
+    con.commit()
+    con.close()
+
+    if final.exists():
+        final.unlink()
+    os.replace(tmp, final)
+    size = final.stat().st_size / 1e6
+    log(f"[db] wrote {final} ({size:.1f} MB)")
+    for k, v in meta.items():
+        log(f"      {k} = {v}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,85 @@
+---
+name: battle-cats
+description: Answer questions about The Battle Cats (units, stats, tier placements, counters, stage strategy, and whether an Ultra Form / True Form / Talent / Ultra Talent is worth buying) by querying the local database instead of recalling. Use whenever the conversation mentions Battle Cats units, ubers, catfruit, behemoth stones, talents, NP, tier lists, XSkull, gacha banners, or specific stages such as SoL, UL, ZL or Behemoth Culling.
+---
+
+# Battle Cats: query, do not recall
+
+Both Battle Cats wikis block AI crawlers, so training data on this game is stale on unit
+categories, tier placements and anything added recently. Query `db/bc.sqlite`. If the
+database cannot answer, say so instead of filling the gap from memory.
+
+`CLAUDE.md` in the project root has the full schema notes and the source table.
+
+```powershell
+.venv\Scripts\python.exe scripts\query.py "SELECT ..."
+.venv\Scripts\python.exe scripts\query.py --schema
+```
+
+## Things that will produce a wrong answer if you miss them
+
+`tier_rank` runs 1 (SSS) to 23 (F-). Lower is better. Order by `tier_rank`, not by the
+`tier` text.
+
+A unit has one rating per form state, not one rating. `variant` is
+`base | true | ultra | ultra_talent`. It also has one per `scope`, `cumulative` and
+`banner`. Filter `scope` or everything double-counts.
+
+XSkull rates units at max level with everything unlocked and says so explicitly:
+"Investment is NOT accounted for when ranking and evaluating units". His tiers are
+ceilings. Whether reaching that ceiling is worth it needs his tier delta joined to real
+costs and to what the user owns.
+
+Timings are frames at 30 fps unless the column name ends in `_s`.
+
+`dps_per_1k_cost`, `dps_x_range`, `bulk_per_1k_cost`, `cost_per_second` and `dpv` are
+unreviewed guesses. Check `metric_doc.status` and flag it if an answer rests on one.
+
+The wiki under-reports immunities. battlecatsinfo is authoritative for those.
+
+## Investment questions
+
+```sql
+SELECT d.name_en, d.base_tier, d.variant_tier, d.tiers_gained,
+       (SELECT group_concat(qty || 'x ' || item_name, ', ')
+          FROM evolution_material m
+         WHERE m.unit_id = d.unit_id AND m.to_form = 'ultra') AS cost
+FROM investment_delta d
+WHERE d.to_variant = 'ultra' AND d.scope = 'cumulative'
+ORDER BY d.tiers_gained DESC;
+```
+
+Then narrow to what the user has. Read `user/inventory.yaml`, restrict to units with
+`owned: true`, and note that `level` may be `implied` rather than stated. If the file is
+empty, answer generally and say that it is general, pointing at
+`python tools/inventory/serve.py`.
+
+A unit the user owns with an unclaimed Ultra Form and a large `tiers_gained` is the shape
+of a good recommendation. So is a cheap `evolution_material` list.
+
+## Strategy text
+
+Stats describe what a unit does. The prose says whether it matters.
+
+```sql
+SELECT d.source, d.title, d.section,
+       snippet(doc_fts, 2, '[', ']', ' ... ', 25) AS excerpt
+FROM doc_fts JOIN doc d ON d.doc_id = doc_fts.rowid
+WHERE doc_fts MATCH 'behemoth AND counter'
+LIMIT 10;
+```
+
+`source` is `miraheze` for unit write-ups, `fandom` for stage guides including 4-crown
+SoL and UL, `xskull` for per-unit verdicts and the methodology pages.
+
+For "has this changed recently", query `rating_change`, which holds dated tier moves with
+the reasoning XSkull wrote for each.
+
+## Precedence
+
+`user/corrections.md` and `user/aliases.yaml` outrank everything. Then battlecatsinfo for
+numbers, Miraheze and Fandom for prose, XSkull for judgement.
+
+Cite `unit_id` and the source URL. Name the source. If a unit's ratings are unresolved,
+listed in `user/unresolved_units.md`, say so rather than guessing which unit was meant.
+Mention the game version from `SELECT * FROM meta` when staleness could affect the answer.

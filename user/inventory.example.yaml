@@ -1,0 +1,28 @@
+# Example inventory. Copy to inventory.yaml, or just run:
+#     python tools/inventory/serve.py
+#
+# Flags: owned, true_form, ultra_form, talents, ultra_talents, boosted.
+# Units you do not own are simply absent from the file.
+#
+# level_source: implied  = derived from the flags, using the convention
+#                          owned -> 30, boosted -> 50, ultra_form -> 60
+#                          (highest applicable wins)
+# level_source: explicit = a level typed in by hand; always wins.
+#
+# "boosted" means invested relative to what the unit can actually receive, not a
+# fixed level. See user/corrections.md for the full definition.
+units:
+  137:
+    name: Kasa Jizo
+    owned: true
+    ultra_form: true
+    talents: true
+    boosted: true
+    level: 60
+    level_source: implied
+  75:
+    name: Windy
+    owned: true
+    true_form: true
+    level: 45
+    level_source: explicit

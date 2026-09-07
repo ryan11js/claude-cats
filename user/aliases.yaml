@@ -1,0 +1,44 @@
+# Your rulings on unit names XSkull writes differently from the wiki.
+# Map his name -> the exact Miraheze page title (or a numeric unit ID).
+# These override everything the pipeline derives.
+# See user/unresolved_units.md for anything still outstanding.
+
+aliases:
+  "Angel Twinstars": "Snow Angel Twinstars (Uber Rare Cat)"
+  "Bride Chronos": "Chronos the Bride (Uber Rare Cat)"
+  "Convoys": "Mighty Sphinx Korps (Uber Rare Cat)"
+  "Crawfish": "Ancient Egg: N208 (Special Cat)"          # Combat Crawfish Cat is its true form
+  "Dancer Izu": "Iz the Dancer (Uber Rare Cat)"
+  "Diabolosa": "Mighty Deth-Troy-R (Uber Rare Cat)"      # Siege Walker / Obliterator Diabolosa
+  "Envanz": "Mighty Carrowsell (Uber Rare Cat)"          # Extraterrestrial Envanz
+  "Gunhauzer": "Mighty Morta-Loncha (Uber Rare Cat)"     # Grandiose Gunhauzer is form 1
+  "Heaven": "Doktor Heaven (Legend Rare Cat)"
+  "Jungle Tomoe": "Jungle Gourmet Tomoe (Uber Rare Cat)"
+  "Li'l Valk": "Li'l Valkyrie (Uber Rare Cat)"
+  "Li'l Valk Dark": "Li'l Valkyrie Dark (Uber Rare Cat)"
+  "Massmune": "Date Masamune (Uber Rare Cat)"
+  "Momoco": "Wonder MOMOCO (Legend Rare Cat)"
+  "Morta Launcher": "Mighty Morta-Loncha (Uber Rare Cat)"
+  "Muu": "Mighty Kristul Muu (Legend Rare Cat)"          # Doom Engine Pandora
+  "Newton": "Master of Logic Newtone (Special Cat)"
+  "Nyanko-Oh": "Giga-Nyan Rex (Uber Rare Cat)"
+  "Nypmh": "Nymph Cat (Super Rare Cat)"                  # his typo; true form Fiend Cat
+  "Ritual Kasli": "Kasli the Scourge (Uber Rare Cat)"    # Ritual Saint Kasli is form 1
+  "Rockstar Koneko": "Koneko (Uber Rare Cat)"            # Superstar Koneko
+  "Siege Engine": "Mighty Kat-A-Pult (Uber Rare Cat)"    # CAT-6 Siege Engine is form 1
+  "Sweet Mekako": "Sweet Love Mekako (Uber Rare Cat)"
+  "Talented Filibuster": "Filibuster Cat X (Special Cat)"  # Metafilibuster, mythic
+  "Talented Valkyrie": "Valkyrie Cat (Special Cat)"        # Holy Valkyrie Cat, mythic
+  "Tengu": "Cat Tengu (Uber Rare Cat)"
+  "Urs": "Urs & Fenrir (Special Cat)"
+
+# Same name, different unit depending on which page it appears on.
+# A global alias would be wrong for one of the two, so these are page-scoped.
+page_aliases:
+  "/tier-lists/non-uber-tier-lists/gacha-rares":
+    # On a Rare-gacha page "Archer" cannot be the Uber from the Fate collab.
+    "Archer": "Archer Cat (Rare Cat)"
+  "/tier-lists/non-uber-tier-lists/mythic-cats":
+    # The Mythic Musashi, not Musashi Miyamoto (Legend Rare), who is rated
+    # separately on the legend-rares and sengoku-wargods pages.
+    "Musashi": "Miyamoku Musashi (Special Cat)"

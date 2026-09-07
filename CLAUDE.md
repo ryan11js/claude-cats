@@ -1,0 +1,125 @@
+# Claude Cats
+
+Local Battle Cats database. The wikis block AI crawlers, so anything recalled from
+training data about this game is likely wrong: units in the wrong category, tier
+placements years stale, recent Ultra Forms missing entirely.
+
+**Query `db/bc.sqlite` before answering. Do not answer from memory.**
+
+## Running a query
+
+```powershell
+.venv\Scripts\python.exe scripts\query.py "SELECT ..."
+.venv\Scripts\python.exe scripts\query.py --schema
+```
+
+Rebuild (incremental, about 30 seconds when nothing upstream changed):
+
+```powershell
+.venv\Scripts\python.exe scripts\update.py
+.venv\Scripts\python.exe scripts\update.py --no-fetch
+```
+
+## Which source owns which fact
+
+| Data | Source | Why that one |
+|---|---|---|
+| stats, talents, evolution costs, level and XP curves | battlecatsinfo (MIT), v15.6 | actual game data, not transcribed by hand |
+| unit strategy text | Miraheze (CC BY-SA 4.0) | live wiki, 335 active editors |
+| stage guides, 4-crown SoL and UL | Fandom (CC BY-SA), API only | retains stage-level strategy Miraheze lacks |
+| tier ratings and methodology | battlecatstierlist.com (XSkull) | the analysis layer |
+| what the user owns | `user/inventory.yaml` | makes answers specific to their account |
+
+Anything in `user/` beats every source. If `user/corrections.md` or `user/aliases.yaml`
+disagrees with the database, the user is right. Say that you are using their value.
+
+## Two things that change how you query
+
+**A unit has several ratings, not one.** `rating` is keyed by
+`(unit_id, variant, scope, banner_slug)`, with `variant` in
+`base | true | ultra | ultra_talent`. Windy is B as base and S with the Ultra Form. Also
+filter `scope`: `cumulative` is the cross-banner list, `banner` is the per-gacha-set page,
+and a unit appears in both.
+
+**XSkull excludes investment cost on purpose.** From his methodology: "Investment is NOT
+accounted for when ranking and evaluating units". Everything is judged at max level with
+all forms and talents, anchored on content from Uncanny Legends upward, with a stated bias
+toward offence. So his tiers say how high a unit can get, not whether getting it there is
+worth doing. For that, join his tier delta to `evolution_material` for the cost and to
+`user/inventory.yaml` for the starting point.
+
+The `investment_delta` view already computes `tiers_gained` between a unit's `base` row
+and its `ultra` or `ultra_talent` row. Filter it by `scope`.
+
+## Schema notes
+
+- `unit`, one row per unit. `has_true_form`, `has_ultra_form`, `has_talents` and
+  `has_ultra_talent` are precomputed.
+- `unit_form`, one row per (unit, form). Timings are **frames at 30 fps**; columns ending
+  `_s` are seconds.
+- `unit_form_trait`, `unit_form_ability`, `unit_form_immunity`: normalised, so "everything
+  that slows Aliens" is a single join.
+- `talent`, per unit and slot, with `kind` and `np_cost_total`.
+- `evolution` and `evolution_material`: XP plus exact catfruit and Behemoth Stone counts
+  for `to_form` in (`true`, `ultra`). This is the cost side of any investment question.
+- `rating` and `rating_change`. `tier_rank` runs 1 (SSS) to 23 (F-), so **lower is
+  better**. Order by `tier_rank`, never by the `tier` string. `rating_change` has dated
+  moves with XSkull's written reasoning.
+- `doc` plus `doc_fts`, 10,141 prose sections:
+
+```sql
+SELECT d.source, d.title, d.section,
+       snippet(doc_fts, 2, '[', ']', ' ... ', 20) AS excerpt
+FROM doc_fts JOIN doc d ON d.doc_id = doc_fts.rowid
+WHERE doc_fts MATCH 'ultra form AND behemoth' LIMIT 10;
+```
+
+- `metric_doc` explains every derived metric and whether it is trustworthy. Check it
+  before relying on one.
+
+## Derived metrics
+
+Ported from battlecatsinfo's own JavaScript in `raw/bcinfo/logic/`, so they match what
+the game and that site show: `dps`, `dps_at_max`, `level_multiplier`, `bulk`, `burst`.
+
+Guesses awaiting the user's review, marked `heuristic-needs-review` in `metric_doc`:
+`dps_per_1k_cost`, `dps_x_range`, `bulk_per_1k_cost`, `cost_per_second`, `dpv`. Say so
+when an answer leans on one.
+
+## Do not re-guess the name mappings
+
+Trait, ability, immunity, item and talent names were derived by aligning battlecatsinfo's
+integer codes against the wiki's English text, accepting a pairing only when quantities or
+NP costs agreed. Results and per-entry scores are in `parsed/mappings.json`,
+`parsed/items.json` and `parsed/talents.json`. Traits and abilities matched exactly across
+all 2,140 shared rows.
+
+If one looks wrong, check its agreement score and raise it with the user rather than
+editing from memory.
+
+Expected and already understood: the wiki under-reports immunities by roughly 490 entries.
+battlecatsinfo is correct there.
+
+## Reading `user/inventory.yaml`
+
+Flags: `owned`, `true_form`, `ultra_form`, `talents`, `ultra_talents`, `boosted`. Units
+the user does not own are absent from the file.
+
+`level` comes with `level_source`:
+
+- `implied`, derived from the flags by the user's convention: owned 30, boosted 50,
+  ultra_form 60, highest applicable winning. Treat it as an assumption.
+- `explicit`, typed by hand. Prefer it over any inference.
+
+`boosted` is relative to what a unit can receive, not a fixed level. The user's
+definition is in `user/corrections.md`. A boosted unit with no Ultra Form is finished. A
+boosted unit with an unclaimed Ultra Form is not, and that gap is worth pointing out.
+
+## Answering
+
+Cite `unit_id` and the source URL, and name which source a claim came from. Read
+`user/inventory.yaml` before giving investment advice; if it is empty, say the answer is
+generic and mention `python tools/inventory/serve.py`. Bring up `rating_change` when
+recency is part of the question. Check `SELECT * FROM meta` and mention the game version
+when staleness could matter: `tierlist_game_version` drifting from `game_version_jp` is
+the signal.

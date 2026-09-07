@@ -1,0 +1,650 @@
+{
+ "talents": {
+  "1": {
+   "name": "Weaken",
+   "anchor": "Weaken",
+   "name_zh": "攻擊力下降",
+   "source": "wiki-aligned",
+   "votes": 16,
+   "total": 16,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "2": {
+   "name": "Freeze",
+   "anchor": "Freeze",
+   "name_zh": "使動作停止",
+   "source": "wiki-aligned",
+   "votes": 13,
+   "total": 13,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "3": {
+   "name": "Slow",
+   "anchor": "Slow",
+   "name_zh": "使動作變慢",
+   "source": "wiki-aligned",
+   "votes": 22,
+   "total": 22,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "5": {
+   "name": "Strong Against",
+   "anchor": "Strong Against",
+   "name_zh": "善於攻擊",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "6": {
+   "name": "Resistant",
+   "anchor": "Resistant",
+   "name_zh": "很耐打",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": {
+    "Tough Vs": 1
+   }
+  },
+  "7": {
+   "name": "Massive Damage",
+   "anchor": "Massive Damage",
+   "name_zh": "超大傷害",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "8": {
+   "name": "Knockback",
+   "anchor": "Knockback",
+   "name_zh": "打飛敵人",
+   "source": "wiki-aligned",
+   "votes": 13,
+   "total": 13,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "10": {
+   "name": "Strengthen",
+   "anchor": "Strengthen",
+   "name_zh": "攻擊力上升",
+   "source": "wiki-aligned",
+   "votes": 6,
+   "total": 20,
+   "agreement": 0.3,
+   "alternatives": {
+    "Attack Up": 14
+   }
+  },
+  "11": {
+   "name": "Survive",
+   "anchor": "Survive",
+   "name_zh": "死前存活",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 24,
+   "agreement": 0.0417,
+   "alternatives": {
+    "Survives": 23
+   }
+  },
+  "13": {
+   "name": "Critical",
+   "anchor": "Critical",
+   "name_zh": "會心一擊",
+   "source": "wiki-aligned",
+   "votes": 6,
+   "total": 6,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "14": {
+   "name": "Zombie Killer",
+   "anchor": "Zombie Killer",
+   "name_zh": "終結不死",
+   "source": "wiki-aligned",
+   "votes": 4,
+   "total": 4,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "15": {
+   "name": "Barrier Breaker",
+   "anchor": "Barrier Breaker",
+   "name_zh": "破壞護盾",
+   "source": "wiki-aligned",
+   "votes": 8,
+   "total": 8,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "16": {
+   "name": "Money Up",
+   "anchor": "Money Up",
+   "name_zh": "得到很多金錢",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": {
+    "Extra Bounties": 1
+   }
+  },
+  "17": {
+   "name": "Wave Attack",
+   "anchor": "Wave Attack",
+   "name_zh": "波動",
+   "source": "wiki-aligned",
+   "votes": 4,
+   "total": 4,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "18": {
+   "name": "Resist Weaken",
+   "anchor": "Resist",
+   "name_zh": "抗擊耐性",
+   "source": "wiki-aligned",
+   "votes": 11,
+   "total": 11,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "19": {
+   "name": "Resist Freeze",
+   "anchor": "Resist",
+   "name_zh": "動止耐性",
+   "source": "wiki-aligned",
+   "votes": 23,
+   "total": 24,
+   "agreement": 0.9583,
+   "alternatives": {
+    "Resist Slow": 1
+   }
+  },
+  "20": {
+   "name": "Resist Slow",
+   "anchor": "Resist",
+   "name_zh": "動慢耐性",
+   "source": "wiki-aligned",
+   "votes": 24,
+   "total": 25,
+   "agreement": 0.96,
+   "alternatives": {
+    "Resist Freeze": 1
+   }
+  },
+  "21": {
+   "name": "Resist Knockback",
+   "anchor": "Resist",
+   "name_zh": "抗飛耐性",
+   "source": "wiki-aligned",
+   "votes": 5,
+   "total": 5,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "22": {
+   "name": "Resist Wave",
+   "anchor": "Resist",
+   "name_zh": "抗波耐性",
+   "source": "wiki-aligned",
+   "votes": 15,
+   "total": 15,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "25": {
+   "name": "Cost Down",
+   "anchor": "Stat Enhancements",
+   "name_zh": "成本減少",
+   "source": "wiki-aligned",
+   "votes": 26,
+   "total": 26,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "26": {
+   "name": "Recover Speed Up",
+   "anchor": "Stat Enhancements",
+   "name_zh": "生產加快",
+   "source": "wiki-aligned",
+   "votes": 6,
+   "total": 6,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "27": {
+   "name": "Move Speed Up",
+   "anchor": "Stat Enhancements",
+   "name_zh": "移動加快",
+   "source": "wiki-aligned",
+   "votes": 14,
+   "total": 14,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "29": {
+   "name": "Immune to Curse",
+   "anchor": "Immune to Curse",
+   "name_zh": "古代詛咒無效",
+   "source": "wiki-aligned",
+   "votes": 26,
+   "total": 26,
+   "agreement": 1.0,
+   "alternatives": {
+    "Curse Immunity": 26
+   }
+  },
+  "30": {
+   "name": "Resist Curse",
+   "anchor": "Resist",
+   "name_zh": "抗古代詛咒耐性",
+   "source": "wiki-aligned",
+   "votes": 13,
+   "total": 13,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "31": {
+   "name": "Attack Buff",
+   "anchor": "Stat Enhancements",
+   "name_zh": "基本攻擊力上升",
+   "source": "wiki-aligned",
+   "votes": 128,
+   "total": 129,
+   "agreement": 0.9922,
+   "alternatives": {
+    "Attack Frequency Up": 1
+   }
+  },
+  "32": {
+   "name": "Defense Buff",
+   "anchor": "Stat Enhancements",
+   "name_zh": "基本體力上升",
+   "source": "wiki-aligned",
+   "votes": 133,
+   "total": 133,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "44": {
+   "name": "Immune to Weaken",
+   "anchor": "Immune to Weaken",
+   "name_zh": "攻擊力下降無效",
+   "source": "wiki-aligned",
+   "votes": 7,
+   "total": 10,
+   "agreement": 0.7,
+   "alternatives": {
+    "Weaken Immunity": 3
+   }
+  },
+  "45": {
+   "name": "Immune to Freeze",
+   "anchor": "Immune to Freeze",
+   "name_zh": "使動作停止無效",
+   "source": "wiki-aligned",
+   "votes": 8,
+   "total": 9,
+   "agreement": 0.8889,
+   "alternatives": {
+    "Freeze Immunity": 1
+   }
+  },
+  "46": {
+   "name": "Immune to Slow",
+   "anchor": "Immune to Slow",
+   "name_zh": "使動作變慢無效",
+   "source": "wiki-aligned",
+   "votes": 14,
+   "total": 15,
+   "agreement": 0.9333,
+   "alternatives": {
+    "Slow Immunity": 1
+   }
+  },
+  "47": {
+   "name": "Immune to Knockback",
+   "anchor": "Immune to Knockback",
+   "name_zh": "打飛敵人無效",
+   "source": "wiki-aligned",
+   "votes": 8,
+   "total": 10,
+   "agreement": 0.8,
+   "alternatives": {
+    "Knockback Immunity": 2
+   }
+  },
+  "48": {
+   "name": "Immune to Waves",
+   "anchor": "Immune to Waves",
+   "name_zh": "波動傷害無效",
+   "source": "wiki-aligned",
+   "votes": 13,
+   "total": 13,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "49": {
+   "name": "Immune to Warp",
+   "anchor": "Immune to Warp",
+   "name_zh": "傳送無效",
+   "source": "wiki-aligned",
+   "votes": 7,
+   "total": 9,
+   "agreement": 0.7778,
+   "alternatives": {
+    "Warp Blocker": 1,
+    "Warp Immunity": 1
+   }
+  },
+  "50": {
+   "name": "Savage Blow",
+   "anchor": "Savage Blow",
+   "name_zh": "渾身一擊",
+   "source": "wiki-aligned",
+   "votes": 7,
+   "total": 7,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "51": {
+   "name": "Dodge Attack",
+   "anchor": "Dodge Attack",
+   "name_zh": "攻擊無效",
+   "source": "wiki-aligned",
+   "votes": 18,
+   "total": 18,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "52": {
+   "name": "Resist Toxic",
+   "anchor": "Resist",
+   "name_zh": "抗毒擊耐性",
+   "source": "wiki-aligned",
+   "votes": 3,
+   "total": 3,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "53": {
+   "name": "Immune to Toxic",
+   "anchor": "Immune to Toxic",
+   "name_zh": "毒擊傷害無效",
+   "source": "wiki-aligned",
+   "votes": 10,
+   "total": 10,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "54": {
+   "name": "Resist Surge",
+   "anchor": "Resist",
+   "name_zh": "抗烈波耐性",
+   "source": "wiki-aligned",
+   "votes": 5,
+   "total": 5,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "55": {
+   "name": "Immune to Surge",
+   "anchor": "Immune to Surge",
+   "name_zh": "烈波傷害無效",
+   "source": "wiki-aligned",
+   "votes": 13,
+   "total": 16,
+   "agreement": 0.8125,
+   "alternatives": {
+    "Surge Immunity": 3
+   }
+  },
+  "56": {
+   "name": "Surge Attacks",
+   "anchor": "Surge Attacks",
+   "name_zh": "烈波攻擊",
+   "source": "wiki-aligned",
+   "votes": 4,
+   "total": 4,
+   "agreement": 1.0,
+   "alternatives": {
+    "Surge Attack": 4
+   }
+  },
+  "58": {
+   "name": "Shield Piercing",
+   "anchor": "Shield Piercing",
+   "name_zh": "破壞惡魔盾",
+   "source": "wiki-aligned",
+   "votes": 5,
+   "total": 5,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "59": {
+   "name": "Soulstrike",
+   "anchor": "Soulstrike",
+   "name_zh": "靈魂攻擊",
+   "source": "wiki-aligned",
+   "votes": 6,
+   "total": 6,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "60": {
+   "name": "Curse",
+   "anchor": "Curse",
+   "name_zh": "詛咒",
+   "source": "wiki-aligned",
+   "votes": 4,
+   "total": 4,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "61": {
+   "name": "Attack Frequency Up",
+   "anchor": "Stat Enhancements",
+   "name_zh": "攻擊間隔縮短",
+   "source": "wiki-aligned",
+   "votes": 3,
+   "total": 4,
+   "agreement": 0.75,
+   "alternatives": {
+    "Attack Buff": 1
+   }
+  },
+  "62": {
+   "name": "Mini-Wave",
+   "anchor": "Mini-Wave",
+   "name_zh": "小波動",
+   "source": "wiki-aligned",
+   "votes": 8,
+   "total": 8,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "63": {
+   "name": "Colossus Slayer",
+   "anchor": "Colossus Slayer",
+   "name_zh": "超生命體特效",
+   "source": "wiki-aligned",
+   "votes": 5,
+   "total": 5,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "64": {
+   "name": "Behemoth Slayer",
+   "anchor": "Behemoth Slayer",
+   "name_zh": "超獸特效",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "65": {
+   "name": "Mini-Surge",
+   "anchor": "Mini-Surge",
+   "name_zh": "小烈波",
+   "source": "wiki-aligned",
+   "votes": 3,
+   "total": 3,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "66": {
+   "name": "Sage Slayer",
+   "anchor": "Sage Slayer",
+   "name_zh": "超賢者特效",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "33": {
+   "name": "Target Red",
+   "anchor": null,
+   "name_zh": "屬性 紅色敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "34": {
+   "name": "Target Floating",
+   "anchor": null,
+   "name_zh": "屬性 飄浮敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "35": {
+   "name": "Target Dark",
+   "anchor": null,
+   "name_zh": "屬性 黑色敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "36": {
+   "name": "Target Metal",
+   "anchor": null,
+   "name_zh": "屬性 鋼鐵敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "37": {
+   "name": "Target Angel",
+   "anchor": null,
+   "name_zh": "屬性 天使敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "38": {
+   "name": "Target Alien",
+   "anchor": null,
+   "name_zh": "屬性 異星戰士",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "39": {
+   "name": "Target Zombie",
+   "anchor": null,
+   "name_zh": "屬性 不死生物",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "40": {
+   "name": "Target Relic",
+   "anchor": null,
+   "name_zh": "屬性 古代種",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "41": {
+   "name": "Target Traitless",
+   "anchor": null,
+   "name_zh": "無屬性敵人",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "57": {
+   "name": "Target Aku",
+   "anchor": null,
+   "name_zh": "屬性 惡魔",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "67": {
+   "name": "Explosion Attack",
+   "anchor": null,
+   "name_zh": "爆波攻撃",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "68": {
+   "name": "Counter-Surge",
+   "anchor": null,
+   "name_zh": "烈波反擊",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "69": {
+   "name": "Immune to Explosions",
+   "anchor": null,
+   "name_zh": "爆波傷害無效",
+   "source": "translated",
+   "votes": 0,
+   "total": 0,
+   "agreement": 1.0,
+   "alternatives": null
+  }
+ },
+ "aligned_units": 136,
+ "skipped_units": 54,
+ "unresolved_type_ids": {}
+}

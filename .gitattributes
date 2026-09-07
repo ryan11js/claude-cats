@@ -1,0 +1,5 @@
+# Normalise to LF in the repository; git checks out CRLF on Windows as usual.
+* text=auto eol=lf
+*.png binary
+*.gz binary
+*.sqlite binary

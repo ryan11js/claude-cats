@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Cats - Inventory</title>
+<style>
+  :root {
+    --bg:#12141a; --panel:#1a1d26; --line:#2b3040; --text:#e6e8ef;
+    --muted:#8b93a7; --accent:#f5a623; --on:#3ddc84;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:14px/1.45 "Segoe UI",system-ui,sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:var(--panel);
+           border-bottom:1px solid var(--line); padding:12px 20px;
+           display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  h1 { font-size:16px; margin:0; font-weight:600; }
+  h1 span { color:var(--accent); }
+  input[type=search] { background:var(--bg); border:1px solid var(--line); color:var(--text);
+                       padding:7px 11px; border-radius:6px; min-width:230px; }
+  .stat { color:var(--muted); font-size:13px; }
+  .stat b { color:var(--on); font-weight:600; }
+  button { background:var(--line); color:var(--text); border:0; padding:7px 13px;
+           border-radius:6px; cursor:pointer; font-size:13px; }
+  button:hover { background:#39405a; }
+  main { padding:16px 20px 60px; }
+  .tier { margin-bottom:22px; }
+  /* --hdr and --tierh are measured in JS, because the page header wraps to two
+     lines on a narrow window and a hardcoded offset would then be wrong. */
+  .tier-head { display:flex; align-items:center; gap:10px; margin:0 0 8px;
+               position:sticky; top:var(--hdr,58px); z-index:9;
+               background:var(--bg); padding:6px 0; }
+  .badge { font-weight:700; background:var(--accent); color:#12141a; padding:2px 10px;
+           border-radius:5px; font-size:13px; min-width:38px; text-align:center; }
+  table { width:100%; border-collapse:collapse; }
+  td, th { padding:5px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--muted); font-weight:500; font-size:12px; text-transform:uppercase;
+       letter-spacing:.04em;
+       position:sticky; top:calc(var(--hdr,58px) + var(--tierh,33px)); z-index:8;
+       background:var(--bg);
+       /* collapsed borders vanish on sticky cells, so draw the rule as a shadow */
+       box-shadow:inset 0 -1px 0 var(--line); border-bottom:0; }
+  tr.owned td.name { color:var(--on); font-weight:600; }
+  tr:hover { background:#1c2029; }
+  td.name { width:34%; }
+  .alt { color:var(--muted); font-weight:400; font-size:12px; }
+  .alt::before { content:"\00b7 "; }
+  td.rarity { color:var(--muted); width:12%; font-size:13px; }
+  label.cb { display:inline-flex; align-items:center; gap:5px; cursor:pointer;
+             color:var(--muted); user-select:none; }
+  label.cb input { accent-color:var(--accent); cursor:pointer; }
+  label.cb.dim { opacity:.22; cursor:not-allowed; }
+  .lvl { width:56px; background:var(--bg); border:1px solid var(--line);
+         color:var(--text); padding:3px 6px; border-radius:4px; }
+  /* An implied level shows as a placeholder; a typed one is solid and highlighted. */
+  .lvl::placeholder { color:var(--muted); opacity:.75; }
+  .lvl.explicit { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  .legend { color:var(--muted); font-size:12px; }
+  .legend code { color:var(--accent); background:var(--bg); padding:1px 4px;
+                 border-radius:3px; }
+  #toast { position:fixed; bottom:18px; right:18px; background:var(--on); color:#0d1117;
+           padding:9px 15px; border-radius:6px; font-weight:600; opacity:0;
+           transition:opacity .25s; pointer-events:none; }
+  #toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Claude Cats <span>Inventory</span></h1>
+  <input type="search" id="q" placeholder="Filter by name...">
+  <label class="cb"><input type="checkbox" id="onlyOwned"> owned only</label>
+  <span class="stat"><b id="count">0</b> owned</span>
+  <button id="save">Save now</button>
+  <span class="legend">Level auto-fills: owned <code>30</code> &middot; boosted <code>50</code>
+    &middot; ultra <code>60</code>. Type to override; clear to go back to auto.</span>
+  <span class="stat" id="path"></span>
+</header>
+<main id="app">Loading...</main>
+<div id="toast"></div>
+
+<script>
+const FIELD_REQ = {
+  owned: null, true_form: 'has_true_form', ultra_form: 'has_ultra_form',
+  talents: 'has_talents', ultra_talents: 'has_ultra_talent', boosted: null
+};
+const LABEL = {
+  owned:'Owned', true_form:'True', ultra_form:'Ultra', talents:'Talents',
+  ultra_talents:'UT', boosted:'Boosted'
+};
+// Levels implied by the flags: owned -> 30, boosted -> 50, ultra_form -> 60.
+// Highest applicable wins. Typing a level overrides it. Mirrors IMPLIED_LEVEL
+// in serve.py, which is what actually gets written to the YAML.
+const IMPLIED_LEVEL = [['ultra_form', 60], ['boosted', 50], ['owned', 30]];
+function impliedLevel(st) {
+  for (const [f, lv] of IMPLIED_LEVEL) if (st && st[f]) return lv;
+  return null;
+}
+
+let UNITS = [], STATE = {}, FIELDS = [], timer = null;
+
+function get(uid, f) { return !!(STATE[uid] && STATE[uid][f]); }
+function set(uid, f, v) {
+  STATE[uid] = STATE[uid] || {};
+  STATE[uid][f] = v;
+  // Unticking "owned" clears the rest - you cannot have the Ultra Form of a unit you lack.
+  if (f === 'owned' && !v) STATE[uid] = {};
+  render(); schedule();
+}
+function ownedCount() { return Object.values(STATE).filter(s => s && s.owned).length; }
+
+function schedule() { clearTimeout(timer); timer = setTimeout(save, 700); }
+async function save() {
+  const r = await fetch('/', {method:'POST', body: JSON.stringify({state: STATE})});
+  const j = await r.json();
+  document.getElementById('path').textContent = j.path;
+  const t = document.getElementById('toast');
+  t.textContent = 'Saved ' + j.owned + ' units';
+  t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1200);
+}
+
+function render() {
+  const q = document.getElementById('q').value.toLowerCase();
+  const onlyOwned = document.getElementById('onlyOwned').checked;
+  const groups = new Map();
+  for (const u of UNITS) {
+    if (q && !u.name.toLowerCase().includes(q) &&
+        !(u.display_name || '').toLowerCase().includes(q)) continue;
+    if (onlyOwned && !get(u.unit_id, 'owned')) continue;
+    const t = u.best_tier || '?';
+    if (!groups.has(t)) groups.set(t, []);
+    groups.get(t).push(u);
+  }
+  let html = '';
+  for (const [tier, us] of groups) {
+    html += `<section class="tier"><div class="tier-head"><span class="badge">${tier}</span>
+             <span class="stat">${us.length} units</span></div><table><thead><tr>
+             <th>Unit</th><th>Rarity</th>` +
+             FIELDS.map(f => `<th>${LABEL[f]}</th>`).join('') +
+             `<th>Level</th></tr></thead><tbody>`;
+    for (const u of us) {
+      const own = get(u.unit_id, 'owned');
+      const alt = (u.canonical_name && u.canonical_name !== u.name)
+        ? `<span class="alt"> ${u.canonical_name}</span>` : '';
+      html += `<tr class="${own ? 'owned' : ''}"><td class="name">${u.name}${alt}</td>
+               <td class="rarity">${u.rarity || ''}</td>`;
+      for (const f of FIELDS) {
+        const req = FIELD_REQ[f];
+        const possible = !req || u[req];
+        const enabled = possible && (f === 'owned' || own);
+        html += `<td><label class="cb ${enabled ? '' : 'dim'}">
+                 <input type="checkbox" data-u="${u.unit_id}" data-f="${f}"
+                 ${get(u.unit_id, f) ? 'checked' : ''} ${enabled ? '' : 'disabled'}></label></td>`;
+      }
+      const st = STATE[u.unit_id] || {};
+      const lv = st.level || '';
+      const imp = impliedLevel(st);
+      html += `<td><input class="lvl ${lv ? 'explicit' : ''}" type="number" min="1"
+               data-u="${u.unit_id}" data-f="level" value="${lv}" ${own ? '' : 'disabled'}
+               title="${lv ? 'Typed by hand' : 'Implied from the checkboxes - type to override'}"
+               placeholder="${imp || ''}"></td></tr>`;
+    }
+    html += '</tbody></table></section>';
+  }
+  document.getElementById('app').innerHTML = html || '<p class="stat">No units match.</p>';
+  document.getElementById('count').textContent = ownedCount();
+  syncOffsets();
+}
+
+// Measure the sticky bands so the column headers park directly under the tier
+// badge instead of under a guessed pixel offset.
+function syncOffsets() {
+  const hdr = document.querySelector('header');
+  const tierHead = document.querySelector('.tier-head');
+  const root = document.documentElement.style;
+  if (hdr) root.setProperty('--hdr', hdr.offsetHeight + 'px');
+  if (tierHead) root.setProperty('--tierh', tierHead.offsetHeight + 'px');
+}
+window.addEventListener('resize', syncOffsets);
+
+document.addEventListener('change', e => {
+  const el = e.target;
+  const uid = el.dataset && el.dataset.u;
+  if (!uid) { render(); return; }
+  if (el.dataset.f === 'level') {
+    STATE[uid] = STATE[uid] || {};
+    STATE[uid].level = parseInt(el.value, 10) || null;
+    schedule();
+  } else {
+    set(uid, el.dataset.f, el.checked);
+  }
+});
+document.getElementById('q').addEventListener('input', render);
+document.getElementById('save').addEventListener('click', save);
+
+fetch('/data').then(r => r.json()).then(d => {
+  UNITS = d.units; FIELDS = d.fields;
+  STATE = {};
+  for (const [k, v] of Object.entries(d.state)) STATE[k] = v;
+  render();
+});
+</script>
+</body>
+</html>
