@@ -4,8 +4,9 @@ A local SQLite database of Battle Cats unit data, tier ratings and strategy text
 the scrapers that build it. Point an LLM at it and you get answers computed from real
 game data instead of recalled from training.
 
-Current build: 876 units, 2,163 forms, 805 tier ratings, 200 dated tier changes,
-10,141 prose sections. Game version 15.6 (JP) / 15.5 (TW).
+Current build: 876 units, 2,163 forms, 1,054 talents, 788 enemies, 6,292 stages with
+62,194 enemy spawns, 263 cat combos, 805 tier ratings, 200 dated tier changes and
+10,078 prose sections. Game version 15.6 (JP) / 15.5 (TW).
 
 ## Why
 
@@ -131,6 +132,16 @@ lacks, so the wiki is incomplete there rather than in conflict.
 `titem.tsv` also turned out to be unusable as an item lookup above the catfruit range:
 its row order matches item IDs for IDs 30 to 44 and diverges after that. The Behemoth
 Stone and Gem names in the database come from the quantity alignment instead.
+
+The translation files are not column-consistent either. `tcombo.tsv` has Traditional
+Chinese in column 0 for its first 27 rows and Japanese in column 0 after that, despite
+a `jp tw en kr` header. So the English field is detected per row by checking which one
+is mostly ASCII, rather than read from a fixed index.
+
+Stage data is partly base 36. `stage.id`, `stage.xp`, `stage.energy` and `map.id` are
+base 36 while the other numeric columns are base 10, and `enemy_lines` holds the enemy
+id in base 36 with the stage magnification in field 7, sometimes as `hp+atk`. All of
+that is taken from battlecatsinfo's `js/stage.js` rather than inferred.
 
 ## Verification
 

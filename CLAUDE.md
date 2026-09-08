@@ -74,8 +74,38 @@ FROM doc_fts JOIN doc d ON d.doc_id = doc_fts.rowid
 WHERE doc_fts MATCH 'ultra form AND behemoth' LIMIT 10;
 ```
 
+- `enemy`, 788 rows, with `enemy_trait`, `enemy_ability` and `enemy_immunity`
+  normalised the same way as the unit tables. `dps` is at magnification 100.
+- `map` (1,287) and `stage` (6,292). battlecatsinfo packs the map into the stage id,
+  so `stage_id / 1000` is the map and `stage_id % 1000` is the index within it.
+- `stage_enemy`, 62,194 rows, one per spawn group, with `mag_hp` and `mag_atk` as
+  percentages. **Enemy stats in the `enemy` table are unmagnified.** A stage can list
+  the same enemy several times at different magnifications, which is why `line_index`
+  is part of the key.
+- `cat_combo` (263) and `cat_combo_member`. `value` is the size of the effect at that
+  combo's `level_en` (Sm / M / L / XL, or Remove / Grant).
 - `metric_doc` explains every derived metric and whether it is trustworthy. Check it
   before relying on one.
+
+## Views
+
+- `investment_delta`, tiers gained from base to an invested variant. Filter `scope`.
+- `my_next_investment`, steps still available on owned units, with cost in the right
+  currency per step: catfruit and XP for a form, NP for talents.
+- `my_talents`, every talent on an owned unit with its NP cost and effect text.
+- `my_np_outstanding`, NP still to spend per owned unit, split by talent kind.
+- `my_trait_coverage`, owned units by the trait they target, using the best form the
+  user has actually unlocked.
+- `my_combos`, combos with counts rather than a filter. See the caveat below.
+- `stage_roster`, a stage's spawn list with names and stats already multiplied by that
+  stage's magnification.
+
+**`user_unit` covers only the 207 units XSkull rates on his cumulative list.** Normal,
+story and most Special units are absent from it even though the user almost certainly
+owns them. So the absence of a row does not mean "not owned" for those. `my_combos`
+handles this by reporting `recorded_owned`, `unrecorded` and `known_missing` instead of
+filtering; `known_missing = 0` means nothing rated is missing, which is the useful
+signal. Do not tell the user they cannot field a combo made of basic Cats.
 
 ## Derived metrics
 

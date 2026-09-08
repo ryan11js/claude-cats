@@ -33,6 +33,13 @@ FLOORS = {
     "rating": 700,
     "rating_change": 150,
     "doc": 9000,
+    "enemy": 700,
+    "enemy_trait": 700,
+    "stage": 5000,
+    "stage_enemy": 50000,
+    "map": 1000,
+    "cat_combo": 200,
+    "cat_combo_member": 500,
 }
 
 results: list[tuple[str, str, str]] = []
@@ -79,6 +86,29 @@ def main() -> None:
 
     bad_cost = one("SELECT COUNT(*) FROM unit_form WHERE cost < 0")
     check("FAIL", "no negative cost", bad_cost == 0, f"{bad_cost} rows")
+
+    # --- enemies and stages ----------------------------------------------
+    orphan_spawn = one("SELECT COUNT(*) FROM stage_enemy se "
+                       "LEFT JOIN enemy e USING(enemy_id) WHERE e.enemy_id IS NULL")
+    check("FAIL", "every spawn points at a known enemy", orphan_spawn == 0,
+          f"{orphan_spawn} rows")
+
+    orphan_stage = one("SELECT COUNT(*) FROM stage_enemy se "
+                       "LEFT JOIN stage s USING(stage_id) WHERE s.stage_id IS NULL")
+    check("FAIL", "every spawn points at a known stage", orphan_stage == 0,
+          f"{orphan_stage} rows")
+
+    bad_mag = one("SELECT COUNT(*) FROM stage_enemy WHERE mag_hp <= 0 OR mag_atk <= 0")
+    check("FAIL", "no non-positive stage magnification", bad_mag == 0, f"{bad_mag} rows")
+
+    unnamed_enemy = one("SELECT COUNT(*) FROM enemy WHERE name_en IS NULL")
+    check("WARN", "every enemy has an English name", unnamed_enemy == 0,
+          f"{unnamed_enemy} without one")
+
+    orphan_member = one("SELECT COUNT(*) FROM cat_combo_member cm "
+                        "LEFT JOIN unit u USING(unit_id) WHERE u.unit_id IS NULL")
+    check("WARN", "every combo member is a known unit", orphan_member == 0,
+          f"{orphan_member} rows")
 
     # --- ratings join ----------------------------------------------------
     total_r = counts["rating"]

@@ -33,6 +33,7 @@ BUILD = [
     ("derive_items.py", []),
     ("parse_bcinfo.py", []),
     ("derive_talents.py", []),
+    ("parse_world.py", []),
     ("parse_fandom.py", []),
     ("parse_tierlist.py", []),
     ("resolve_ratings.py", []),

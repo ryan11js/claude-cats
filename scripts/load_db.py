@@ -216,6 +216,83 @@ def main() -> None:
 
     log(f"[db] {len(units)} units, {n_forms} forms")
 
+    # --- enemies, maps, stages, combos ------------------------------------
+    world = read_json(PARSED / "world.json", {}) or {}
+
+    for e in (world.get("enemies") or {}).values():
+        ld = e.get("long_distance") or {}
+        cur.execute(
+            "INSERT OR REPLACE INTO enemy (enemy_id, name_en, name_tw, hp, attack_power,"
+            " attack_hits, attack_frequency_f, attack_frequency_s, foreswing_f,"
+            " backswing_f, range, speed, knockbacks, attack_type, money,"
+            " is_starred_alien, ld_start, ld_range, dps)"
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                e["enemy_id"], e.get("name_en"), e.get("name_tw"), e.get("hp"),
+                e.get("attack_power"), len(e.get("attack_power_hits") or []),
+                e.get("attack_frequency_f"), e.get("attack_frequency_s"),
+                e.get("foreswing_f"), e.get("backswing_f"), e.get("range"),
+                e.get("speed"), e.get("knockbacks"), e.get("attack_type"),
+                e.get("money"), 1 if e.get("is_starred_alien") else 0,
+                ld.get("start"), ld.get("range"), e.get("dps"),
+            ),
+        )
+        for t in e.get("traits") or []:
+            cur.execute("INSERT OR IGNORE INTO enemy_trait VALUES (?,?)", (e["enemy_id"], t))
+        for a in e.get("abilities") or []:
+            cur.execute("INSERT OR IGNORE INTO enemy_ability VALUES (?,?)", (e["enemy_id"], a))
+        for im in e.get("immunities") or []:
+            cur.execute("INSERT OR IGNORE INTO enemy_immunity VALUES (?,?)", (e["enemy_id"], im))
+
+    for m in (world.get("maps") or {}).values():
+        cur.execute(
+            "INSERT OR REPLACE INTO map VALUES (?,?,?,?)",
+            (m["map_id"], m.get("name_en"), m.get("name_tw"), json.dumps(m.get("stars") or [])),
+        )
+
+    for s in (world.get("stages") or {}).values():
+        cur.execute(
+            "INSERT OR REPLACE INTO stage (stage_id, map_id, stage_index, name_en,"
+            " name_tw, xp, energy, base_hp, length, difficulty, max_enemies)"
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                s["stage_id"], s.get("map_id"), s.get("stage_index"), s.get("name_en"),
+                s.get("name_tw"), s.get("xp"), s.get("energy"), s.get("base_hp"),
+                s.get("length"), s.get("difficulty"), s.get("max_enemies"),
+            ),
+        )
+
+    cur.executemany(
+        "INSERT OR REPLACE INTO stage_enemy VALUES (?,?,?,?,?)",
+        [
+            (r["stage_id"], r["enemy_id"], r["line_index"], r.get("mag_hp"), r.get("mag_atk"))
+            for r in (world.get("stage_enemies") or [])
+        ],
+    )
+
+    for c in world.get("combos") or []:
+        cur.execute(
+            "INSERT OR REPLACE INTO cat_combo VALUES (?,?,?,?,?,?,?,?,?)",
+            (
+                c["combo_id"], c.get("name_en"), c.get("name_tw"), c.get("effect_en"),
+                c.get("effect_tw"), c.get("level_en"), c.get("level_idx"),
+                c.get("value"), c.get("size"),
+            ),
+        )
+        for mem in c.get("members") or []:
+            cur.execute(
+                "INSERT OR IGNORE INTO cat_combo_member VALUES (?,?,?)",
+                (c["combo_id"], mem["unit_id"], mem["form_idx"]),
+            )
+
+    log(
+        f"[db] {len(world.get('enemies') or {})} enemies, "
+        f"{len(world.get('stages') or {})} stages, "
+        f"{len(world.get('stage_enemies') or [])} spawns, "
+        f"{len(world.get('combos') or [])} combos, "
+        f"{len(world.get('maps') or {})} maps"
+    )
+
     # --- XSkull ratings ---------------------------------------------------
     ratings = read_json(PARSED / "ratings_resolved.json", {}) or {}
     n_rat = n_chg = 0

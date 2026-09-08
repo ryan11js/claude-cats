@@ -57,6 +57,25 @@ empty, answer generally and say that it is general, pointing at
 A unit the user owns with an unclaimed Ultra Form and a large `tiers_gained` is the shape
 of a good recommendation. So is a cheap `evolution_material` list.
 
+## Matchups and stages
+
+`stage_roster` gives a stage's spawn list with stats already multiplied by that
+stage's magnification. Enemy stats in the `enemy` table are unmagnified, so always go
+through this view when discussing a specific stage.
+
+```sql
+SELECT enemy, mag_hp, hp_here, dps_here, range, traits, abilities
+FROM stage_roster WHERE stage LIKE '%Door Opens%' ORDER BY hp_here DESC;
+```
+
+`my_trait_coverage` lists owned units by the trait they hit, using the best form the
+user has unlocked. Use it for "what do I have for Relic stages".
+
+`my_combos` reports `recorded_owned`, `unrecorded` and `known_missing` rather than
+filtering. `user_unit` only covers the 207 rated units, so basic Cats are untracked
+and a naive "all members owned" filter would wrongly rule out Cat Clan.
+`known_missing = 0` is the signal that nothing rated is missing.
+
 ## Strategy text
 
 Stats describe what a unit does. The prose says whether it matters.
