@@ -644,6 +644,3172 @@
    "alternatives": null
   }
  },
+ "effects": {
+  "9:0": {
+   "effect": "Adds 5% attack power at 33% health, improves by 5% per level up to 50%",
+   "wiki_label": "Strengthen"
+  },
+  "9:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "9:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "9:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "10:0": {
+   "effect": "Adds a 2% chance to create a level 1 surge attack between 480~750 range, improves by 2% per level up to 20%",
+   "wiki_label": "Surge Attack"
+  },
+  "10:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "10:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "11:0": {
+   "effect": "Adds a 3% chance to knockback Zombie enemies, improves by 3% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "11:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "11:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "12:0": {
+   "effect": "Adds a 30% chance to freeze for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "12:1": {
+   "effect": "Adds a 40% chance to dodge attacks for 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Dodge Attack"
+  },
+  "12:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "12:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "13:2": {
+   "effect": "Reduces deploy cost by 20/30/40¢ per level up to 200/300/400¢",
+   "wiki_label": "Cost Down"
+  },
+  "13:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "13:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "14:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "14:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "14:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "15:0": {
+   "effect": "Adds a 30% chance to slow Metal enemies for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "15:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "15:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "15:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "18:1": {
+   "effect": "Adds a 20% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "18:2": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "18:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "18:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "19:0": {
+   "effect": "Adds a 40% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "19:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "19:2": {
+   "effect": "Reduces recharge time by 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "19:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "19:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "20:0": {
+   "effect": "Adds a 2% chance to break barriers, improves by 2% per level up to 20%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "20:1": {
+   "effect": "Adds a 10% chance to weaken non-Metal enemies to 50% for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Weaken"
+  },
+  "20:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "20:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "20:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "21:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "21:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "22:0": {
+   "effect": "Increases knockback chance by 5%, improves by ~1.11% per level up to 15%",
+   "wiki_label": "Knockback"
+  },
+  "22:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "22:3": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "22:4": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "23:0": {
+   "effect": "Upgrades chance to break barriers by 2% per level up to 20%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "23:2": {
+   "effect": "Adds a 30% chance to weaken Alien enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "23:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "23:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "24:0": {
+   "effect": "Adds 10% attack power at 50% health, increases by 10% per level up to 100%",
+   "wiki_label": "Attack Up"
+  },
+  "24:1": {
+   "effect": "Increases freeze duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Freeze"
+  },
+  "24:2": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "24:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "24:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "25:1": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "30:0": {
+   "effect": "Increases weaken duration by 8f 0.27s per level up to 80f 2.67s",
+   "wiki_label": "Weaken"
+  },
+  "30:1": {
+   "effect": "Increases slow duration by 5f 0.17s per level up to 50f 1.67s",
+   "wiki_label": "Slow"
+  },
+  "30:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "30:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "30:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "31:0": {
+   "effect": "Adds 5% attack power at 67% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "31:1": {
+   "effect": "Adds a 1% chance to perform a savage blow (3x damage), improves by 1% per level up to 10%",
+   "wiki_label": "Savage Blow"
+  },
+  "31:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "31:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "31:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "32:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "32:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "32:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "33:0": {
+   "effect": "Increases weaken duration by 5f 0.17s per level up to 50f 1.67s",
+   "wiki_label": "Weaken"
+  },
+  "33:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "34:0": {
+   "effect": "Increases freeze duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Freeze"
+  },
+  "34:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "34:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "34:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "34:4": {
+   "effect": "Reduces deploy cost by 40/60/80¢ per level up to 400/600/800¢",
+   "wiki_label": "Cost Down"
+  },
+  "34:6": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "34:7": {
+   "effect": "Adds a 5% chance to dodge enemy attacks for 30f 1s, improves by 5% per level up to 50%",
+   "wiki_label": "Dodge Attack"
+  },
+  "35:0": {
+   "effect": "Increases slow duration by 6f 0.2s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "35:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "35:2": {
+   "effect": "Adds a 15% chance to break barriers, improves by 5% per level up to 60%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "35:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "35:4": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "36:0": {
+   "effect": "Adds a 40% chance to slow for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "36:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "36:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "36:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "36:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "37:0": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "37:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "37:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "37:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "37:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "38:0": {
+   "effect": "Adds a 13% chance to knockback, improves by 3% per level up to 40%",
+   "wiki_label": "Knockback"
+  },
+  "38:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "38:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "38:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "38:4": {
+   "effect": "Reduces cost by 20/30/40¢ per level up to 200/300/400¢",
+   "wiki_label": "Cost Down"
+  },
+  "39:0": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "39:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "39:2": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "39:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "39:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "40:0": {
+   "effect": "Adds a 23% chance to knockback, improves by 3% per level up to 50%",
+   "wiki_label": "Knockback"
+  },
+  "40:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "40:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "40:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "40:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "41:0": {
+   "effect": "Adds a 5% chance to survive a lethal strike, improves by 5% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "41:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "41:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "41:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "42:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "42:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "42:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "42:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "42:5": {
+   "effect": "Adds 10% attack power at 66% health, increases by 10% per level up to 100%",
+   "wiki_label": "Attack Up"
+  },
+  "42:6": {
+   "effect": "Adds a 40% chance to dodge attacks for 6f 0.2s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "43:0": {
+   "effect": "Adds a 50% chance to freeze for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Freeze"
+  },
+  "43:2": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "43:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "43:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "43:5": {
+   "effect": "Decreases time between attacks by 17f 0.57s per level up to 62f 2.07s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "43:7": {
+   "effect": "Adds a 19% chance to break Barriers, improves by 9% per level up to 100%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "44:0": {
+   "effect": "Adds 20% attack power at 33% health, increases by 20% per level up to 200%",
+   "wiki_label": "Attack Up"
+  },
+  "44:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "44:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "44:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "44:4": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "46:0": {
+   "effect": "Upgrades Critical Hit chance by 1% per level up to 5%",
+   "wiki_label": "Critical"
+  },
+  "46:1": {
+   "effect": "Reduces knockback push by 5% per level up to 50%",
+   "wiki_label": "Resist Knockback"
+  },
+  "46:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "46:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "46:4": {
+   "effect": "Reduces cost by 10/15/20¢ per level up to 100/150/200¢",
+   "wiki_label": "Cost Down"
+  },
+  "47:1": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "47:3": {
+   "effect": "Reduces toxic damage by 5% per level up to 50%",
+   "wiki_label": "Resist Toxic"
+  },
+  "47:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "48:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "48:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "48:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "48:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "49:0": {
+   "effect": "Adds 51% attack power at 33% health, increases by 11% per level up to 150%",
+   "wiki_label": "Attack Up"
+  },
+  "49:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "49:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "49:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "50:0": {
+   "effect": "Adds a 30% chance to weaken enemies to 70% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "50:1": {
+   "effect": "Increases slow duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "50:2": {
+   "effect": "Adds a 23% chance to survive a lethal strike, improves by 3% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "50:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "51:0": {
+   "effect": "Reduces knockback push by 5% per level up to 50%",
+   "wiki_label": "Resist Knockback"
+  },
+  "51:1": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "51:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "51:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "52:0": {
+   "effect": "Adds a 3% chance to perform a level 2 wave attack, improves by 3% per level up to 30%",
+   "wiki_label": "Wave Attack"
+  },
+  "52:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "52:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "52:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "55:0": {
+   "effect": "Increases slow duration by 3f 0.1s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "55:1": {
+   "effect": "Adds a 23% chance to survive a lethal strike, improves by 3% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "55:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "55:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "56:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "56:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "56:4": {
+   "effect": "Reduces recharge time by 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "57:0": {
+   "effect": "Adds a 30% chance to Freeze Metal enemies for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "57:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "57:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "57:5": {
+   "effect": "Upgrades Critical Hit chance by 1% per level up to 10%",
+   "wiki_label": "Critical"
+  },
+  "57:6": {
+   "effect": "Adds a 3% chance to Dodge Metal enemy attacks for 60f 2s per level up to 30%",
+   "wiki_label": "Dodge Attack"
+  },
+  "58:0": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "58:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "58:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "58:4": {
+   "effect": "Reduces recharge time by 2f 0.07s, improves by 2f 0.07s per level up to 20f 0.67s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "59:0": {
+   "effect": "Adds a 40% chance to slow for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "59:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "59:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "59:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "61:0": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "61:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "61:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "61:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "61:4": {
+   "effect": "Reduces cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "66:2": {
+   "effect": "Reduces recharge time by 28f 0.93s, improves by 8f 0.27s per level up to 100f 3.33s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "66:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "66:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "71:0": {
+   "effect": "Adds 14% attack power at 40% health, increases by 4% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "71:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "71:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "71:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "71:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "72:0": {
+   "effect": "Upgrades strengthen attack power by 23%, improves by 3% per level up to 50%",
+   "wiki_label": "Strengthen"
+  },
+  "72:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "72:2": {
+   "effect": "Reduces deploy cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "72:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "72:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "73:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "73:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "73:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "73:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "75:0": {
+   "effect": "Adds a 40% chance to freeze for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "75:1": {
+   "effect": "Adds 23% attack power at 50% health, increases by 3% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "75:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "75:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "76:0": {
+   "effect": "Adds 23% attack power at 50% health, increases by 3% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "76:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "76:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "76:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "83:0": {
+   "effect": "Adds a 30% chance to weaken enemies to 50% for 57f 1.9s, improves by 7f 0.23s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "83:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "83:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "83:5": {
+   "effect": "5% chance to dodge behemoth enemies' attacks for 30f 1s",
+   "wiki_label": "Behemoth Slayer"
+  },
+  "84:0": {
+   "effect": "Increases knockback chance by 3% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "84:1": {
+   "effect": "Adds a 5% chance to perform a level 3 wave attack, improves by 1.11% per level up to 15%",
+   "wiki_label": "Wave Attack"
+  },
+  "84:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "84:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "84:5": {
+   "effect": "Reduces cost by 100/150/200¢ per level up to 1,000/1,500/2,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "85:0": {
+   "effect": "Increases knockback chance by 3% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "85:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "85:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "85:5": {
+   "effect": "Upgrades chance to slow enemies by 5% per level up to 50%",
+   "wiki_label": "Slow"
+  },
+  "85:6": {
+   "effect": "Decreases time between attacks by 3.6f 0.12s per level up to 36f 1.2s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "86:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "86:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "86:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "86:6": {
+   "effect": "Upgrades chance to slow enemies by 5% per level up to 50%",
+   "wiki_label": "Slow"
+  },
+  "86:7": {
+   "effect": "Reduces cost by 100/150/200¢ per level up to 1,000/1,500/2,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "87:0": {
+   "effect": "Adds a 30% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "87:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "87:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "87:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "105:0": {
+   "effect": "Adds a 40% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "105:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "105:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "105:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "105:5": {
+   "effect": "Decreases time between attacks by 20f 0.67s per level up to 200f 6.67s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "106:0": {
+   "effect": "Adds a 10% chance to pierce shields, improves by 10% per level up to 100%",
+   "wiki_label": "Shield Piercing"
+  },
+  "106:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "106:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "106:3": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "106:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "106:7": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "107:0": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "107:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "107:2": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "107:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "107:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "107:5": {
+   "effect": "Decreases time between attacks by 7f 0.23s, improves by 1f 0.03s for levels 3 and 8, and 2f 0.07s otherwise for a total of 23f 0.77s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "107:7": {
+   "effect": "Adds a 10% chance to create a level 3 mini-surge between 150~850 range, improves by 10% per level up to 100%",
+   "wiki_label": "Mini-Surge"
+  },
+  "124:0": {
+   "effect": "Increases knockback chance by 3% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "124:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "124:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "124:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "124:5": {
+   "effect": "Adds a 10% chance to perform a level 5 mini-wave, improves by 10% per level up to 100%",
+   "wiki_label": "Mini-Wave"
+  },
+  "125:0": {
+   "effect": "Adds a 32% chance to break barriers, improves by 2% per level up to 50%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "125:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "125:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "125:4": {
+   "effect": "Reduces cost by 100/150/200¢ per level up to 1,000/1,500/2,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "134:0": {
+   "effect": "Adds a 40% chance to slow for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "134:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "134:2": {
+   "effect": "Reduces knockback push by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Knockback"
+  },
+  "134:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "134:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "134:5": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "134:6": {
+   "effect": "Adds a 50% chance to curse for 51f 1.7s, improves by 11f 0.37s per level up to 150f 5s",
+   "wiki_label": "Curse"
+  },
+  "135:1": {
+   "effect": "Adds a 100% chance to curse for 30f 1s per level up to 300f 10s",
+   "wiki_label": "Curse"
+  },
+  "135:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "135:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "136:0": {
+   "effect": "Adds a 40% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "136:1": {
+   "effect": "Increases freeze duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Freeze"
+  },
+  "136:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "136:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "136:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "136:5": {
+   "effect": "Adds a 10% chance to perform a level 2 mini-wave, improves by 10% per level up to 100%",
+   "wiki_label": "Mini-Wave"
+  },
+  "136:7": {
+   "effect": "Adds a 4% chance to knockback, improves by 4% per level up to 40%",
+   "wiki_label": "Knockback"
+  },
+  "137:2": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "137:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "137:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "138:0": {
+   "effect": "Adds a 23% chance to knockback, improves by 3% per level up to 50%",
+   "wiki_label": "Knockback"
+  },
+  "138:1": {
+   "effect": "Increases slow duration by 4f 0.13s per level up to 40f 1.33s",
+   "wiki_label": "Slow"
+  },
+  "138:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "138:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "138:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "143:0": {
+   "effect": "Upgrades chance to slow enemies by 3% per level up to 30%",
+   "wiki_label": "Slow"
+  },
+  "143:1": {
+   "effect": "Increases knockback chance by 3% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "143:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "143:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "143:6": {
+   "effect": "Adds a 10% chance to create a level 1 mini-surge between 300~900 range, improves by 10% per level up to 100%",
+   "wiki_label": "Mini-Surge"
+  },
+  "143:7": {
+   "effect": "Reduces cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "145:0": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "145:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "145:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "145:4": {
+   "effect": "Reduces recharge time by 2f 0.07s, improves by 2f 0.07s per level up to 20f 0.67s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "146:0": {
+   "effect": "Adds a 3% chance to create a level 1 surge attack between 400~700 range, improves by 3% per level up to 30%",
+   "wiki_label": "Surge Attack"
+  },
+  "146:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "146:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "146:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "147:0": {
+   "effect": "Adds a 20% chance to dodge attacks for 23f 0.77s, improves by 3f 0.1s per level up to 50f 1.67s",
+   "wiki_label": "Dodge Attack"
+  },
+  "147:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "147:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "147:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "148:0": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "148:1": {
+   "effect": "Reduces knockback push by 5% per level up to 50%",
+   "wiki_label": "Resist Knockback"
+  },
+  "148:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "148:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "148:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "149:0": {
+   "effect": "Upgrades chance to survive lethal strikes by 5% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "149:1": {
+   "effect": "Adds a 2% chance to perform a critical hit",
+   "wiki_label": "Critical"
+  },
+  "149:2": {
+   "effect": "Reduces wave damage by 23%, improves by 3% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "149:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "149:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "150:0": {
+   "effect": "Increases freeze duration by 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "150:1": {
+   "effect": "Reduces knockback push by 23%, improves by 3% per level up to 50%",
+   "wiki_label": "Resist Knockback"
+  },
+  "150:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "150:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "150:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "151:0": {
+   "effect": "Adds a 50% chance to slow for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "151:1": {
+   "effect": "Adds a 3% chance to perform a level 2 wave attack, improves by 3% per level up to 30%",
+   "wiki_label": "Wave Attack"
+  },
+  "151:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "151:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "151:4": {
+   "effect": "Reduces cost by 20/30/40¢ per level up to 200/300/400¢",
+   "wiki_label": "Cost Down"
+  },
+  "152:0": {
+   "effect": "Adds a 20% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "152:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "152:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "152:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "153:0": {
+   "effect": "Upgrades chance to break barriers by 2% per level up to 20%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "153:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "153:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "153:4": {
+   "effect": "Reduces cost by 20/30/40¢ per level up to 200/300/400¢",
+   "wiki_label": "Cost Down"
+  },
+  "158:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "158:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "158:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "159:0": {
+   "effect": "Adds a 40% chance to slow for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "159:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "159:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "159:4": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "161:0": {
+   "effect": "Adds a 5% chance to perform a critical hit",
+   "wiki_label": "Critical"
+  },
+  "161:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "161:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "168:0": {
+   "effect": "Increases slow duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "168:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "168:2": {
+   "effect": "Adds a 30% chance to dodge attacks for 23f 0.77s, improves by 3f 0.1s per level up to 50f 1.67s",
+   "wiki_label": "Dodge Attack"
+  },
+  "168:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "168:4": {
+   "effect": "Reduces cost by 40/60/80¢ per level up to 400/600/800¢",
+   "wiki_label": "Cost Down"
+  },
+  "169:0": {
+   "effect": "Adds a 100% chance to slow Metal enemies for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "169:2": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "169:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "169:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "170:0": {
+   "effect": "Upgrades critical hit chance by 1% per level up to 10%",
+   "wiki_label": "Critical"
+  },
+  "170:2": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "170:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "170:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "171:0": {
+   "effect": "Adds a 14% chance to survive a lethal strike, improves by 4% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "171:1": {
+   "effect": "Increases weaken duration by 3f 0.1s, improves by 3f 0.1s per level up to 30f 1s",
+   "wiki_label": "Weaken"
+  },
+  "171:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "171:3": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "171:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "174:0": {
+   "effect": "Adds a 17% chance to dodge all enemy attacks for 30f 1s, improves by 7% per level up to 80%",
+   "wiki_label": "Dodge Attack"
+  },
+  "174:1": {
+   "effect": "Adds a 28% chance to create a level 5 mini-surge between 500~1,000 range, improves by 8% per level up to 100%",
+   "wiki_label": "Mini-Surge"
+  },
+  "174:2": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "177:0": {
+   "effect": "Adds 5% attack power at 50% health, improves by 5% per level up to 50%",
+   "wiki_label": "Strengthen"
+  },
+  "177:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "177:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "177:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "177:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "180:0": {
+   "effect": "Adds a 23% chance to knockback, improves by 3% per level up to 50%",
+   "wiki_label": "Knockback"
+  },
+  "180:1": {
+   "effect": "Reduces toxic damage by 5% per level up to 50%",
+   "wiki_label": "Resist Toxic"
+  },
+  "180:2": {
+   "effect": "Reduces cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "180:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "180:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "185:0": {
+   "effect": "Adds a 40% chance to freeze for 9f 0.3s per level up to 90f 3s",
+   "wiki_label": "Freeze"
+  },
+  "185:2": {
+   "effect": "Adds 5% attack power at 33% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "185:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "185:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "188:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "188:2": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "188:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "188:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "194:0": {
+   "effect": "Adds a 40% chance to freeze for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Freeze"
+  },
+  "194:1": {
+   "effect": "Adds 23% attack power at 33% health, increases by 3% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "194:2": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "194:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "194:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "194:6": {
+   "effect": "Adds a 10% chance to create a level 1 surge attack between 430~780 range, improves by 10% per level up to 100%",
+   "wiki_label": "Surge Attack"
+  },
+  "195:0": {
+   "effect": "Adds a 40% chance to weaken enemies to 50% for 51f 1.7s, improves by 11f 0.37s per level up to 150f 5s",
+   "wiki_label": "Weaken"
+  },
+  "195:1": {
+   "effect": "Adds a 12% chance to knockback, improves by 2% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "195:2": {
+   "effect": "Adds a 14% chance to survive a lethal strike, improves by 4% per level up to 50%",
+   "wiki_label": "Survives"
+  },
+  "195:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "195:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "195:6": {
+   "effect": "Adds a 5% chance to dodge attacks for 60f 2s, improves by 5% per level up to 50%",
+   "wiki_label": "Dodge Attack"
+  },
+  "196:0": {
+   "effect": "Adds a 30% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "196:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "196:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "197:0": {
+   "effect": "Adds a 30% chance to weaken enemies to 70% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "197:1": {
+   "effect": "Increases slow duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "197:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "197:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "198:0": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "198:1": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "198:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "198:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "199:0": {
+   "effect": "Upgrades chance to freeze enemies by 2% per level up to 20%",
+   "wiki_label": "Freeze"
+  },
+  "199:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "199:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "199:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "203:0": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "203:1": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "203:2": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "203:3": {
+   "effect": "Reduces cost by 40/60/80¢ per level up to 400/600/800¢",
+   "wiki_label": "Cost Down"
+  },
+  "203:4": {
+   "effect": "Reduces recharge time by 20f 0.67s, improves by 20f 0.67s per level up to 200f 6.67s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "203:6": {
+   "effect": "Adds 5% attack power at 50% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "203:7": {
+   "effect": "Adds a 40% chance to slow for 41f 1.37s, improves by 11f 0.37s per level up to 140f 4.67s",
+   "wiki_label": "Slow"
+  },
+  "209:0": {
+   "effect": "Adds a 10% chance to perform a critical hit",
+   "wiki_label": "Critical"
+  },
+  "209:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "209:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "210:0": {
+   "effect": "Reduces toxic damage by 5% per level up to 50%",
+   "wiki_label": "Resist Toxic"
+  },
+  "210:2": {
+   "effect": "Adds a 10% chance to dodge Zombie enemy attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "210:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "210:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "211:1": {
+   "effect": "Adds a 20% chance to freeze for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "211:2": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "211:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "211:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "212:2": {
+   "effect": "Reduces cost by 40/60/80¢ per level up to 400/600/800¢",
+   "wiki_label": "Cost Down"
+  },
+  "212:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "212:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "240:0": {
+   "effect": "Adds a 5% chance to perform a level 3 mini-wave, improves by 5% per level up to 50%",
+   "wiki_label": "Mini-Wave"
+  },
+  "240:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "240:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "240:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "245:0": {
+   "effect": "Adds a 3% chance to pierce shields, improves by 3% per level up to 30%",
+   "wiki_label": "Shield Piercing"
+  },
+  "245:1": {
+   "effect": "Increases knockback chance by 1% per level up to 10%",
+   "wiki_label": "Knockback"
+  },
+  "245:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "245:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "245:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "246:0": {
+   "effect": "Adds a 1% chance to pierce shields, improves by 1% per level up to 10%",
+   "wiki_label": "Shield Piercing"
+  },
+  "246:1": {
+   "effect": "Reduces cost by 20/30/40¢ per level up to 200/300/400¢",
+   "wiki_label": "Cost Down"
+  },
+  "246:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "246:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "247:2": {
+   "effect": "Adds a 20% chance to curse for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Curse"
+  },
+  "247:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "247:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "257:0": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "257:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "257:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "257:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "257:5": {
+   "effect": "5% chance to dodge behemoth enemies' attacks for 30f 1s",
+   "wiki_label": "Behemoth Slayer"
+  },
+  "257:6": {
+   "effect": "Adds a 100% chance to slow enemies for 10f 0.33s, improves by ~2.22f per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "258:0": {
+   "effect": "Adds a 3% chance to create a level 1 surge attack between 200~450 range, improves by 3% per level up to 30%",
+   "wiki_label": "Surge Attack"
+  },
+  "258:2": {
+   "effect": "Adds a 16% chance to break barriers, improves by 6% per level up to 70%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "258:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "258:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "258:5": {
+   "effect": "Decreases time between attacks by 18f 0.6s, improves by 10f 0.33s for levels 2-3, 5-6 and 8-9, 12f 0.4s for levels 4 and 7, and 8f 0.27s for level 10 for a total of 110f 3.67s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "258:6": {
+   "effect": "Reduces cost by 40/60/80¢ per level up to 400/600/800¢",
+   "wiki_label": "Cost Down"
+  },
+  "258:7": {
+   "effect": "Adds a 16% chance to pierce shields, improves by 6% per level up to 70%",
+   "wiki_label": "Shield Piercing"
+  },
+  "259:0": {
+   "effect": "Adds a 40% chance to slow for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "259:1": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "259:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "259:3": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "259:4": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "259:6": {
+   "effect": "Decreases time between attacks by 29f 0.97s, improves by 4f 0.13s at levels 4 and 8, and 5f 0.17s otherwise for a total of 72f 2.4s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "261:1": {
+   "effect": "Adds a 4% chance to pierce shields, improves by 4% per level up to 40%",
+   "wiki_label": "Shield Piercing"
+  },
+  "261:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "261:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "261:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "261:6": {
+   "effect": "Decreases time between attacks by 9.44f 0.31s per level up to 73.16f 2.44s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "270:0": {
+   "effect": "Upgrades movement speed by 2 per level up to 20",
+   "wiki_label": "Move Speed Up"
+  },
+  "270:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "270:2": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "270:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "270:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "271:1": {
+   "effect": "Adds a 32% chance to break Barriers, improves by 2% per level up to 50%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "271:2": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "271:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "271:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "271:5": {
+   "effect": "Adds a 20% chance to dodge enemy attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "271:6": {
+   "effect": "Adds 5% attack power at 50% health, improves by 5% per level up to 50%",
+   "wiki_label": "Strengthen"
+  },
+  "272:0": {
+   "effect": "Upgrades strengthen attack power by 23%, improves by 3% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "272:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "272:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "272:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "272:5": {
+   "effect": "Decreases time between attacks by 6f 0.2s per level up to 60f 2s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "283:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "283:1": {
+   "effect": "Adds a 40% chance to slow for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "283:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "283:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "286:0": {
+   "effect": "Adds a 40% chance to freeze for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Freeze"
+  },
+  "286:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "286:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "286:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "302:0": {
+   "effect": "Adds a 28% chance to perform a level 2 mini-wave, improves by 8% per level up to 100%",
+   "wiki_label": "Mini-Wave"
+  },
+  "302:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "302:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "304:0": {
+   "effect": "Adds a 40% chance to slow for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Slow"
+  },
+  "304:1": {
+   "effect": "Adds a 2% chance to perform a level 4 wave attack, improves by 2% per level up to 20%",
+   "wiki_label": "Wave Attack"
+  },
+  "304:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "304:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "304:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "305:0": {
+   "effect": "Adds a 20% chance to dodge attacks for 23f 0.77s, improves by 3f 0.1s per level up to 50f 1.67s",
+   "wiki_label": "Dodge Attack"
+  },
+  "305:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "305:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "305:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "305:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "306:0": {
+   "effect": "Adds 5% attack power at 43% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "306:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "306:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "306:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "307:0": {
+   "effect": "Adds a 3% chance to perform a savage blow (3x damage), improves by 3% per level up to 30%",
+   "wiki_label": "Savage Blow"
+  },
+  "307:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "307:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "307:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "307:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "308:1": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "308:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "308:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "308:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "310:0": {
+   "effect": "Upgrades chance to slow enemies by 5% per level up to 50%",
+   "wiki_label": "Slow"
+  },
+  "310:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "310:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "311:1": {
+   "effect": "Adds a 2% chance to perform a level 2 wave attack, improves by 2% per level up to 20%",
+   "wiki_label": "Wave Attack"
+  },
+  "311:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "311:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "311:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "312:0": {
+   "effect": "Adds a 4% chance to perform a level 4 mini-wave, improves by 4% per level up to 40%",
+   "wiki_label": "Mini-Wave"
+  },
+  "312:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "312:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "312:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "313:0": {
+   "effect": "Adds a 3% chance to pierce shields, improves by 3% per level up to 30%",
+   "wiki_label": "Shield Piercing"
+  },
+  "313:2": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "313:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "313:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "316:0": {
+   "effect": "Adds a 20% chance to dodge attacks for 23f 0.77s, improves by 3f 0.1s per level up to 50f 1.67s",
+   "wiki_label": "Dodge Attack"
+  },
+  "316:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "316:2": {
+   "effect": "Adds a 3% chance to perform a savage blow (3x damage), improves by 3% per level up to 30%",
+   "wiki_label": "Savage Blow"
+  },
+  "316:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "316:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "322:0": {
+   "effect": "Adds a 2% chance to perform a savage blow (3x damage), improves by 2% per level up to 20%",
+   "wiki_label": "Savage Blow"
+  },
+  "322:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "322:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "325:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "325:2": {
+   "effect": "Adds a 1% chance to perform a savage blow (3x damage), improves by 1% per level up to 10%",
+   "wiki_label": "Savage Blow"
+  },
+  "325:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "325:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "330:2": {
+   "effect": "Reduces Curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "330:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "330:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "334:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "334:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "334:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "334:5": {
+   "effect": "Adds a 5% chance to create a level 1 mini-surge between 150~850 range, improves by 5% per level up to 50%",
+   "wiki_label": "Mini-Surge"
+  },
+  "334:6": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "335:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "335:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "335:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "335:5": {
+   "effect": "Adds a 20% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "335:6": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "336:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "336:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "336:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "336:6": {
+   "effect": "Decreases time between attacks by 8f 0.27s, improves by 3f 0.1s per level up to 35f 1.17s",
+   "wiki_label": "Attack Frequency Up"
+  },
+  "336:7": {
+   "effect": "Adds a 100% chance to slow for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "337:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "337:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "337:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "338:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "338:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "338:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "338:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "338:6": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "338:7": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "341:1": {
+   "effect": "Reduces surge damage by 5% per level up to 50%",
+   "wiki_label": "Resist Surge"
+  },
+  "341:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "341:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "344:0": {
+   "effect": "Increases knockback chance by 2% per level up to 20%",
+   "wiki_label": "Knockback"
+  },
+  "344:2": {
+   "effect": "Adds a 10% chance to create a level 1 mini-surge between 150~450 range, improves by 10% per level up to 100%",
+   "wiki_label": "Mini-Surge"
+  },
+  "344:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "344:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "345:2": {
+   "effect": "Reduces cost by 60/90/120¢ per level up to 600/900/1,200¢",
+   "wiki_label": "Cost Down"
+  },
+  "345:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "345:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "351:1": {
+   "effect": "Adds a 30% chance to slow for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "351:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "351:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "351:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "351:5": {
+   "effect": "Adds a 3% chance to perform a Savage Blow (3x damage), improves by 3% per level up to 30%",
+   "wiki_label": "Savage Blow"
+  },
+  "351:7": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "355:0": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "355:2": {
+   "effect": "Reduces recharge time by 60f 2s per level up to 600f 20s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "355:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "355:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "357:0": {
+   "effect": "Increases knockback chance by 2% per level up to 20%",
+   "wiki_label": "Knockback"
+  },
+  "357:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "357:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "358:0": {
+   "effect": "Upgrades Critical Hit chance by 1% per level up to 10%",
+   "wiki_label": "Critical"
+  },
+  "358:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survive"
+  },
+  "358:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "358:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "358:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "359:0": {
+   "effect": "Adds 5% attack power at 33% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "359:1": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "359:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "359:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "359:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "360:0": {
+   "effect": "Increases slow duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "360:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "361:0": {
+   "effect": "Adds a 50% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "361:1": {
+   "effect": "Adds a 30% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "361:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "361:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "361:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "376:0": {
+   "effect": "Adds a 1% chance to break barriers, improves by 1% per level up to 10%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "376:2": {
+   "effect": "Reduces knockback push by 5% per level up to 50%",
+   "wiki_label": "Resist Knockback"
+  },
+  "376:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "376:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "377:0": {
+   "effect": "Adds a 5% chance to knockback Alien enemies, improves chance by 5% per level up to 50%",
+   "wiki_label": "Knockback"
+  },
+  "377:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "377:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "377:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "396:0": {
+   "effect": "Adds a 50% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "396:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "396:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "396:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "397:2": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "397:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "397:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "401:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "401:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "417:0": {
+   "effect": "Adds 5% attack power at 50% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "417:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "417:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "417:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "427:0": {
+   "effect": "Adds a 20% chance to dodge enemy attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "427:2": {
+   "effect": "Reduces weaken duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Weaken"
+  },
+  "427:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "427:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "431:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "431:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "431:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "436:0": {
+   "effect": "Becomes Strong against Relic enemies",
+   "wiki_label": "Strong Against"
+  },
+  "436:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "436:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "436:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "437:0": {
+   "effect": "Adds a 100% chance to weaken enemies to 50% for 15f 0.5s on 1st and 2nd hits, improves by 15f 0.5s per level up to 150f 5s",
+   "wiki_label": "Weaken"
+  },
+  "437:1": {
+   "effect": "Adds a 50% chance to dodge enemy attacks for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "437:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "437:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "439:0": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "439:1": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "439:2": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "439:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "439:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "439:5": {
+   "effect": "Adds a 5% chance to create a level 1 surge attack between 400~700 range, improves by 5% per level up to 50%",
+   "wiki_label": "Surge Attack"
+  },
+  "456:0": {
+   "effect": "Adds a 50% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "456:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "456:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "456:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "462:1": {
+   "effect": "Increases freeze duration by 9f 0.3s, improves by 9f 0.3s per level up to 90f 3s",
+   "wiki_label": "Freeze"
+  },
+  "462:2": {
+   "effect": "Reduces recharge time by 60f 2s per level up to 600f 20s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "462:3": {
+   "effect": "Upgrades health by 8% per level up to 80%",
+   "wiki_label": "Defense Buff"
+  },
+  "462:4": {
+   "effect": "Upgrades attack power by 8% per level up to 80%",
+   "wiki_label": "Attack Buff"
+  },
+  "467:2": {
+   "effect": "Reduces cost by 80/120/160¢ per level up to 800/1,200/1,600¢",
+   "wiki_label": "Cost Down"
+  },
+  "467:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "467:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "468:1": {
+   "effect": "Adds a 12% chance to knockback, improves by 2% per level up to 30%",
+   "wiki_label": "Knockback"
+  },
+  "468:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "468:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "469:1": {
+   "effect": "Adds a 50% chance to weaken Angel enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "469:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "469:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "482:0": {
+   "effect": "Adds a 100% chance to curse for 10f 0.33s per level up to 100f 3.33s",
+   "wiki_label": "Curse"
+  },
+  "482:1": {
+   "effect": "Adds a 20% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "482:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "482:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "495:1": {
+   "effect": "Adds a 30% chance to slow for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "495:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "495:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "495:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "496:0": {
+   "effect": "Adds a 40% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
+   "wiki_label": "Weaken"
+  },
+  "496:2": {
+   "effect": "Reduces cost by 80/120/160¢ per level up to 800/1,200/1,600¢",
+   "wiki_label": "Cost Down"
+  },
+  "496:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "496:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "502:0": {
+   "effect": "Upgrades chance to dodge attacks by 1% per level up to 10%",
+   "wiki_label": "Dodge Attack"
+  },
+  "502:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "502:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "505:0": {
+   "effect": "Adds a 5% chance to perform a level 3 mini-wave, improves by 5% per level up to 50%",
+   "wiki_label": "Mini-Wave"
+  },
+  "505:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "505:2": {
+   "effect": "Reduces cost by 50/75/100¢ per level up to 500/750/1,000¢",
+   "wiki_label": "Cost Down"
+  },
+  "505:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "505:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "506:0": {
+   "effect": "Upgrades chance to perform a savage blow by 1% per level up to 10%",
+   "wiki_label": "Savage Blow"
+  },
+  "506:3": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "506:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "519:0": {
+   "effect": "Reduces recharge time by 20f 0.67s, improves by 20f 0.67s per level up to 200f 6.67s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "519:2": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "519:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "519:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "522:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "522:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "522:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "523:0": {
+   "effect": "Adds a 5% chance to weaken enemies to 50% for 9f 0.3s, improves by 9f 0.3s per level up to 90f 3s",
+   "wiki_label": "Weaken"
+  },
+  "523:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "523:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "523:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "525:1": {
+   "effect": "Increases curse duration by 3f 0.1s, improves by 2f 0.1s per level up to 30f 1s",
+   "wiki_label": "Curse"
+  },
+  "525:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "525:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "525:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "533:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "533:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "533:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "533:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "533:6": {
+   "effect": "Adds 10% attack power at 1% health, improves by 10% per level up to 100%",
+   "wiki_label": "Strengthen"
+  },
+  "534:1": {
+   "effect": "Adds a 20% chance to slow Relic enemies for 3f 0.1s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "534:2": {
+   "effect": "Adds a 20% chance to weaken Relic enemies to 50% for 3f 0.1s per level up to 30f 1s",
+   "wiki_label": "Weaken"
+  },
+  "534:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "534:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "534:6": {
+   "effect": "Reduces cost by 80/120/160¢ per level up to 800/1,200/1,600¢",
+   "wiki_label": "Cost Down"
+  },
+  "546:0": {
+   "effect": "Adds a 5% chance to perform a level 3 mini-wave, improves by 5% per level up to 50%",
+   "wiki_label": "Mini-Wave"
+  },
+  "546:1": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "546:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "546:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "546:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "559:0": {
+   "effect": "Adds a 4% chance to perform a level 3 wave attack, improves by 4% per level up to 40%",
+   "wiki_label": "Wave Attack"
+  },
+  "559:1": {
+   "effect": "Increases weaken duration by 5f 0.17s per level up to 50f 1.67s",
+   "wiki_label": "Weaken"
+  },
+  "559:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "559:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "569:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "569:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "584:0": {
+   "effect": "Upgrades strengthen attack power by 23%, improves by 3% per level up to 50%",
+   "wiki_label": "Strengthen"
+  },
+  "584:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "584:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "584:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "594:1": {
+   "effect": "Adds a 100% chance to slow for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Slow"
+  },
+  "594:3": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "607:0": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "607:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "607:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "607:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "617:0": {
+   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "617:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "617:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "618:0": {
+   "effect": "Adds a 20% chance to dodge attacks for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Dodge Attack"
+  },
+  "618:2": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "618:3": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "618:4": {
+   "effect": "Reduces recharge time by 30f 1s, improves by 30f 1s per level up to 300f 10s",
+   "wiki_label": "Recover Speed Up"
+  },
+  "619:0": {
+   "effect": "Adds a 50% chance to freeze for 15f 0.5s, improves by 5f 0.17s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "619:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "619:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "619:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "620:0": {
+   "effect": "Adds 5% attack power at 33% health, increases by 5% per level up to 50%",
+   "wiki_label": "Attack Up"
+  },
+  "620:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "620:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "625:0": {
+   "effect": "Adds 100% attack power at 1% health, improves by ~44.44% per level up to 500%",
+   "wiki_label": "Strengthen"
+  },
+  "625:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "625:2": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "625:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "625:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "631:0": {
+   "effect": "Adds a 2% chance to pierce shields, improves by 2% per level up to 20%",
+   "wiki_label": "Shield Piercing"
+  },
+  "631:2": {
+   "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Slow"
+  },
+  "631:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "631:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "632:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "632:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "633:0": {
+   "effect": "Increases curse duration by 3f 0.1s, improves by 3f 0.1s per level up to 30f 1s",
+   "wiki_label": "Curse"
+  },
+  "633:1": {
+   "effect": "Reduces wave damage by 5% per level up to 50%",
+   "wiki_label": "Resist Wave"
+  },
+  "633:2": {
+   "effect": "Reduces deploy cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "633:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "633:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "634:0": {
+   "effect": "Adds 10% attack power at 66% health, improves by 10% per level up to 100%",
+   "wiki_label": "Strengthen"
+  },
+  "634:2": {
+   "effect": "Reduces deploy cost by 70/105/140¢ per level up to 700/1,050/1,400¢",
+   "wiki_label": "Cost Down"
+  },
+  "634:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "634:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "642:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "642:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "642:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "642:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "647:0": {
+   "effect": "Adds a 32% chance to break barriers, improves by 2% per level up to 50%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "647:2": {
+   "effect": "Upgrades chance to perform a savage blow by 1% per level up to 10%",
+   "wiki_label": "Savage Blow"
+  },
+  "647:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "647:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "649:0": {
+   "effect": "Adds a 5% chance to create a level 3 mini-wave, improves by 5% per level up to 50%",
+   "wiki_label": "Mini-Wave"
+  },
+  "649:2": {
+   "effect": "Reduces curse duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Curse"
+  },
+  "649:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "649:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "655:0": {
+   "effect": "Increases slow duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "655:1": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "655:2": {
+   "effect": "Reduces cost by 30/45/60¢ per level up to 300/450/600¢",
+   "wiki_label": "Cost Down"
+  },
+  "655:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "655:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "674:0": {
+   "effect": "Increases slow duration by 3f 0.1s, per level up to 30f 1s",
+   "wiki_label": "Slow"
+  },
+  "674:1": {
+   "effect": "Upgrades movement speed by 1 per level up to 10",
+   "wiki_label": "Move Speed Up"
+  },
+  "674:2": {
+   "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
+   "wiki_label": "Resist Freeze"
+  },
+  "674:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "674:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  }
+ },
  "aligned_units": 136,
  "skipped_units": 54,
  "unresolved_type_ids": {}

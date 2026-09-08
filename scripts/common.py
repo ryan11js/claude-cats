@@ -77,6 +77,17 @@ class PoliteSession:
         return self.get(url, params=params).json()
 
 
+# battlecatsinfo's labels are Traditional Chinese, and several scripts log them
+# while reporting what they derived. On Windows stdout defaults to cp1252, so a
+# print of those names raises UnicodeEncodeError and kills the run. Reconfigure
+# once here rather than depending on PYTHONIOENCODING being set by the caller.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
+
+
 def log(msg: str) -> None:
     print(msg, flush=True)
 

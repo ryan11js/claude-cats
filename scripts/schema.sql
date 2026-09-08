@@ -122,7 +122,12 @@ CREATE TABLE talent (
     name_source   TEXT,          -- wiki-aligned | translated
     kind          TEXT,          -- talent | ultra_talent
     max_level     INTEGER,
-    np_cost_total INTEGER,
+    np_cost_total INTEGER,       -- to take it from unlocked to max level
+    np_cost_first INTEGER,       -- just to unlock it at level 1
+    np_cost_curve TEXT,          -- JSON array, NP per level
+    effect        TEXT,          -- the wiki's sentence, e.g. "Adds 5% attack power at 33% health..."
+    wiki_label    TEXT,          -- what the wiki called it on this unit's page
+    params        TEXT,          -- JSON, battlecatsinfo's raw 8-slot value array
     PRIMARY KEY (unit_id, slot)
 );
 CREATE INDEX idx_talent_name ON talent(name);
@@ -231,6 +236,115 @@ JOIN rating v
  AND v.variant <> 'base'
 JOIN unit u ON u.unit_id = b.unit_id
 WHERE b.variant = 'base';
+
+-- What the user owns, loaded from user/inventory.yaml. Units absent from that file
+-- are absent here, so "not owned" is the absence of a row.
+DROP TABLE IF EXISTS user_unit;
+CREATE TABLE user_unit (
+    unit_id       INTEGER PRIMARY KEY REFERENCES unit(unit_id),
+    owned         INTEGER NOT NULL DEFAULT 1,
+    true_form     INTEGER NOT NULL DEFAULT 0,
+    ultra_form    INTEGER NOT NULL DEFAULT 0,
+    talents       INTEGER NOT NULL DEFAULT 0,
+    ultra_talents INTEGER NOT NULL DEFAULT 0,
+    boosted       INTEGER NOT NULL DEFAULT 0,
+    level         INTEGER,
+    level_source  TEXT     -- implied | explicit; implied is a guess from the flags
+);
+
+-- Everything still available to buy on a unit the user already owns, with what
+-- XSkull's ratings say it is worth and what it costs in materials.
+--
+-- tiers_gained is the drop in tier_rank between the unit's base rating and its
+-- rating in the invested state, on the cumulative list. Positive means better.
+DROP VIEW IF EXISTS my_next_investment;
+CREATE VIEW my_next_investment AS
+SELECT
+    u.unit_id,
+    COALESCE(rb.display_name, u.name_en)          AS unit,
+    u.rarity,
+    d.to_variant                                  AS step,
+    rb.tier                                       AS tier_now,
+    rv.tier                                       AS tier_after,
+    rb.tier_rank - rv.tier_rank                   AS tiers_gained,
+    -- Cost is in different currencies depending on the step: catfruit and XP for a
+    -- form evolution, NP for talents.
+    CASE WHEN d.to_variant IN ('ultra', 'true') THEN e.xp_cost END AS xp_cost,
+    CASE WHEN d.to_variant IN ('ultra', 'true') THEN
+        (SELECT group_concat(m.qty || 'x ' || m.item_name, ', ')
+           FROM evolution_material m
+          WHERE m.unit_id = u.unit_id AND m.to_form = d.to_variant)
+    END AS materials,
+    CASE WHEN d.to_variant = 'ultra_talent' THEN
+        (SELECT SUM(t.np_cost_total) FROM talent t
+          WHERE t.unit_id = u.unit_id AND t.kind = 'ultra_talent')
+    END AS np_cost,
+    uu.level,
+    uu.boosted
+FROM user_unit uu
+JOIN unit u   ON u.unit_id = uu.unit_id
+JOIN rating rb ON rb.unit_id = u.unit_id AND rb.variant = 'base'
+              AND rb.scope = 'cumulative'
+JOIN rating rv ON rv.unit_id = u.unit_id AND rv.scope = 'cumulative'
+              AND rv.variant <> 'base'
+JOIN investment_delta d ON d.unit_id = u.unit_id AND d.to_variant = rv.variant
+                       AND d.scope = 'cumulative'
+LEFT JOIN evolution e ON e.unit_id = u.unit_id AND e.to_form = d.to_variant
+WHERE uu.owned = 1
+  -- only steps not already taken
+  AND ((rv.variant = 'ultra'        AND uu.ultra_form = 0)
+    OR (rv.variant = 'ultra_talent' AND uu.ultra_talents = 0)
+    OR (rv.variant = 'true'         AND uu.true_form = 0));
+
+-- Every talent on a unit the user owns, with what it does and what it costs.
+-- orb_slots is how many Talent Orbs the unit can equip, which XSkull treats as
+-- part of a unit's ceiling (see his /methodology/talent-orbs page in doc).
+DROP VIEW IF EXISTS my_talents;
+CREATE VIEW my_talents AS
+SELECT
+    u.unit_id,
+    COALESCE((SELECT display_name FROM rating r
+               WHERE r.unit_id = u.unit_id AND r.scope = 'cumulative'
+                 AND r.variant = 'base' LIMIT 1), u.name_en) AS unit,
+    u.rarity,
+    u.orb_count       AS orb_slots,
+    t.slot,
+    t.kind,
+    t.name            AS talent,
+    t.max_level,
+    t.np_cost_first,
+    t.np_cost_total,
+    t.effect,
+    uu.talents        AS talents_bought,
+    uu.ultra_talents  AS ultra_talents_bought,
+    uu.level,
+    uu.boosted
+FROM user_unit uu
+JOIN unit u   ON u.unit_id = uu.unit_id
+JOIN talent t ON t.unit_id = u.unit_id
+WHERE uu.owned = 1;
+
+-- Total NP outstanding per owned unit, split by talent kind, for the steps the
+-- user has not bought yet.
+DROP VIEW IF EXISTS my_np_outstanding;
+CREATE VIEW my_np_outstanding AS
+SELECT
+    u.unit_id,
+    COALESCE((SELECT display_name FROM rating r
+               WHERE r.unit_id = u.unit_id AND r.scope = 'cumulative'
+                 AND r.variant = 'base' LIMIT 1), u.name_en) AS unit,
+    u.rarity,
+    u.orb_count AS orb_slots,
+    SUM(CASE WHEN t.kind = 'talent'       THEN t.np_cost_total ELSE 0 END) AS np_talents,
+    SUM(CASE WHEN t.kind = 'ultra_talent' THEN t.np_cost_total ELSE 0 END) AS np_ultra_talents,
+    SUM(t.np_cost_total) AS np_total,
+    MAX(uu.talents)       AS talents_bought,
+    MAX(uu.ultra_talents) AS ultra_talents_bought
+FROM user_unit uu
+JOIN unit u   ON u.unit_id = uu.unit_id
+JOIN talent t ON t.unit_id = u.unit_id
+WHERE uu.owned = 1
+GROUP BY u.unit_id;
 
 -- Documentation for the derived metrics, so answers can cite what they mean and
 -- the definitions can be corrected in one place.

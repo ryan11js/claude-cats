@@ -16,7 +16,9 @@ import os
 import sqlite3
 from pathlib import Path
 
-from common import DB, PARSED, load_all_manifests, log, read_json
+import yaml
+
+from common import DB, PARSED, USER, load_all_manifests, log, read_json
 
 SCHEMA = Path(__file__).parent / "schema.sql"
 FORM_IDX = {"normal": 0, "evolved": 1, "true": 2, "ultra": 3}
@@ -68,7 +70,9 @@ def safe_div(a, b):
 def main() -> None:
     units = json.loads((PARSED / "units.json").read_text(encoding="utf-8"))
     wiki = json.loads((PARSED / "wiki_units.json").read_text(encoding="utf-8"))
-    talent_names = (read_json(PARSED / "talents.json", {}) or {}).get("talents", {})
+    talents_file = read_json(PARSED / "talents.json", {}) or {}
+    talent_names = talents_file.get("talents", {})
+    talent_effects = talents_file.get("effects", {})
     manifest = load_all_manifests()
 
     DB.mkdir(parents=True, exist_ok=True)
@@ -178,13 +182,23 @@ def main() -> None:
 
         for t in tals:
             info = talent_names.get(str(t["type_id"]), {})
+            eff = talent_effects.get(f"{uid}:{t['slot']}", {})
+            curve = t.get("np_cost_curve") or []
             cur.execute(
-                "INSERT OR REPLACE INTO talent VALUES (?,?,?,?,?,?,?,?)",
+                "INSERT OR REPLACE INTO talent (unit_id, slot, type_id, name,"
+                " name_source, kind, max_level, np_cost_total, np_cost_first,"
+                " np_cost_curve, effect, wiki_label, params)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     uid, t["slot"], t["type_id"],
                     info.get("name") or t.get("name_en") or t.get("name_zh"),
                     info.get("source"),
                     t["kind"], t["max_level"], t["np_cost_total"],
+                    curve[0] if curve else None,
+                    json.dumps(curve),
+                    eff.get("effect"),
+                    eff.get("wiki_label"),
+                    json.dumps(t.get("params") or []),
                 ),
             )
 
@@ -293,6 +307,40 @@ def main() -> None:
         "INSERT INTO doc_fts(rowid, title, section, body) "
         "SELECT doc_id, title, section, body FROM doc"
     )
+
+    # --- the user's inventory --------------------------------------------
+    inv_path = USER / "inventory.yaml"
+    n_owned = 0
+    if inv_path.exists():
+        inv = yaml.safe_load(inv_path.read_text(encoding="utf-8")) or {}
+        known = {int(k) for k in units}
+        missing = []
+        for uid, rec in (inv.get("units") or {}).items():
+            uid = int(uid)
+            rec = rec or {}
+            if uid not in known:
+                missing.append(uid)
+                continue
+            cur.execute(
+                "INSERT OR REPLACE INTO user_unit (unit_id, owned, true_form, ultra_form,"
+                " talents, ultra_talents, boosted, level, level_source)"
+                " VALUES (?,?,?,?,?,?,?,?,?)",
+                (
+                    uid,
+                    1 if rec.get("owned") else 0,
+                    1 if rec.get("true_form") else 0,
+                    1 if rec.get("ultra_form") else 0,
+                    1 if rec.get("talents") else 0,
+                    1 if rec.get("ultra_talents") else 0,
+                    1 if rec.get("boosted") else 0,
+                    rec.get("level"),
+                    rec.get("level_source"),
+                ),
+            )
+            n_owned += 1 if rec.get("owned") else 0
+        if missing:
+            log(f"[db] WARNING: inventory lists {len(missing)} unknown unit ids: {missing[:8]}")
+    log(f"[db] {n_owned} owned units from {inv_path.name}")
 
     cfg = (manifest.get("bcinfo") or {}).get("config") or {}
     meta = {

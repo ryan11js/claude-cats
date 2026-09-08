@@ -20,7 +20,7 @@ import re
 from collections import Counter, defaultdict
 
 from common import PARSED, RAW, log, safe_filename, write_json
-from wikitext import split_sections
+from wikitext import split_sections, to_plain
 
 BULLET_RE = re.compile(r"^\*+\s*(.+)$", re.MULTILINE)
 LINK_RE = re.compile(r"\[\[Special Abilities#([^|\]]+)(?:\|([^\]]+))?\]\]")
@@ -95,7 +95,16 @@ def translate_zh(zh: str, lex: dict[str, str]) -> str | None:
 
 
 def wiki_talent_bullets(wikitext: str) -> list[dict]:
-    """Ordered [{anchor, label, np}] from the ==Talents== section."""
+    """Ordered [{anchor, label, effect, np}] from the ==Talents== section.
+
+    A bullet looks like:
+      *'''[[Special Abilities#Strengthen|Strengthen]]''': Adds 5% attack power at
+      33% health, improves by 5% per level up to 50% (Total Cost: 165 NP)
+
+    The effect text is worth keeping verbatim. battlecatsinfo stores the same
+    numbers as an eight-slot integer array whose meaning changes per talent type,
+    so the wiki's sentence is the readable version of it.
+    """
     out: list[dict] = []
     for sec in split_sections(wikitext):
         title = sec["title"].strip().lower()
@@ -109,10 +118,15 @@ def wiki_talent_bullets(wikitext: str) -> list[dict]:
                 continue
             anchor = lm.group(1).strip()
             label = (lm.group(2) or anchor).strip()
+            # Everything between the link and the cost parenthetical is the effect.
+            effect = line[lm.end() : cm.start()]
+            effect = re.sub(r"^\s*'''\s*:?\s*|^\s*:\s*", "", effect)
+            effect = to_plain(effect).strip(" :;,")
             out.append(
                 {
                     "anchor": anchor,
                     "label": re.sub(r"'''|''", "", label).strip(),
+                    "effect": effect or None,
                     "np": int(cm.group(1).replace(",", "")),
                     "section": title,
                 }
@@ -126,6 +140,9 @@ def main() -> None:
 
     label_votes: dict[int, Counter] = defaultdict(Counter)
     anchor_votes: dict[int, Counter] = defaultdict(Counter)
+    # Per (unit, slot) effect text, filled in by a second, more permissive pass.
+    effects: dict[str, dict] = {}
+    per_unit_bullets: dict[str, list[dict]] = {}
     aligned = skipped = 0
 
     for uid, u in units.items():
@@ -140,6 +157,7 @@ def main() -> None:
             continue
         wt = json.loads(fp.read_text(encoding="utf-8")).get("wikitext", "")
         bullets = wiki_talent_bullets(wt)
+        per_unit_bullets[uid] = bullets
         if len(bullets) != len(tals):
             skipped += 1
             continue
@@ -207,10 +225,52 @@ def main() -> None:
 
     all_types = set(zh_by_type)
     missing = sorted(all_types - {int(k) for k in table})
+    # Second pass, effect text only.
+    #
+    # The strict pass above demands the two lists be the same length, which is what
+    # makes the type-to-name mapping trustworthy. But the wiki omits some talents
+    # from its bullet list, notably trait-target Ultra Talents (Akira has "Target
+    # Aku" in the game data and no bullet for it), so whole units get dropped and
+    # lose their effect text with them.
+    #
+    # Here the bullets are matched as a subsequence instead: walk both lists
+    # forward, skipping battlecatsinfo talents the wiki never wrote up. A pairing
+    # is only accepted when the NP cost matches *and* the name we already derived
+    # agrees with what the bullet was called, so a skip cannot silently shift
+    # every later effect onto the wrong talent.
+    def names_agree(tid: int, bullet: dict) -> bool:
+        known = (table.get(str(tid)) or {}).get("name")
+        if not known:
+            return False
+        k = known.lower()
+        return k in (bullet["label"].lower(), bullet["anchor"].lower())
+
+    matched_units = 0
+    for uid, bullets in per_unit_bullets.items():
+        tals = units[uid].get("talents") or []
+        i = 0
+        hits = 0
+        for b in bullets:
+            while i < len(tals):
+                t = tals[i]
+                i += 1
+                if t.get("np_cost_total") == b["np"] and names_agree(t["type_id"], b):
+                    if b["effect"]:
+                        effects[f"{uid}:{t['slot']}"] = {
+                            "effect": b["effect"],
+                            "wiki_label": b["label"],
+                        }
+                    hits += 1
+                    break
+        if hits:
+            matched_units += 1
+
+    log(f"[talents] {len(effects)} effect descriptions across {matched_units} units")
     write_json(
         PARSED / "talents.json",
         {
             "talents": table,
+            "effects": effects,
             "aligned_units": aligned,
             "skipped_units": skipped,
             "unresolved_type_ids": {str(t): zh_by_type[t] for t in missing},
