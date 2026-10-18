@@ -37,6 +37,7 @@ BUILD = [
     ("parse_fandom.py", []),
     ("parse_tierlist.py", []),
     ("resolve_ratings.py", []),
+    ("parse_groups.py", []),
     ("load_db.py", []),
 ]
 

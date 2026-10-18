@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sqlite3
 from pathlib import Path
 
@@ -60,6 +61,35 @@ METRICS = [
 ]
 
 
+PLACEHOLDER_NAME = re.compile(r"^\d+[-_ ]\d+$")      # "733_1", "196-4"
+UNTRANSLATED = re.compile(r"[぀-ヿ㐀-鿿]")  # kana / CJK
+
+
+def usable_name(name: str | None) -> bool:
+    name = (name or "").strip()
+    return bool(name) and not PLACEHOLDER_NAME.match(name) and not UNTRANSLATED.search(name)
+
+
+def form_names(u: dict, w: dict) -> dict[str, str | None]:
+    """English name per form: battlecatsinfo's, else Miraheze's Cat Info names.
+
+    bcinfo leaves about 280 names blank or as placeholders, mostly collab and
+    new units. The wiki's list is only trusted when it has one name per form, so
+    a missing middle name cannot shift the rest onto the wrong form.
+    """
+    forms = u.get("forms") or {}
+    wiki_names = w.get("form_names_info") or []
+    aligned = len(wiki_names) == len(forms)
+    out = {}
+    for form, f in forms.items():
+        name = f.get("name_en")
+        idx = FORM_IDX.get(form, 9)
+        if not usable_name(name) and aligned and usable_name(wiki_names[idx]):
+            name = wiki_names[idx]
+        out[form] = name or None
+    return out
+
+
 def safe_div(a, b):
     try:
         return round(a / b, 4) if a is not None and b else None
@@ -94,11 +124,12 @@ def main() -> None:
         uid = int(uid_s)
         w = wiki_by_id.get(uid, {})
         tals = u.get("talents") or []
+        names = form_names(u, w)
         cur.execute(
             "INSERT INTO unit VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (
                 uid,
-                u.get("name_en"),
+                u.get("name_en") if usable_name(u.get("name_en")) else (names.get("normal") or u.get("name_en")),
                 u.get("name_fandom"),
                 w.get("wiki_title"),
                 w.get("url"),
@@ -131,7 +162,8 @@ def main() -> None:
                 "unit_id": uid,
                 "form": form,
                 "form_idx": FORM_IDX.get(form, 9),
-                "form_name": f.get("name_en"),
+                "form_name": names.get(form),
+                "icon_path": f.get("icon_path"),
                 "hp": f.get("hp"),
                 "attack_power": f.get("attack_power"),
                 "attack_hits": len(f.get("attack_power_hits") or []),
@@ -296,17 +328,24 @@ def main() -> None:
     # --- XSkull ratings ---------------------------------------------------
     ratings = read_json(PARSED / "ratings_resolved.json", {}) or {}
     n_rat = n_chg = 0
+    page_pos: dict[str, int] = {}
     for r in ratings.get("ratings") or []:
+        # Ratings arrive in page order, so a running index per page is its position.
+        slug = r.get("banner_slug") or ""
+        page_order = page_pos.get(slug, 0)
+        page_pos[slug] = page_order + 1
         try:
             cur.execute(
                 "INSERT OR IGNORE INTO rating "
                 "(unit_id, display_name, variant, variant_label, scope, banner_slug,"
-                " tier, tier_rank, resolved_by, source_url) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                " tier, tier_rank, resolved_by, source_url, page_order)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     r.get("unit_id"), r["display_name"], r["variant"], r.get("variant_label"),
                     r.get("scope") or "banner", r.get("banner_slug"), r["tier"], r["tier_rank"],
                     r.get("resolved_by"),
                     f"https://www.battlecatstierlist.com{r.get('banner_slug') or ''}",
+                    page_order,
                 ),
             )
             n_rat += cur.rowcount
@@ -328,6 +367,19 @@ def main() -> None:
         )
         n_chg += 1
     log(f"[db] {n_rat} ratings, {n_chg} rating changes")
+
+    # --- how each unit is obtained ------------------------------------------
+    groups = read_json(PARSED / "unit_groups.json", []) or []
+    cur.executemany(
+        "INSERT OR REPLACE INTO unit_group VALUES (?,?,?,?,?,?,?)",
+        [
+            (g["unit_id"], g["kind"], g["slug"], g["name"], g.get("section"), g.get("sort"),
+             g["source"])
+            for g in groups
+            if str(g["unit_id"]) in units
+        ],
+    )
+    log(f"[db] {len(groups)} unit group memberships")
 
     # --- prose corpus ----------------------------------------------------
     doc_id = 0

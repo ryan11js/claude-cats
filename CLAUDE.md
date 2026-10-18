@@ -56,15 +56,22 @@ and its `ultra` or `ultra_talent` row. Filter it by `scope`.
 - `unit`, one row per unit. `has_true_form`, `has_ultra_form`, `has_talents` and
   `has_ultra_talent` are precomputed.
 - `unit_form`, one row per (unit, form). Timings are **frames at 30 fps**; columns ending
-  `_s` are seconds.
+  `_s` are seconds. `icon_path` is the form's icon (`u/{id}/{form_idx}`, or
+  `s/{egg}/{form_idx}` for Ancient Egg forms).
+- `unit_group`: how a unit is obtained. `kind='category'` for non-Ubers, using XSkull's
+  non-Uber menu (Normal, Crazed, Li'l, Brainwashed, Mythic, Purchasable Specials, Gacha
+  Rares, Gacha Super Rares, Advent Cats, Ancient Eggs) plus extras. `kind='banner'` for
+  Ubers and Legends: the gacha set. Merged from XSkull's pages, battlecatsinfo's gacha
+  data and Miraheze tags; `source` says which agreed. A unit can be in several.
 - `unit_form_trait`, `unit_form_ability`, `unit_form_immunity`: normalised, so "everything
   that slows Aliens" is a single join.
 - `talent`, per unit and slot, with `kind` and `np_cost_total`.
 - `evolution` and `evolution_material`: XP plus exact catfruit and Behemoth Stone counts
   for `to_form` in (`true`, `ultra`). This is the cost side of any investment question.
 - `rating` and `rating_change`. `tier_rank` runs 1 (SSS) to 23 (F-), so **lower is
-  better**. Order by `tier_rank`, never by the `tier` string. `rating_change` has dated
-  moves with XSkull's written reasoning.
+  better**. Order by `tier_rank`, never by the `tier` string. `page_order` is the
+  position on XSkull's page. `rating_change` has dated moves with XSkull's written
+  reasoning.
 - `doc` plus `doc_fts`, 10,141 prose sections:
 
 ```sql
@@ -144,6 +151,34 @@ the user does not own are absent from the file.
 `boosted` is relative to what a unit can receive, not a fixed level. The user's
 definition is in `user/corrections.md`. A boosted unit with no Ultra Form is finished. A
 boosted unit with an unclaimed Ultra Form is not, and that gap is worth pointing out.
+
+## Tier lists
+
+The user is building their own tier lists, in XSkull's visual format but judged on
+content he underweights (4-crown SoL, starred UL, particular advents). The maker is
+`tools/tierlist/serve.py`, and each list lives in `tier_lists/<name>/`
+(`tierlist.json` is the source; `render.py` writes the PNG and `descriptions.md`).
+`tier_lists/README.md` has the conventions: tags `(UF)`, `(UT)`, `(TL)`, `(T)`, dimming,
+and how to write descriptions. When drafting descriptions for the user, follow those
+conventions and draw on the database, not memory.
+
+## Lineups
+
+The lineup builder is `tools/lineup/serve.py`. Sets live in `lineups/<name>/lineups.json`,
+and `lineups/README.md` has the research behind them. Evaluate a lineup with
+`tools/lineup/check.py` (or `engine.evaluate`) rather than reasoning about combos by
+hand. It applies these rules:
+
+- Combos read **page 1 (slots 1–5) only**. A member on page 2 does nothing.
+- A combo member counts at `cat_combo_member.form_idx` **or any later form**.
+- Same-effect combos add together.
+- On 4-crown only Rare and Special cats deploy. Any other rarity can still sit on page 1 for
+  its combo.
+- `unit_form.cost` is the Chapter 1 price. The Organize screen and SoL charge 1.5×, less any
+  Cost Down talent.
+- The Nyanko Ranger combos (ids 249–253, 255) only buff Nyanko Rangers.
+
+`my_combos` ignores both form and row, so use it for ownership, not for "is this combo live".
 
 ## Answering
 

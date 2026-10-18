@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "title": "4 Crown SOL Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "SSS",
+      "color": "sss",
+      "items": [
+        {
+          "id": "p7d07cd27",
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p94428843",
+          "unit_id": 658,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p54d02fa0",
+          "unit_id": 581,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "SS",
+      "color": "ss",
+      "items": [
+        {
+          "id": "p9f7e4ce6",
+          "unit_id": 148,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p23eba25d",
+          "unit_id": 149,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pac2e43e4",
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pc834b1ef",
+          "unit_id": 527,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "S",
+      "color": "s",
+      "items": [
+        {
+          "id": "p6dd45031",
+          "unit_id": 801,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p57c32a23",
+          "unit_id": 653,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p02b2bfb0",
+          "unit_id": 613,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p9cedeef7",
+          "unit_id": 554,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p800fa941",
+          "unit_id": 568,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p672dfe84",
+          "unit_id": 622,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pc021fa97",
+          "unit_id": 312,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pdd60543d",
+          "unit_id": 656,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "a",
+      "items": [
+        {
+          "id": "p87fbb686",
+          "unit_id": 464,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p14ea0a8b",
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p70860ab6",
+          "unit_id": 46,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "paba5ca28",
+          "unit_id": 697,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pc1ee528e",
+          "unit_id": 819,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p0e900084",
+          "unit_id": 452,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pe44a3488",
+          "unit_id": 528,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p180f6234",
+          "unit_id": 531,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "b",
+      "items": [
+        {
+          "id": "p12030080",
+          "unit_id": 25,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p2acbc19c",
+          "unit_id": 854,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pd85dc00c",
+          "unit_id": 728,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p92e3ab27",
+          "unit_id": 41,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pd3b690b8",
+          "unit_id": 50,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p63fbc1f6",
+          "unit_id": 198,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pa8cb771d",
+          "unit_id": 523,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pbd7209e7",
+          "unit_id": 724,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p874bf92b",
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pec7daccd",
+          "unit_id": 324,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p83730560",
+          "unit_id": 851,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pff7d4356",
+          "unit_id": 539,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "c",
+      "items": [
+        {
+          "id": "p60fc96aa",
+          "unit_id": 22,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pfb47b7e1",
+          "unit_id": 56,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p5963da76",
+          "unit_id": 197,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p472d3995",
+          "unit_id": 308,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "color": "d",
+      "items": [
+        {
+          "id": "pde91368c",
+          "unit_id": 172,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p6d3e953b",
+          "unit_id": 48,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pb4e47d32",
+          "unit_id": 51,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p7d36d772",
+          "unit_id": 52,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pe86bf034",
+          "unit_id": 325,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "color": "e",
+      "items": [
+        {
+          "id": "p48fe8367",
+          "unit_id": 376,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p35c22267",
+          "unit_id": 47,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pf37251ef",
+          "unit_id": 495,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "F",
+      "color": "f",
+      "items": [
+        {
+          "id": "p5cc5abb6",
+          "unit_id": 38,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "peb8093a9",
+          "unit_id": 49,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p333ce2cd",
+          "unit_id": 55,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p3d05d82a",
+          "unit_id": 146,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p28c541d1",
+          "unit_id": 58,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p2b71e463",
+          "unit_id": 145,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p01199af4",
+          "unit_id": 147,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {}
+}

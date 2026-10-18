@@ -44,6 +44,9 @@ CREATE TABLE unit_form (
     form                 TEXT NOT NULL,     -- normal | evolved | true | ultra
     form_idx             INTEGER NOT NULL,  -- 0..3, for ordering
     form_name            TEXT,
+    -- Deploy-slot icon on battlecatsinfo: https://battlecatsinfo.github.io/img/{icon_path}.png
+    -- 'u/{unit_id}/{form_idx}', or 's/{egg_id}/{form_idx}' for Ancient Egg forms.
+    icon_path            TEXT,
 
     -- Raw game values (level 1 unless noted). Timings are in frames at 30 fps.
     hp                   INTEGER,
@@ -301,7 +304,8 @@ CREATE TABLE rating (
     tier          TEXT NOT NULL,
     tier_rank     INTEGER NOT NULL,-- 1 = SSS .. 23 = F-
     resolved_by   TEXT,
-    source_url    TEXT
+    source_url    TEXT,
+    page_order    INTEGER          -- position on that page, 0-based, top tier first
 );
 CREATE INDEX idx_rating_unit ON rating(unit_id);
 CREATE INDEX idx_rating_rank ON rating(tier_rank);
@@ -324,6 +328,24 @@ CREATE TABLE rating_change (
 );
 CREATE INDEX idx_change_unit ON rating_change(unit_id);
 CREATE INDEX idx_change_date ON rating_change(changed_on);
+
+-- How a unit is obtained. Non-Ubers get a category from the menu of XSkull's
+-- non-Uber lists (Normal Cats ... Ancient Eggs, plus a few extras); Ubers and
+-- Legend Rares get the gacha banner(s) they are sold in. One unit can be in
+-- several groups. `source` lists every source that agreed (xskull, bcinfo,
+-- miraheze, rarity, fallback). Built by scripts/parse_groups.py.
+DROP TABLE IF EXISTS unit_group;
+CREATE TABLE unit_group (
+    unit_id  INTEGER NOT NULL REFERENCES unit(unit_id),
+    kind     TEXT NOT NULL,   -- category | banner
+    slug     TEXT NOT NULL,   -- advent-cats, dark-heroes, pool-hatsune-miku ...
+    name     TEXT NOT NULL,   -- display name
+    section  TEXT,            -- category: menu | extra; banner: base | collab | seasonal | misc | other
+    sort     INTEGER,         -- display order of the group itself
+    source   TEXT NOT NULL,
+    PRIMARY KEY (unit_id, kind, slug)
+);
+CREATE INDEX idx_group_slug ON unit_group(kind, slug);
 
 -- Convenience view: what each investment step buys, in tiers gained.
 DROP VIEW IF EXISTS investment_delta;

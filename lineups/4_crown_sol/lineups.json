@@ -1,0 +1,710 @@
+{
+  "version": 1,
+  "title": "4-Crown SoL Lineups",
+  "restriction": "4crown",
+  "notes": "Only Rare and Special cats can be deployed on 4-crown; anything else can sit on page 1 for its cat combo (Fandom, Legend Stages). Combos read page 1 only, and a member counts at its form or any later one. The combo-only units used here are ones user/inventory.yaml says you own (Vigler, Gravi, Ravenous Cherry). Most Rare and Special units are not tracked in the inventory, so check you have the rest.",
+  "lineups": [
+    {
+      "id": "l7ef56058",
+      "name": "Early SoL (ch. 1-17)",
+      "purpose": "The Legend Begins to Alcatraz. Traitless, Red and Dark peons at up to 3x magnification, some Floating, the first Kory and Dober P.D waves.",
+      "notes": "XSkull's Perfect Lineup v1.0 is built the same way: two cheap meatshields (Riceball, Jiangshi), Stone Cat as a spammable wall, LKD for Tiny Ancient Hunt, and Vigler on page 1 for the Research M combo that 'drastically benefits Rock and Cameraman'. On 4-crown his Ubers on page 2 are swapped for the Rare and Special units that do the same jobs.\n\nEarly 4-crown magnification is 300% through The Scratching Post and falls to 200% by Alcatraz, so cheap spam beats single big hitters here. Swap Hitman for a second anti-trait unit when a stage has no Traitless threat.",
+      "slots": [
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 581,
+          "form": "evolved",
+          "talents": false,
+          "role": "wall",
+          "note": "216k HP kamikaze, immune to waves, surge, freeze, slow and knockback. Research combos make it spammable."
+        },
+        {
+          "unit_id": 312,
+          "form": "true",
+          "talents": true,
+          "role": "spam backliner",
+          "note": "400-range area damage; talents add Mini-Wave and Survive. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 148,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield / DPS",
+          "note": "Huge HP for 315c and 3.4k DPS; Resistant to Angels."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 658,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Red LD",
+          "note": "Massive Damage to Red with Long Distance. SSS on your 4-crown SoL list."
+        },
+        {
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Traitless LD",
+          "note": "Massive Damage to Traitless, 300 range with LD, immune to waves and freeze."
+        },
+        {
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "role": "rusher / nuker",
+          "note": "15.6k DPS, talents add Explosion. SSS on your 4-crown SoL list."
+        }
+      ]
+    },
+    {
+      "id": "l74b02154",
+      "name": "Mid SoL (ch. 18-33)",
+      "purpose": "Jail Break Tunnel to Axis of Evil. Angels arrive (Gabriel, Mr. Angel), Aliens from Scars of War, Dark brawlers, and Kory / Dober P.D / Pigeon de Sable / Berserkory waves.",
+      "notes": "Li'l Mohawk replaces Boulder as the wave-proof meatshield. Mushroom Cat answers Angels and ignores waves. On the Alien chapters (Scars of War, Sea Polluter, Body & Soul) swap Courier for Royal Guard Cat (528): Massive Damage to Aliens, wave immune.",
+      "slots": [
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 312,
+          "form": "true",
+          "talents": true,
+          "role": "spam backliner",
+          "note": "400-range area damage; talents add Mini-Wave and Survive. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 148,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield / DPS",
+          "note": "Huge HP for 315c and 3.4k DPS; Resistant to Angels."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Angel",
+          "note": "Massive Damage to Angels, immune to waves."
+        },
+        {
+          "unit_id": 658,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Red LD",
+          "note": "Berserkory (160 range) and Two Can (240) are Red wave attackers; Courier's 250 range with LD outranges both."
+        },
+        {
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "role": "rusher / nuker",
+          "note": "15.6k DPS, talents add Explosion. SSS on your 4-crown SoL list."
+        }
+      ]
+    },
+    {
+      "id": "lba6502c4",
+      "name": "Late SoL (ch. 34-49)",
+      "purpose": "Suburbs of the Dead to Laboratory of Relics. Zombies, Sir Metal Seal and Super Metal Hippoe, Aliens, Angels, and the heaviest wave chapters (Mouseyland, Cutpurse Coast). Magnification is back to 100%.",
+      "notes": "A generalist for the last third. Cat Chief keeps Zombies down (Zombie Killer, Soulstrike, Mini-Wave), Royal Guard covers Aliens, Cameraman's critical talent covers metal. For a pure Zombie, Metal or Wave chapter use the specialist lineups below. Awakened Doron (613) is the swap for Bahamut when a stage wants freeze and omni-strike over a rush.",
+      "slots": [
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 312,
+          "form": "true",
+          "talents": true,
+          "role": "spam backliner",
+          "note": "400-range area damage; talents add Mini-Wave and Survive. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 697,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Zombie",
+          "note": "Zombie Killer plus Soulstrike, Massive Damage, Mini-Wave."
+        },
+        {
+          "unit_id": 528,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien",
+          "note": "Massive Damage to Alien and Relic, immune to waves and curse."
+        },
+        {
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Traitless LD",
+          "note": "Wave immune; handles Kory and Dober P.D."
+        },
+        {
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "role": "rusher / nuker",
+          "note": "15.6k DPS, talents add Explosion. SSS on your 4-crown SoL list."
+        }
+      ]
+    },
+    {
+      "id": "l22447b35",
+      "name": "Wave-immune",
+      "purpose": "Wave-heavy stages: Mouseyland (Rickety Coaster has six wave attackers), Cutpurse Coast, Kombu Cape, Weak & Mildly Acidic.",
+      "notes": "Every deployable unit is immune to waves except Ironcat, whose Wave Shield absorbs them for the units behind it (Miraheze: 'the only Wave Shield allowed in 4-Crown Legend stages'). Gravi is on page 1 only for Going Stones (Defense +10%) with Green Shell Cat. Talented Dancer Cat (10) is the cheaper wave-immune swap for Naala. Mouseyland also has Zombies: bring Cat Chief over Mushroom there.",
+      "slots": [
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 324,
+          "form": "true",
+          "talents": false,
+          "role": "wave-immune wall",
+          "note": "64.8k HP, immune to waves, freeze, slow, knockback, warp, weaken. Half of Going Stones."
+        },
+        {
+          "unit_id": 569,
+          "form": "evolved",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Going Stones (Defense Sm, +10%) with Green Shell Cat."
+        },
+        {
+          "unit_id": 819,
+          "form": "evolved",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Immune to waves and freeze, Resistant to Floating and Red."
+        },
+        {
+          "unit_id": 581,
+          "form": "evolved",
+          "talents": false,
+          "role": "wall",
+          "note": "216k HP kamikaze, immune to waves, surge, freeze, slow and knockback. Research combos make it spammable."
+        },
+        {
+          "unit_id": 507,
+          "form": "true",
+          "talents": false,
+          "role": "wave shield",
+          "note": "Wave Shield stops enemy waves at the front line; Resistant, curse and surge immune."
+        },
+        {
+          "unit_id": 528,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien",
+          "note": "Wave immune. Elizabeth the LVIth and Bun Bun Symbiote are Alien wave attackers."
+        },
+        {
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Angel",
+          "note": "Wave immune."
+        },
+        {
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Traitless LD",
+          "note": "Wave immune; Kory and Dober P.D are Traitless."
+        },
+        {
+          "unit_id": 653,
+          "form": "true",
+          "talents": false,
+          "role": "nuker",
+          "note": "9.5k DPS, immune to waves, surge and curse."
+        }
+      ]
+    },
+    {
+      "id": "lf6f0e979",
+      "name": "Metal",
+      "purpose": "Sir Metal Seal (22k-66k HP at 4 crowns) and Super Metal Hippoe: Bionic Seaweed, Electric Bath, Blockchain Twilight, Final Tower, Dead Falls, Utopia Is Over There.",
+      "notes": "Metal enemies take 1 damage from normal hits, so every attacker here has Critical. Page 1 carries +30% research (Cheating Heart? +20, Mini-Saurus +10) so the crit units come back fast. If you have the collab units: Business Partner Cat (822) has Metal Killer, and Crazed Moneko (418) with Superstar Moneko forms Miracle Performance (Critical +2%).",
+      "slots": [
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 46,
+          "form": "true",
+          "talents": true,
+          "role": "crit attacker",
+          "note": "Critical natively and from talents, 18k HP. Half of Mini-Saurus with Li'l Mohawk."
+        },
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 88,
+          "form": "true",
+          "talents": false,
+          "role": "crit meatshield",
+          "note": "Critical, Resistant to Metal, 360c with a 9.3s recharge."
+        },
+        {
+          "unit_id": 379,
+          "form": "true",
+          "talents": false,
+          "role": "crit LD",
+          "note": "Critical with Long Distance, slows Metal."
+        },
+        {
+          "unit_id": 621,
+          "form": "true",
+          "talents": false,
+          "role": "crit backliner",
+          "note": "Critical and Shield Piercing at 400 range."
+        },
+        {
+          "unit_id": 16,
+          "form": "true",
+          "talents": false,
+          "role": "crit tank",
+          "note": "Critical and Mini-Wave on 13.5k HP for 148c; long recharge, so deploy early."
+        }
+      ]
+    },
+    {
+      "id": "l7011187d",
+      "name": "Zombie",
+      "purpose": "Suburbs of the Dead, Walk of Fame, Windless Island. Zombies revive unless finished by Zombie Killer or Soulstrike.",
+      "notes": "Page 1 holds Primal Fear (Resistant M, +20%): Cadaver BearCat, Cat Chief and Ravenous Cherry, whom you own. The Resistant effect only strengthens units that have the Resistant ability, which is Shigong (vs Zombies) here. Every attacker except Mushroom and Bahamut is a Zombie Killer.",
+      "slots": [
+        {
+          "unit_id": 523,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Zombie meatshield",
+          "note": "Resistant to Zombies, Zombie Killer, multi-hit; 360c."
+        },
+        {
+          "unit_id": 531,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Zombie",
+          "note": "Insane Damage to Zombies, Zombie Killer. Primal Fear member."
+        },
+        {
+          "unit_id": 697,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Zombie",
+          "note": "Zombie Killer plus Soulstrike. Primal Fear member."
+        },
+        {
+          "unit_id": 769,
+          "form": "evolved",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Completes Primal Fear."
+        },
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 308,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Zombie CC",
+          "note": "Freezes Zombies, Zombie Killer."
+        },
+        {
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Angel",
+          "note": "Walk of Fame and Windless Island mix in Mr. Angel and Zir Zeal."
+        },
+        {
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "role": "rusher / nuker",
+          "note": "15.6k DPS, talents add Explosion. SSS on your 4-crown SoL list."
+        }
+      ]
+    },
+    {
+      "id": "l780e1302",
+      "name": "Alien",
+      "purpose": "Scars of War, Sea Polluter, Body & Soul, Cutpurse Coast, Area 22, Beyond the Savannah.",
+      "notes": "Royal Guard and Future Cat form Drinking Age (Speed +10%) on page 1 next to Cheating Heart?. Redhead Muscled Yuki is described by Fandom as the best and only anti-Alien freezer on 4-crown. Cutpurse Coast adds Red and Dark wave attackers: swap Chill Cat for Courier there.",
+      "slots": [
+        {
+          "unit_id": 376,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien meatshield",
+          "note": "Strong vs Aliens, immune to slow, warp and weaken; 270c."
+        },
+        {
+          "unit_id": 452,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "105c; Insanely Tough against Metal and Relic. Half of Drinking Age."
+        },
+        {
+          "unit_id": 528,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien",
+          "note": "Massive Damage to Aliens, wave immune. Half of Drinking Age."
+        },
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 38,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien DPS",
+          "note": "Massive Damage to Aliens, 3.5k DPS."
+        },
+        {
+          "unit_id": 197,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien CC",
+          "note": "Slows Aliens from 365 range."
+        },
+        {
+          "unit_id": 340,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Alien CC",
+          "note": "Freezes Aliens; Surge Attacks."
+        },
+        {
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "role": "rusher / nuker",
+          "note": "15.6k DPS, talents add Explosion. SSS on your 4-crown SoL list."
+        }
+      ]
+    },
+    {
+      "id": "l89d7a205",
+      "name": "Angel / Floating",
+      "purpose": "Battle Royale, Shadow Cosmopolis, Axis of Evil, Weak & Mildly Acidic, Windless Island.",
+      "notes": "Little Warriors (Cameraman + Li'l Eraser, Defense +10%) and Cheating Heart? on page 1. Mewtone's 600-range omni-strike targets Floating and Red and outranges Pigeon de Sable (205), though not Sunfish Jones (840).",
+      "slots": [
+        {
+          "unit_id": 210,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "150c, 8s recharge, freeze immune. Half of Little Warriors."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 148,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield / DPS",
+          "note": "Huge HP for 315c and 3.4k DPS; Resistant to Angels."
+        },
+        {
+          "unit_id": 21,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Cheap knockback-immune wall. Also half of Cheating Heart? with Vigler."
+        },
+        {
+          "unit_id": 431,
+          "form": "ultra",
+          "talents": false,
+          "role": "combo only",
+          "note": "Cannot deploy on 4-crown. Here for Cheating Heart? (Research M, +20%) with Riceball."
+        },
+        {
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "role": "meatshield",
+          "note": "Lethal strike survives a hit, so one deploy blocks twice. Half of Tiny Ancient Hunt."
+        },
+        {
+          "unit_id": 211,
+          "form": "true",
+          "talents": true,
+          "role": "anti-Angel",
+          "note": "Strong vs Angels; talents add freeze and Aku targeting."
+        },
+        {
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Angel",
+          "note": "Massive Damage to Angels, wave immune."
+        },
+        {
+          "unit_id": 52,
+          "form": "true",
+          "talents": true,
+          "role": "anti-Floating CC",
+          "note": "Freezes Floating from 300 range."
+        },
+        {
+          "unit_id": 801,
+          "form": "evolved",
+          "talents": false,
+          "role": "backliner",
+          "note": "600 range, omni-strike, slows Floating and Red."
+        }
+      ]
+    },
+    {
+      "id": "l4effea25",
+      "name": "Hybrid: Metal + Wave",
+      "purpose": "Final Tower, Apocalypse Temple, Last Labyrinth and Ends of the Earth: Sir Metal Seal alongside Berserkory, Dober P.D and Pigeon de Sable waves.",
+      "notes": "The overlap of the Metal and Wave lineups. Li'l Mohawk is both wave immune and a crit chipper. Going Stones and Mini-Saurus on page 1, so Gravi is the only combo-only slot.",
+      "slots": [
+        {
+          "unit_id": 209,
+          "form": "true",
+          "talents": true,
+          "role": "meatshield",
+          "note": "45c. Talents give Immune to Waves and Critical, so it walls wave attackers and chips metal."
+        },
+        {
+          "unit_id": 46,
+          "form": "true",
+          "talents": true,
+          "role": "crit attacker",
+          "note": "Half of Mini-Saurus."
+        },
+        {
+          "unit_id": 324,
+          "form": "true",
+          "talents": false,
+          "role": "wave-immune wall",
+          "note": "Half of Going Stones."
+        },
+        {
+          "unit_id": 569,
+          "form": "evolved",
+          "talents": false,
+          "role": "combo only",
+          "note": "Going Stones with Green Shell Cat."
+        },
+        {
+          "unit_id": 581,
+          "form": "evolved",
+          "talents": false,
+          "role": "wall",
+          "note": "216k HP kamikaze, immune to waves, surge, freeze, slow and knockback. Research combos make it spammable."
+        },
+        {
+          "unit_id": 507,
+          "form": "true",
+          "talents": false,
+          "role": "wave shield",
+          "note": "Absorbs waves for the crit units behind it."
+        },
+        {
+          "unit_id": 149,
+          "form": "true",
+          "talents": true,
+          "role": "spam attacker",
+          "note": "Strong vs Floating, Survive; talents add Critical, so it also handles metal."
+        },
+        {
+          "unit_id": 88,
+          "form": "true",
+          "talents": false,
+          "role": "crit meatshield",
+          "note": ""
+        },
+        {
+          "unit_id": 379,
+          "form": "true",
+          "talents": false,
+          "role": "crit LD",
+          "note": ""
+        },
+        {
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "role": "anti-Traitless LD",
+          "note": "Wave immune."
+        }
+      ]
+    }
+  ]
+}

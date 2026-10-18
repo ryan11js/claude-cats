@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "title": "4 Crown SoL Advent Rare Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "SSS",
+      "color": "sss",
+      "items": [
+        {
+          "id": "p54d02fa0",
+          "unit_id": 581,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "SS",
+      "color": "ss",
+      "items": [
+        {
+          "id": "pc834b1ef",
+          "unit_id": 527,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "a",
+      "items": [
+        {
+          "id": "pc1ee528e",
+          "unit_id": 819,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p0e900084",
+          "unit_id": 452,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pe44a3488",
+          "unit_id": 528,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p180f6234",
+          "unit_id": 531,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "b",
+      "items": [
+        {
+          "id": "pec7daccd",
+          "unit_id": 324,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p83730560",
+          "unit_id": 851,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pff7d4356",
+          "unit_id": 539,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {}
+}

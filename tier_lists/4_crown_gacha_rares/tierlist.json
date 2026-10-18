@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "title": "4 Crown SoL Gacha Rare Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "SS",
+      "color": "ss",
+      "items": [
+        {
+          "id": "p9f7e4ce6",
+          "unit_id": 148,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p23eba25d",
+          "unit_id": 149,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "a",
+      "items": [
+        {
+          "id": "p14ea0a8b",
+          "unit_id": 37,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p70860ab6",
+          "unit_id": 46,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "b",
+      "items": [
+        {
+          "id": "p92e3ab27",
+          "unit_id": 41,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pd3b690b8",
+          "unit_id": 50,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p63fbc1f6",
+          "unit_id": 198,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pa8cb771d",
+          "unit_id": 523,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "c",
+      "items": [
+        {
+          "id": "pfb47b7e1",
+          "unit_id": 56,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p5963da76",
+          "unit_id": 197,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p472d3995",
+          "unit_id": 308,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "color": "d",
+      "items": [
+        {
+          "id": "p6d3e953b",
+          "unit_id": 48,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pb4e47d32",
+          "unit_id": 51,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p7d36d772",
+          "unit_id": 52,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pe86bf034",
+          "unit_id": 325,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "color": "e",
+      "items": [
+        {
+          "id": "p48fe8367",
+          "unit_id": 376,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p35c22267",
+          "unit_id": 47,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pf37251ef",
+          "unit_id": 495,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "F",
+      "color": "f",
+      "items": [
+        {
+          "id": "p5cc5abb6",
+          "unit_id": 38,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "peb8093a9",
+          "unit_id": 49,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p333ce2cd",
+          "unit_id": 55,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p3d05d82a",
+          "unit_id": 146,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p28c541d1",
+          "unit_id": 58,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p2b71e463",
+          "unit_id": 145,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p01199af4",
+          "unit_id": 147,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {}
+}

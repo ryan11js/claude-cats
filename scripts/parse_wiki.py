@@ -110,6 +110,11 @@ def parse_unit_page(rec: dict) -> dict | None:
         "timestamp": rec.get("timestamp"),
         "rarity": strip_markup(ci.get("rarity")),
         "categories": [c.strip() for c in strip_markup(ci.get("categories")).split(",") if c.strip()],
+        # Page-level [[Category:...]] tags ("Li'l Cats", "Collaboration Event Cats"),
+        # which say how a unit is obtained. Cat Info's own field only ever says Mythic.
+        "page_categories": sorted(
+            {c.strip() for c in re.findall(r"\[\[\s*Category\s*:\s*([^\]|]+)", wt)}
+        ),
         "form_names_info": [
             strip_markup(ci.get(f"name{i}")) for i in (1, 2, 3, 4) if ci.get(f"name{i}")
         ],

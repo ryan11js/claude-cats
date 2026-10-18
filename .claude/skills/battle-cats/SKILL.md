@@ -76,6 +76,35 @@ filtering. `user_unit` only covers the 207 rated units, so basic Cats are untrac
 and a naive "all members owned" filter would wrongly rule out Cat Clan.
 `known_missing = 0` is the signal that nothing rated is missing.
 
+## Lineups and cat combos
+
+For "build me a lineup" or "is this combo active", use `tools/lineup/check.py`.
+
+```powershell
+.venv\Scripts\python.exe tools\lineup\check.py --units 21,37,312,431:ultra --restriction 4crown --near
+```
+
+It encodes rules that are easy to get wrong from memory:
+
+- Combos only count from **page 1**.
+- A member counts at its form **or later**.
+- Same-effect combos **add**.
+- 4-crown deploys only Rare and Special cats, but any unit on page 1 still gives its combo.
+- Saved sets, including the 4-crown SoL lineups, are in `lineups/`.
+
+## How a unit is obtained
+
+`unit_group` says which gacha banner an Uber or Legend is sold in, and which category a
+non-Uber falls in (Advent Cats, Mythic Cats, Ancient Eggs, Gacha Rares and the rest of
+XSkull's non-Uber menu). Use it for "is X an advent drop", "who else is in Dark Heroes"
+or "list the Mythics" instead of recalling. A unit can sit in several groups.
+
+```sql
+SELECT g.name, u.unit_id, u.name_en, u.rarity
+FROM unit_group g JOIN unit u USING (unit_id)
+WHERE g.kind = 'banner' AND g.slug = 'dark-heroes';
+```
+
 ## Strategy text
 
 Stats describe what a unit does. The prose says whether it matters.

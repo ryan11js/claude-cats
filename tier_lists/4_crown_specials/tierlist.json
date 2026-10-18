@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "title": "4 Crown SoL Special Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "S",
+      "color": "s",
+      "items": [
+        {
+          "id": "pc021fa97",
+          "unit_id": 312,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "c",
+      "items": [
+        {
+          "id": "p60fc96aa",
+          "unit_id": 22,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {}
+}

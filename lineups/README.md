@@ -1,0 +1,190 @@
+# Lineups
+
+Ten-slot lineups with their cat combos, checked against the stage's restriction. Each set
+is a folder: `lineups/<name>/lineups.json` is the source, and Render writes `lineups.md`
+plus one battle-bar PNG per lineup in `img/`.
+
+| Set | What it is |
+|---|---|
+| `4_crown_sol/` | Nine 4-crown Stories of Legend lineups: early, mid and late SoL, wave-immune, metal, zombie, alien, angel/floating, and a metal + wave hybrid. |
+| `perfect_lineup_xskull/` | XSkull's Perfect Lineup v1.0 and v1.6, for reference. Gitignored, like the `*_xskull` tier lists. |
+
+## The builder
+
+```powershell
+.venv\Scripts\python.exe tools\lineup\serve.py        # http://127.0.0.1:8733/
+.venv\Scripts\python.exe tools\lineup\check.py 4_crown_sol --near
+.venv\Scripts\python.exe tools\lineup\check.py --units 21,37,312,431:ultra --restriction 4crown
+.venv\Scripts\python.exe tools\lineup\render.py 4_crown_sol
+```
+
+- **Board.** Page 1 and page 2 of the battle bar, with the Organize-screen price on each icon.
+  - Click a slot, then a pool unit, to place it. You can also drag from the pool, or drag
+    between slots to swap.
+  - `F` cycles form, `T` toggles talents, `Del` clears the slot, and the arrow keys move the
+    selection.
+  - Right-click a slot to empty it.
+- **Restriction.** The second dropdown sets the restriction. Units it forbids show a red
+  COMBO tag: they can't be deployed but still power their combos.
+- **Live combos.** Lists each active effect, totalled across combos.
+- **Near.** Combos one or two changes away: a missing member, a member in too early a form,
+  or a member stuck on page 2. Click a member to fix it.
+- **Combo finder.** Pick an effect (Research Power, Starting Money and so on) to see every
+  combo that gives it, biggest first.
+  - **Add to page 1** fills in the missing members.
+  - "Only combos whose members are all deployable" narrows it to free combos.
+- **Pool filters.**
+  - Rarity and "Targets: trait".
+  - Roles: Deployable, Meatshield (≤375¢, ≤14s), Wave-immune (talents included), Metal
+    (critical or Metal Killer), LD / Omni, CC, Has combos, and On my tier lists.
+  - Sorted by your own tier lists by default.
+- **Inspector.** Shows the selected slot's stats, kit, combos, role and note.
+- **Saving.** Everything autosaves. Undo is `Ctrl+Z`.
+
+## Rules the engine applies
+
+All of these live in `tools/lineup/engine.py`, which the page, the renderer and the checker
+share.
+
+1. **Combos read page 1 only.**
+   - Fandom's Cat Combo page: "When using a combination of certain Cats within the top
+     row". Miraheze on Sakura: "by putting her in the first row, she will activate" it.
+   - A member on page 2 does nothing, and the page flags it.
+2. **A member counts at its form or any later one.** Rich Cat III's evolved form completes
+   Itchy Riches. Its True Form completes both Itchy Riches and Offshore Accounts.
+3. **Same-effect combos add.** Two Research Sm combos give +20%. ThanksFëanor's CatCombo
+   guide: "Combos of the same type stack additively".
+4. **4-crown deploys only Rare and Special.**
+   - Fandom's Legend Stages page: "you can only deploy Special Cats and Rare Cats in
+     4-Crown difficulty, although you can still have units of other rarities in your lineup,
+     allowing you to use all the Cat Combos you want."
+   - Normal, Super Rare, Uber and Legend Rare units can therefore sit on page 1 for combos.
+     Miraheze names Titan, King Dragon, Ogre, Soap and Kotatsu as unusable there.
+5. **Cost.**
+   - The database holds the Chapter 1 price. The Organize screen and SoL charge Chapter 2,
+     which is 1.5x (Gravicci: 2,940 becomes 4,410).
+   - A Cost Down talent is counted at max level when talents are on. Balrog: 3,000¢ becomes
+     2,250¢.
+6. **Nyanko Ranger combos are scoped.**
+   - Blue, Yellow, Green, Pink, Red and Gold Silver Strike only buff Nyanko Rangers.
+     Miraheze, Fedora Cat: "This does not work for non-Ranger units".
+   - Yellow Strike's wave immunity therefore does nothing for a normal lineup, and the
+     engine reports these effects under their own name.
+
+## Research behind the lineups
+
+### XSkull's Perfect Lineup
+
+**Sources.**
+- Intro video, 2025-06-23: <https://www.youtube.com/watch?v=8gwZzGs01xY>
+- v1.6 video, 2026-05-19: <https://www.youtube.com/watch?v=IEUlhw4oLrA>
+- Version doc: <https://docs.google.com/document/d/1DIvUECJp8FMjD5ETI6CUmp_OIBsnFjUktfF4pxBRY18>
+- His reasoning appears only as on-screen text, which was read from the video frames.
+
+**What it is for.** In his words, "a lineup that can beat every non-restriction stage in the
+game with only a few exceptions". He adds: "This lineup was not built for any restriction
+stages."
+
+**v1.0 roles**
+
+| Slot | Unit | Role |
+|---|---|---|
+| Page 1 | Riceball, Jiangshi | Primary meatshields. Their deploys are staggered for a denser wall, and Jiangshi's lethal strike makes one deploy block twice. |
+| Page 1 | Stone Cat | Spammable wall. "With the presence of research combos, Rock becomes an even more obvious pick." |
+| Page 1 | Li'l King Dragon | Spam backliner, chosen partly for Tiny Ancient Hunt with Jiangshi. |
+| Page 1 | Vigler | Midranger, and on page 1 for Cheating Heart? (Research M) with Riceball. |
+| Page 2 | Cameraman | The metal answer through crit, "eliminating the need to waste a whole slot for one trait". |
+| Page 2 | Balrog | The MVP. |
+| Page 2 | Cosmo | A sniper. |
+| Page 2 | Dark Phono | Control, which also covers the rusher role. |
+| Page 2 | Lasvoss | Nuker. |
+
+**v1.6.** He drops Dark Phono ("usefulness has expired") and calls six units essential:
+Jiangshi, Kasa Jizo, Lunos, Staal, Dark Lunos and Luna. "The other 4 slots are free." No
+combos remain in this version.
+
+**Principles the 4-crown lineups carry over**
+
+- **Kill fast.** "You can't lose if the enemies are dead."
+- **Cheap spam keeps a lineup affordable.** "Units like LKD and Cameraman also make this
+  lineup much cheaper, useful on any stage that tries to rush us down."
+- **Compress roles.** One unit covering two jobs (Cameraman: floating plus metal; Jiangshi:
+  two meatshields in one) frees a slot.
+- **Spend page 1 on combos when they pay.** Research combos make walls like Stone Cat
+  spammable.
+- **Build around roles, not traits.** "Building lineups around one trait is a really bad idea
+  because most stages have multiple traits… Build lineups around role/ stage archetypes."
+  The trait lineups in `4_crown_sol/` are for chapters where one trait dominates. The
+  early/mid/late lineups are the role-based defaults.
+
+### Meta combos
+
+**Research.** Combos that lower recharge are the backbone of meatshield spam. Wiki prose
+pairs Biohazard + Bony Bone with Ramen, Stone Cat and Cameraman again and again.
+
+| Combo | Effect | Members | Cost in slots |
+|---|---|---|---|
+| Cheating Heart? | Research M | Riceball + Vigler | One combo-only slot |
+| Mini-Saurus | Research Sm | Catasaurus + Li'l Mohawk | Both deployable |
+| Biohazard | Research Sm | Mr. + Zombie Cat | Both deployable |
+| Bony Bone | Research Sm | Skelecat + Necro-Dancer | Both deployable |
+| Kimono Champs | Research L | — | Needs Himeyuri, whom you own |
+| Bad Guys | Research L | — | Needs Lasvoss, whom you own |
+
+Kimono Champs and Bad Guys each cost three page-1 slots, two of them weak units.
+
+**Attack and defense.**
+
+| Combo | Effect | Members |
+|---|---|---|
+| Tiny Ancient Hunt | Attack Sm | Jiangshi + LKD |
+| Little Warriors | Defense Sm | Cameraman + Li'l Eraser |
+| Going Stones | Defense Sm | Green Shell Cat + Gravi |
+
+All of these use units the lineups want anyway.
+
+**Money.**
+- Offshore Accounts plus Itchy Riches come from one Rich Cat III slot: +500 starting money
+  and +1 worker level.
+- Cat Transport is Courier plus Mighty Aethur.
+- Dark Contract (Starting Money L) takes three deployable members plus Vega.
+
+**Trait boosts.** Primal Fear (Resistant M) is Cadaver BearCat, Cat Chief and Ravenous
+Cherry. The Resistant effect only strengthens units that have the Resistant ability.
+
+### 4-crown Stories of Legend
+
+**Magnification.** Fandom gives ×3 at the start of SoL. The map data shows 300% through The
+Scratching Post (ch. 14), 200% for Parthenon to Alcatraz, then a slide to 100% from Body & Soul
+(ch. 27) on. Early 4-crown stages are proportionally the hardest.
+
+**Enemy profile by chapter.** Counted from `stage_enemy`; SoL is maps 0–48.
+
+| Chapters | Main threats |
+|---|---|
+| 1–17, The Legend Begins to Alcatraz | Traitless, Red and Dark peons, some Floating. |
+| 18–33, Jail Break Tunnel to Axis of Evil | Angels (Gabriel, Mr. Angel) arrive. Aliens from Scars of War. Dark brawlers. Kory, Dober P.D, Pigeon de Sable and Berserkory waves. |
+| 34–49, Suburbs of the Dead to Laboratory of Relics | Zombies (Suburbs of the Dead, Mouseyland, Walk of Fame, Windless Island). Metal: Sir Metal Seal at 22k–66k HP and Super Metal Hippoe (Quarantine Isles, Above & Below, Singularityville, Ends of the Earth). Aliens (Cutpurse Coast, Area 22, Beyond the Savannah). Wave-dense chapters: Mouseyland's Rickety Coaster has six wave attackers. |
+
+**Deployable answers named in the wiki prose.**
+- Mightycat line as the only Wave Shield.
+- Redhead Muscled Yuki as the only alien freezer.
+- Li'l King Dragon as "one of the best non-Mythic ranged attackers".
+- Talented Dancer Cat and Mushroom Cat as wave-immune attackers.
+- Mewtone as the backliner the 4-crown pool otherwise lacks.
+- Doguemon as a tank that resists Relics.
+- Kerihime, Nyamusu and Crazed Moneko as substitutes for Super Rares.
+
+## Writing a lineup by hand
+
+`lineups.json` is safe to edit:
+
+```json
+{"version": 1, "title": "...", "restriction": "4crown", "notes": "...",
+ "lineups": [{"id": "l1a2b3c4", "name": "...", "purpose": "...", "notes": "...",
+              "slots": [{"unit_id": 21, "form": "true", "talents": false,
+                         "role": "meatshield", "note": "..."}, null, ...]}]}
+```
+
+`slots` has ten entries: 0–4 are page 1, 5–9 page 2. `form` is `normal`, `evolved`, `true` or
+`ultra`. The restriction keys are in `engine.RESTRICTIONS`.

@@ -259,6 +259,11 @@ def main() -> None:
         max_base = int(cell("max_base_level") or 0)
         max_plus = int(cell("max_plus_level") or 0)
 
+        # Ancient Eggs show egg sprites for their early forms, keyed by egg id
+        # rather than unit id. Same rule as battlecatsinfo's `get icon()` in
+        # logic/unit.mjs: /img/s/{egg}/{form} where an egg id exists, else /img/u/.
+        egg_ids = [int(x) for x in cell("egg_id").split(",") if x.strip().isdigit()]
+
         u: dict[str, Any] = {
             "unit_id": uid,
             "rarity_idx": rarity_idx,
@@ -319,6 +324,9 @@ def main() -> None:
             form = {
                 "form": FORM_ORDER[idx],
                 "name_en": en_names[idx] if idx < len(en_names) else None,
+                "icon_path": (
+                    f"s/{egg_ids[idx]}/{idx}" if idx < len(egg_ids) else f"u/{uid}/{idx}"
+                ),
                 "hp": hp,
                 "attack_power_hits": atk_hits,
                 "attack_power": atk_total,

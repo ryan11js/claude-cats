@@ -40,6 +40,7 @@ FLOORS = {
     "map": 1000,
     "cat_combo": 200,
     "cat_combo_member": 500,
+    "unit_group": 700,
 }
 
 results: list[tuple[str, str, str]] = []
@@ -119,6 +120,16 @@ def main() -> None:
     dangling = one("SELECT COUNT(*) FROM rating r LEFT JOIN unit u USING(unit_id) "
                    "WHERE r.unit_id IS NOT NULL AND u.unit_id IS NULL")
     check("FAIL", "no ratings pointing at unknown units", dangling == 0, f"{dangling} rows")
+
+    # --- groups and icons (tier list maker) ----------------------------------
+    no_banner = one("SELECT COUNT(*) FROM unit u WHERE u.rarity IN ('Uber Rare','Legend Rare')"
+                    " AND u.wiki_title IS NOT NULL AND u.unit_id NOT IN"
+                    " (SELECT unit_id FROM unit_group WHERE kind='banner')")
+    check("FAIL", "every wiki-backed Uber/Legend has a banner", no_banner == 0, f"{no_banner} without")
+    menu = one("SELECT COUNT(DISTINCT slug) FROM unit_group WHERE kind='category' AND section='menu'")
+    check("FAIL", "all 10 non-Uber menu categories populated", menu == 10, f"{menu} of 10")
+    no_icon = one("SELECT COUNT(*) FROM unit_form WHERE icon_path IS NULL")
+    check("FAIL", "every form has an icon path", no_icon == 0, f"{no_icon} without")
 
     # --- FTS ---------------------------------------------------------------
     fts_n = one("SELECT COUNT(*) FROM doc_fts")

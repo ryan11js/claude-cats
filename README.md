@@ -22,7 +22,7 @@ scrapers run locally and need no proxy, no Cloudflare solver and no headless bro
 
 ## Setup
 
-Needs Python 3.12 and git.
+Needs Python 3.10 or newer, and git.
 
 ```powershell
 python -m venv .venv
@@ -38,6 +38,7 @@ wikis are diffed by revision ID and the tier list by content hash.
 .venv\Scripts\python.exe scripts\query.py "SELECT name_en, rarity FROM unit LIMIT 5"
 .venv\Scripts\python.exe scripts\query.py --schema
 python tools\inventory\serve.py
+.venv\Scripts\python.exe tools	ierlist\serve.py
 ```
 
 ## Sources
@@ -98,7 +99,8 @@ parsed/     normalised JSON, including the derived ID-to-name tables
 db/         bc.sqlite, with FTS5 over all prose
 user/       your inventory, corrections and alias rulings; these override the sources
 scripts/    fetch_* then parse_*/derive_* then load_db then verify, driven by update.py
-tools/      the inventory checklist web UI
+tools/      the inventory checklist and the tier list maker (both local web UIs)
+tier_lists/ one folder per tier list: tierlist.json, the rendered PNG, descriptions.md
 ```
 
 `raw/`, `parsed/` and `db/` are gitignored. The repository holds the pipeline, not the

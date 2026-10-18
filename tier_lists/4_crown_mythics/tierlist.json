@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "title": "4 Crown SoL Mythic Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "SSS",
+      "color": "sss",
+      "items": [
+        {
+          "id": "p7d07cd27",
+          "unit_id": 25,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "SS",
+      "color": "ss",
+      "items": [
+        {
+          "id": "p6dd45031",
+          "unit_id": 801,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "S",
+      "color": "s",
+      "items": [
+        {
+          "id": "p57c32a23",
+          "unit_id": 653,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p9cedeef7",
+          "unit_id": 554,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pb676be1c",
+          "unit_id": 771,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "a",
+      "items": [
+        {
+          "id": "p9553702b",
+          "unit_id": 532,
+          "form": "true",
+          "talents": false,
+          "standing": 1,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p2e574b5d",
+          "unit_id": 130,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p2acbc19c",
+          "unit_id": 854,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p672dfe84",
+          "unit_id": 622,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p87fbb686",
+          "unit_id": 464,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "b",
+      "items": [
+        {
+          "id": "p12030080",
+          "unit_id": 25,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pd85dc00c",
+          "unit_id": 728,
+          "form": "evolved",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p3be92ece",
+          "unit_id": 24,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p4f97cdcd",
+          "unit_id": 462,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p800fa941",
+          "unit_id": 568,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p02b2bfb0",
+          "unit_id": 613,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "c",
+      "items": [
+        {
+          "id": "pb4629e1a",
+          "unit_id": 323,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pd54882ed",
+          "unit_id": 268,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p638f3368",
+          "unit_id": 691,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p017f6ab5",
+          "unit_id": 352,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "color": "d",
+      "items": [
+        {
+          "id": "p9078fea6",
+          "unit_id": 426,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pc460b482",
+          "unit_id": 383,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "pde91368c",
+          "unit_id": 172,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "color": "e",
+      "items": [
+        {
+          "id": "pe0919a16",
+          "unit_id": 437,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {
+    "25": {
+      "description": {
+        "true": "A rusher with monumental speed and DPS. Explosion doubles his damage and adds pierce, making him the strongest offensive unit allowed in 4-crown. Levels help him least of any Mythic (x1.29 from 30 to 50), so max Explosion first.",
+        "evolved": "A backliner with a 110K nuke every 20 seconds at 450 range. Extremely long foreswing and slow movement. Rated without his True Form."
+      }
+    },
+    "801": {
+      "description": "A super backliner with 600 range and no blindspot, in a restriction where almost nothing else stands that far back. Slows Red and Floating, which bring a major threat to half of SoL 18-49, and outranges nearly all of them. Hits for 59K at Lv50."
+    },
+    "653": {
+      "description": "A Long Distance mid-ranger with the best raw stats after Bahamut, at 135K HP at Lv50. No Relics appear in SoL, so it plays as a generalist: it tanks the short-ranged pushers that dominate these stages while its LD hits past them. Real DPS is about a third of its listed figure."
+    },
+    "554": {
+      "description": "A bulky backliner whose surges deal steady damage to everything. Slow and curse only affect Relic and Aku, which never appear in SoL, but 140K HP and generalist surge DPS keep him valuable."
+    },
+    "771": {
+      "description": "A tanky crowd controller whose LD explosions slow every trait except Traitless, so she has a target in roughly three quarters of these stages. 165K HP lets her hold the line against most pushers."
+    },
+    "532": {
+      "description": "A generalist backliner with 460 range and weaken against everything but Metal. Stats identical to Awakened Ururun with 10 more range. Fragile at 57K HP, so levels matter."
+    },
+    "130": {
+      "description": "The 4-crown SoL backliner standard. 450 range, rapid hits and knockback against everything but Metal, but low HP and a long recharge. Awakened Urs does the same job slightly better."
+    },
+    "854": {
+      "description": "A mid-ranged tank against Red, Angel and Alien, which bring a major threat to over half of these stages. 167K HP with weaken and curse at about 60% uptime. Slow, so anything that outranges him gets the first hit."
+    },
+    "622": {
+      "description": "Juggles Traitless with guaranteed knockback, strong against and surges. Excellent against R.Ost, Kory, Dober P.D and Rain D., all frequent here. Outranged by Master A., THE SLOTH, Camelle, Mr. Mole and Henry."
+    },
+    "464": {
+      "description": "A Traitless tank with 157K HP at Lv50 and an 80-second recharge. Traitless is the most common threat trait in SoL 18-49, which keeps him busy."
+    },
+    "728": {
+      "description": "A rapid-hitting rusher who freezes Angels, a major threat in about a fifth of these stages. 149K HP and a weaken conjure make him a solid Angel answer."
+    },
+    "24": {
+      "description": "Talents add 80% attack and HP and up to 1,000 off her cost. A cheap, fast mid-ranger that freezes everything but Metal."
+    },
+    "462": {
+      "description": "With talents, a 575-range super backliner dealing about 290K per hit to Traitless. Outranges Master A., THE SLOTH, Camelle, Mr. Mole and Henry, which Jagando cannot. Long foreswing, and a hard unlock."
+    },
+    "568": {
+      "description": "A fast rusher with 20K DPS at Lv50 but only 175 range and 49K HP. Her Relic damage does nothing in SoL, so she plays as a weaker Awakened Bahamut."
+    },
+    "613": {
+      "description": "A kamikaze who lands one surge and disappears. Freeze and knockback only touch Relics, so in SoL he is a 30K chipper on a short recharge. His huge HP is irrelevant because he dies when he attacks."
+    },
+    "323": {
+      "description": "A 400-range backliner immune to waves, with Zombie Killer. Kory, Berserkory and Dober P.D bring waves to many of these stages. Slow attack rate; needs protection."
+    },
+    "268": {
+      "description": "A Long Distance backliner with good mobility but only 5K DPS and 49K HP at Lv50. Her Relic weaken does nothing in SoL."
+    },
+    "691": {
+      "description": "A bulky backliner with 400 range and big hits. Its Relic damage does nothing in SoL, leaving average generalist stats and very poor speed."
+    },
+    "352": {
+      "description": "A cheap, fast-recharging wave attacker. Waves reach bosses through their peons, but 255 range leaves him exposed."
+    },
+    "426": {
+      "description": "A fast melee rusher with 108K HP and 12K DPS at Lv50. Honest stats, but Bahamut and the Rare rushers do the job better."
+    },
+    "383": {
+      "description": "A suicidal LD rusher whose Relic damage does nothing in SoL. Low damage per hit."
+    },
+    "172": {
+      "description": "A 551-range backliner with an unreliable slow and very low damage. Newtone does everything he does, better."
+    },
+    "437": {
+      "description": "An 850-range omni strike with guaranteed knockback, plus weaken with talents. A recharge of nearly five minutes keeps him niche."
+    }
+  }
+}

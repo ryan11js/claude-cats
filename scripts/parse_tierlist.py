@@ -100,15 +100,25 @@ def split_units(blob: str) -> list[str]:
 
 
 def page_blocks(html: str) -> list[dict]:
-    """Content elements in document order: headings, paragraphs, and their links."""
+    """Content elements in document order: headings, paragraphs, and their links.
+
+    `text` joins every text node with a space, which keeps tier lines splittable
+    but breaks words that Google Sites wraps in several spans ("d amage",
+    "Alien ."). `prose` keeps the page's own whitespace instead, so it reads
+    correctly; it is only used for unit-card descriptions, where no structure
+    has to be recovered from it.
+    """
     soup = BeautifulSoup(html, "lxml")
+    for br in soup.find_all("br"):
+        br.replace_with("\n")
     out: list[dict] = []
     for el in soup.select("h1, h2, h3, h4, p.zfr3Q"):
         text = " ".join(el.get_text(" ", strip=True).split())
         if not text:
             continue
+        prose = " ".join(el.get_text("").split())
         links = [a.get("href", "") for a in el.select("a[href]")]
-        out.append({"tag": el.name, "text": text, "links": links})
+        out.append({"tag": el.name, "text": text, "prose": prose, "links": links})
     return out
 
 
@@ -159,7 +169,7 @@ def parse_page(path, slug: str) -> dict:
             if mira:
                 cur_unit["wiki_title"] = mira[0]
             elif not text.startswith("http"):
-                cur_unit["description"] = (cur_unit["description"] + " " + text).strip()
+                cur_unit["description"] = (cur_unit["description"] + " " + b["prose"]).strip()
         elif len(text) > 40:
             prose.append({"section": section, "text": text})
 

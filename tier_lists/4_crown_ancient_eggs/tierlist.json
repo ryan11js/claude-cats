@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "title": "4 Crown SoL Ancient Egg Tier List",
+  "list_sep": ": ",
+  "layout": {
+    "per_row": 8
+  },
+  "tiers": [
+    {
+      "label": "SSS",
+      "color": "sss",
+      "items": [
+        {
+          "id": "p94428843",
+          "unit_id": 658,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "SS",
+      "color": "ss",
+      "items": [
+        {
+          "id": "pac2e43e4",
+          "unit_id": 700,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "S",
+      "color": "s",
+      "items": [
+        {
+          "id": "pdd60543d",
+          "unit_id": 656,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "a",
+      "items": [
+        {
+          "id": "paba5ca28",
+          "unit_id": 697,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "b",
+      "items": [
+        {
+          "id": "pbd7209e7",
+          "unit_id": 724,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
+          "id": "p874bf92b",
+          "unit_id": 676,
+          "form": "true",
+          "talents": false,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        }
+      ]
+    }
+  ],
+  "units": {}
+}
