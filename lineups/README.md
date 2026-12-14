@@ -41,6 +41,51 @@ plus one battle-bar PNG per lineup in `img/`.
 - **Inspector.** Shows the selected slot's stats, kit, combos, role and note.
 - **Saving.** Everything autosaves. Undo is `Ctrl+Z`.
 
+## Stage planner
+
+```powershell
+.venv\Scripts\python.exe tools\lineup\plan.py "Rickety Coaster"              # highest crown
+.venv\Scripts\python.exe tools\lineup\plan.py "Rickety Coaster" --crown 1 --ubers 4
+.venv\Scripts\python.exe tools\lineup\plan.py 35001 --save stage_plans
+```
+
+The builder's **Plan stage** tab does the same: search a stage, pick the crown, set
+**Uber carry**, and the plan is added to the set as a new lineup, with each slot's reason in
+its note. `tools/lineup/planner.py` explains the method. In short:
+
+- **Stage.** Each enemy at its spawn magnification times the crown's (`map.stars`), ranked
+  by threat, sqrt(HP × DPS). The 4th crown applies the Rare + Special rule.
+- **Ownership.** Every non-limited non-Uber counts as owned, in max form with talents at
+  Lv50. Ubers and Legends come from `user/inventory.yaml`.
+- **Uber carry.** The most Ubers and Legends the plan may deploy. Locked to 0 on 4-crown,
+  where they can still sit on page 1 for a combo (Vigler for Cheating Heart?).
+- **Picks.** Two meatshields first, then units added one at a time by what they add over
+  the units already picked: trait multipliers, Metal only taking crits, outranging,
+  crowd control and immunity to what the stage does. Your 4-crown tier placements break
+  ties and protect units from being evicted for a combo.
+- **Meta combos.** Each meta combo is tried in order of its combo-tier score. It goes in if
+  its value beats the change in the lineup's score from the units it adds and evicts. The
+  plan's notes show that arithmetic for every combo, taken or skipped.
+- Every weight is a named constant at the top of `planner.py`. They are judgment calls.
+
+## Combo tier list
+
+Open **Combo tiers** in the builder's top bar (`http://127.0.0.1:8733/combos`), or run
+`python tools/lineup/combos.py 4crown` in the terminal. `tools/lineup/combos.py` scores
+every combo under a restriction:
+
+- **Effect value.** Research Power and Unit Attack weigh most. Boosts to an ability count
+  only when the lineup has that ability.
+- **Dead slots.** Each member costs 1 minus its quality. Quality comes from your 4-crown
+  tier lists under 4-crown, XSkull otherwise. A member the restriction will not deploy is a
+  full dead slot.
+- **Sharing.** A combo earns a bonus for members that also power other worthwhile combos.
+
+With no restriction, Cheating Heart? is SSS, because Riceball and Vigler both earn their
+slots. On 4-crown it drops to A, because Vigler cannot deploy there. Set your own tier on any
+combo; overrides are saved per restriction in `lineups/_combo_tiers.json` and win over
+the computed tier.
+
 ## Rules the engine applies
 
 All of these live in `tools/lineup/engine.py`, which the page, the renderer and the checker

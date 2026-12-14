@@ -230,6 +230,10 @@ def load_catalog() -> dict:
         if b is None or r["tier_rank"] < b["rank"]:
             banner_xs[r["unit_id"]] = {"tier": r["tier"], "rank": r["tier_rank"]}
 
+    for r in con.execute("SELECT unit_id, is_limited FROM unit"):
+        if r["unit_id"] in by_id:
+            by_id[r["unit_id"]]["limited"] = bool(r["is_limited"])
+
     rated = set(xs)
     inv = _inventory()
     mine = _my_tiers()

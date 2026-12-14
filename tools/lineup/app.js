@@ -91,6 +91,7 @@ async function boot() {
   for (const [k, r] of Object.entries(CAT.restrictions)) $("#restriction").append(h("option", { value: k }, r.label));
   buildPoolBar();
   buildFinder();
+  buildPlanner();
   await loadSets();
   bindUi();
 }
@@ -488,6 +489,94 @@ function renderCoverage() {
   if (!abil.length) box.append(h("div", { class: "empty" }, "No notable abilities yet."));
 }
 
+// ---- stage planner (planner.py) ----------------------------------------------
+const plan = { stages: new Map(), stage: null, timer: null };
+
+function buildPlanner() {
+  const inp = $("#planStage"), crown = $("#planCrown"), ub = $("#planUbers");
+  const pick = () => {
+    const st = plan.stages.get(inp.value);
+    plan.stage = st || null;
+    $("#planGo").disabled = !st;
+    crown.innerHTML = "";
+    const n = st ? st.crowns : 1;
+    for (let c = 1; c <= n; c++) crown.append(h("option", { value: c }, c === 4 ? "4 (Rare + Special only)" : String(c)));
+    crown.value = String(n);
+    lockUbers();
+  };
+  const lockUbers = () => {
+    const four = crown.value === "4";
+    ub.disabled = four;
+    if (four) ub.value = 0;
+    $("#planUbersVal").textContent = ub.value;
+  };
+  inp.addEventListener("input", () => {
+    clearTimeout(plan.timer);
+    if (plan.stages.has(inp.value)) return pick();
+    plan.timer = setTimeout(async () => {
+      const q = inp.value.trim();
+      if (q.length < 2) return;
+      const list = await (await fetch(`/stages?q=${encodeURIComponent(q)}`)).json();
+      const dl = $("#planStages");
+      dl.innerHTML = "";
+      plan.stages.clear();
+      for (const st of list) {
+        const label = `${st.name} (${st.map}) #${st.stage_id}`;
+        plan.stages.set(label, st);
+        dl.append(h("option", { value: label }));
+      }
+      pick();
+    }, 200);
+  });
+  inp.addEventListener("change", pick);
+  crown.addEventListener("change", lockUbers);
+  ub.addEventListener("input", () => { $("#planUbersVal").textContent = ub.value; });
+  $("#planGo").addEventListener("click", runPlan);
+}
+
+async function runPlan() {
+  if (!plan.stage) return;
+  $("#planStatus").textContent = "Planning…";
+  $("#planGo").disabled = true;
+  try {
+    const r = await (await fetch("/plan", { method: "POST", body: JSON.stringify({
+      stage_id: plan.stage.stage_id, crown: +$("#planCrown").value, ubers: +$("#planUbers").value }) })).json();
+    if (r.error) throw new Error(r.error);
+    commit(() => {
+      set.lineups.push({ ...r.lineup, id: "l" + Math.random().toString(16).slice(2, 10) });
+      cur = set.lineups.length - 1; sel = null;
+    });
+    renderPlan(r);
+    $("#planStatus").textContent = `Added "${r.lineup.name}"`;
+  } catch (e) {
+    $("#planStatus").textContent = `Plan failed: ${e.message}`;
+  } finally {
+    $("#planGo").disabled = false;
+  }
+}
+
+function renderPlan(r) {
+  const box = $("#planOut");
+  box.innerHTML = "";
+  const s = r.stage;
+  box.append(h("div", { class: "help" }, `${s.map} · crown ${s.crown}/${s.crowns} at ${s.crown_mag}% · base HP ${s.base_hp.toLocaleString()} · restriction ${r.restriction}`));
+  if (set.restriction !== r.restriction)
+    box.append(h("div", { class: "warn" }, `⚠ This set is checked as "${set.restriction}" but the plan assumes "${r.restriction}". `,
+      h("button", { class: "small", onclick: () => commit(() => { set.restriction = r.restriction; }) }, "Switch the set")));
+  box.append(h("h3", { style: "margin-top:8px" }, "Threats"));
+  for (const e of r.enemies.slice(0, 8)) {
+    box.append(h("div", { class: "thr" }, h("span", { class: "w" }, Math.round(e.weight * 100) + "%"),
+      h("span", {}, e.name.replace(/_/g, " "), e.boss ? h("b", { style: "color:var(--danger)" }, " boss") : null),
+      h("span", { class: "muted" }, `${(e.traits.join("/") || "-")}`),
+      h("span", { class: "s" }, `HP ${e.hp.toLocaleString()} · DPS ${e.dps.toLocaleString()} · range ${e.range}${e.abilities.length ? " · " + e.abilities.slice(0, 4).join(", ") : ""}`)));
+  }
+  const hz = Object.entries(s.hazards).map(([k, v]) => `${k} ${Math.round(v * 100)}%`).join(", ");
+  if (hz) box.append(h("div", { class: "help" }, "Hazards: " + hz));
+  box.append(h("h3", { style: "margin-top:8px" }, "Meta combos"));
+  for (const n of r.combos) box.append(h("div", { class: "note" + (n.startsWith("Skipped") ? " skip" : "") }, n));
+  if (s.guide) box.append(h("h3", { style: "margin-top:8px" }, `Fandom: ${s.guide.section}`), h("div", { class: "guide" }, s.guide.text));
+}
+
 // ---- UI wiring ----------------------------------------------------------------
 function bindUi() {
   $("#sets").addEventListener("change", e => openSet(e.target.value));
@@ -536,7 +625,7 @@ function bindUi() {
   $("#dropForm").addEventListener("change", renderPool);
   $$(".tabs button").forEach(b => b.addEventListener("click", () => {
     $$(".tabs button").forEach(x => x.classList.toggle("on", x === b));
-    for (const t of ["live", "near", "finder"]) $(`#tab-${t}`).hidden = t !== b.dataset.tab;
+    for (const t of ["live", "near", "finder", "plan"]) $(`#tab-${t}`).hidden = t !== b.dataset.tab;
   }));
 
   document.addEventListener("keydown", e => {

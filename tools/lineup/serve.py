@@ -9,6 +9,9 @@ render.py and check.py use, so the page never disagrees with the exported files.
 
 Sets of lineups autosave to lineups/<slug>/lineups.json. Render writes one PNG
 per lineup and lineups.md next to it.
+
+The Plan tab builds a lineup for one stage (planner.py), and /combos is the cat
+combo tier list and browser (combos.py).
 """
 
 from __future__ import annotations
@@ -19,13 +22,16 @@ import re
 import threading
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
+import combos
 import engine
+import planner
 import render
 
 HTML = engine.HERE / "index.html"
-SCRIPTS = {"/app.js"}
+SCRIPTS = {"/app.js", "/combos.js"}
+COMBOS_HTML = engine.HERE / "combos.html"
 ICON_RE = re.compile(r"^/icon/([us]/\d+/\d)\.png$")
 SET_RE = re.compile(r"^/set/([a-z0-9][a-z0-9_-]{0,63})$")
 IMG_RE = re.compile(r"^/img/([a-z0-9][a-z0-9_-]{0,63})/([a-z0-9_-]{1,64}\.png)$")
@@ -58,9 +64,22 @@ class Handler(BaseHTTPRequestHandler):
         return json.loads(self.rfile.read(n) or b"{}")
 
     def do_GET(self):
-        path = unquote(urlsplit(self.path).path)
+        url = urlsplit(self.path)
+        path, query = unquote(url.path), parse_qs(url.query)
         if path in ("/", "/index.html"):
             return self._send(200, HTML.read_bytes(), "text/html; charset=utf-8")
+        if path == "/combos":
+            return self._send(200, COMBOS_HTML.read_bytes(), "text/html; charset=utf-8")
+        if path == "/stages":
+            return self._json(planner.find_stages((query.get("q") or [""])[0], 30))
+        if path == "/combo-scores":
+            restriction = (query.get("restriction") or ["4crown"])[0]
+            if restriction not in engine.RESTRICTIONS:
+                return self._json({"error": f"unknown restriction {restriction}"}, 400)
+            return self._json({"restriction": restriction, "tiers": combos.TIERS,
+                               "combos": combos.score_all(self.catalog, restriction),
+                               "weights": {"effect": combos.EFFECT_WEIGHT, "conditional": combos.CONDITIONAL,
+                                           "size_cost": combos.SIZE_COST, "share_bonus": combos.SHARE_BONUS}})
         if path in SCRIPTS:
             return self._send(200, (engine.HERE / path[1:]).read_bytes(), "text/javascript; charset=utf-8")
         if path == "/catalog":
@@ -93,6 +112,12 @@ class Handler(BaseHTTPRequestHandler):
             if path == "/evaluate":
                 return self._json(engine.evaluate(body["lineup"], body.get("restriction", "none"),
                                                   self.units, self.catalog["combos"]))
+            if path == "/plan":
+                return self._json(planner.plan(int(body["stage_id"]), body.get("crown"),
+                                               int(body.get("ubers") or 0), self.catalog))
+            if path == "/combo-tier":
+                combos.save_override(body["restriction"], int(body["id"]), body.get("tier"))
+                return self._json({"ok": True})
             if path == "/new":
                 slug = body.get("slug") or engine.slugify(body.get("title", ""))
                 if (engine.set_dir(slug) / "lineups.json").exists():

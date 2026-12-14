@@ -180,6 +180,11 @@ hand. It applies these rules:
 
 `my_combos` ignores both form and row, so use it for ownership, not for "is this combo live".
 
+To plan a lineup for a stage, run `tools/lineup/plan.py "<stage>"` (`--crown`, `--ubers`)
+rather than picking units by hand. For what a combo is worth, use `tools/lineup/combos.py`
+(it reads your tier overrides in `lineups/_combo_tiers.json`). Both are heuristic, and
+their weights are named constants at the top of each file.
+
 ## Answering
 
 Cite `unit_id` and the source URL, and name which source a claim came from. Read

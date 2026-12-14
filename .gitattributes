@@ -3,3 +3,6 @@
 *.png binary
 *.gz binary
 *.sqlite binary
+# cmd mis-parses goto/call labels in LF-only batch files, so these keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf

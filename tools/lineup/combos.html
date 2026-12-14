@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cat Combo Tiers</title>
+<link rel="icon" href="data:,">
+<style>
+:root { --bg:#0f1116; --panel:#1a1d26; --panel2:#232736; --panel3:#2b3042; --line:#2e3346; --text:#e8e8ee; --muted:#9aa0b4;
+  --accent:#f5a623; --ok:#57d17a; --warn:#ffcf5a; --danger:#ff6b6b; --link:#7fb0ff; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 13px/1.4 "Segoe UI", system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden; }
+button, input, select { font: inherit; color: inherit; background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
+button { cursor: pointer; } button:hover { border-color: var(--accent); }
+button.on { background: var(--accent); color: #1a1a1a; border-color: var(--accent); font-weight: 600; }
+#top { display: flex; gap: 6px; align-items: center; padding: 6px 10px; background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+#top .brand { font-weight: 700; color: var(--accent); margin-right: 6px; }
+#top .grow { flex: 1; }
+.muted { color: var(--muted); }
+#main { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 380px; }
+#board { overflow: auto; padding: 10px; }
+#side { overflow: auto; border-left: 1px solid var(--line); padding: 10px 12px; }
+.tier { display: flex; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; overflow: hidden; min-height: 88px; }
+.tl { width: 64px; flex: none; display: flex; align-items: center; justify-content: center; font: 800 22px Arial, sans-serif; color: #1a1a1a; }
+.tc { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: var(--panel); align-content: flex-start; }
+.card { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 7px; cursor: pointer; width: 230px; }
+.card:hover { border-color: var(--accent); }
+.card.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.card.na { opacity: .5; }
+.card .hd { display: flex; gap: 6px; align-items: baseline; }
+.card .n { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+.card .sc { font-size: 11px; color: var(--muted); }
+.card .ef { font-size: 12px; color: var(--accent); }
+.card .ms { display: flex; gap: 3px; margin-top: 4px; flex-wrap: wrap; }
+.m { position: relative; width: 52px; height: 40px; }
+.m img { width: 52px; height: 40px; display: block; }
+.m .q { position: absolute; right: 0; bottom: 0; font: 700 9px sans-serif; padding: 0 3px; border-radius: 3px 0 0 0; color: #111; }
+.m .c { position: absolute; left: 0; top: 0; background: #d72626; color: #fff; font: 700 9px sans-serif; padding: 0 3px; border-radius: 0 0 3px 0; }
+.m.dead img { filter: grayscale(.85) brightness(.7); }
+.tag { display: inline-block; font-size: 10px; padding: 0 5px; border-radius: 999px; border: 1px solid var(--line); margin-left: 4px; }
+.tag.meta { border-color: var(--accent); color: var(--accent); }
+.tag.ov { border-color: var(--link); color: var(--link); }
+.tag.na { border-color: var(--danger); color: var(--danger); }
+h3 { margin: 10px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.kv { display: flex; justify-content: space-between; border-bottom: 1px dashed var(--line); padding: 3px 0; font-size: 12px; }
+.mrow { display: flex; gap: 8px; align-items: center; padding: 4px 0; border-bottom: 1px dashed var(--line); font-size: 12px; }
+.help { font-size: 12px; color: var(--muted); }
+code { background: var(--panel3); padding: 0 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div id="top">
+  <span class="brand">Cat Combo Tiers</span>
+  <select id="restriction"></select>
+  <select id="effect"><option value="">All effects</option></select>
+  <input id="q" placeholder="Combo or member name" style="min-width:180px">
+  <button id="meta" class="on" title="Only the combos lineups/README.md calls meta">Meta only</button>
+  <button id="avail" title="Only combos whose members you own (non-limited non-Ubers count as owned)">Owned only</button>
+  <button id="battle" class="on" title="Hide research-free bookkeeping like XP and Study Power">Battle effects</button>
+  <span class="grow"></span>
+  <a href="/" style="color:var(--link)">Lineup builder</a>
+</div>
+<div id="main">
+  <div id="board"></div>
+  <div id="side"><div class="help">
+    <p>Each combo is scored on <b>effect value per dead slot</b>. A member counts as a dead slot unless it is good in its own right (your 4-crown tier lists under 4-crown, XSkull otherwise). A member the restriction will not deploy is a full dead slot. Members that also power other worthwhile combos add a sharing bonus.</p>
+    <p>Grey icons are dead weight, a red <b>C</b> marks a combo-only member. Click a combo to see why, or to set your own tier, which is saved to <code>lineups/_combo_tiers.json</code> and wins over the computed one.</p>
+  </div></div>
+</div>
+<script src="/combos.js"></script>
+</body>
+</html>
