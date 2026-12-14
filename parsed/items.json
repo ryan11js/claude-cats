@@ -37,8 +37,8 @@
   },
   "35": {
    "name": "PurpleFruit",
-   "votes": 104,
-   "total": 104,
+   "votes": 105,
+   "total": 105,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -73,15 +73,15 @@
   },
   "39": {
    "name": "YellowFruit",
-   "votes": 106,
-   "total": 106,
+   "votes": 107,
+   "total": 107,
    "agreement": 1.0,
    "alternatives": null
   },
   "40": {
    "name": "EpicFruit",
-   "votes": 146,
-   "total": 146,
+   "votes": 147,
+   "total": 147,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -101,15 +101,15 @@
   },
   "43": {
    "name": "EpicSeed",
-   "votes": 37,
-   "total": 37,
+   "votes": 38,
+   "total": 38,
    "agreement": 1.0,
    "alternatives": null
   },
   "44": {
    "name": "GoldFruit",
-   "votes": 8,
-   "total": 8,
+   "votes": 9,
+   "total": 9,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -122,9 +122,9 @@
   },
   "161": {
    "name": "AkuFruit",
-   "votes": 24,
-   "total": 25,
-   "agreement": 0.96,
+   "votes": 25,
+   "total": 26,
+   "agreement": 0.9615,
    "alternatives": {
     "RedFruit": 1
    }
@@ -187,8 +187,8 @@
   },
   "181": {
    "name": "BlueGem",
-   "votes": 10,
-   "total": 10,
+   "votes": 11,
+   "total": 11,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -201,8 +201,8 @@
   },
   "183": {
    "name": "YellowGem",
-   "votes": 7,
-   "total": 7,
+   "votes": 9,
+   "total": 9,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -215,13 +215,13 @@
   },
   "0": {
    "name": "XP",
-   "votes": 304,
-   "total": 304,
+   "votes": 308,
+   "total": 308,
    "agreement": 1.0,
    "alternatives": null
   }
  },
- "aligned_blocks": 304,
+ "aligned_blocks": 308,
  "skipped_blocks": 2,
  "low_confidence": [
   "161"

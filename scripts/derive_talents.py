@@ -23,7 +23,10 @@ from common import PARSED, RAW, log, safe_filename, write_json
 from wikitext import split_sections, to_plain
 
 BULLET_RE = re.compile(r"^\*+\s*(.+)$", re.MULTILINE)
-LINK_RE = re.compile(r"\[\[Special Abilities#([^|\]]+)(?:\|([^\]]+))?\]\]")
+# Older revisions link "[[Special Abilities#Strengthen|...]]"; by late 2026 most
+# abilities have their own page and bullets link "[[Strengthen|Attack Up]]".
+# The anchor is the section or page name either way.
+LINK_RE = re.compile(r"\[\[(?:Special Abilities#)?([^|\]#]+)(?:\|([^\]]+))?\]\]")
 COST_RE = re.compile(r"\((?:Total\s+)?Cost:\s*([\d,]+)\s*NP\)", re.IGNORECASE)
 
 # Anchors that group many distinct talents under one wiki heading. For these the
@@ -32,9 +35,22 @@ COST_RE = re.compile(r"\((?:Total\s+)?Cost:\s*([\d,]+)\s*NP\)", re.IGNORECASE)
 GENERIC_ANCHORS = {"stat enhancements", "resist", "special abilities"}
 
 
+# Names fixed before Miraheze's 2026 restructure, which renamed some bullets
+# ("Defense Buff" -> "HP Buff") and moved abilities onto their own pages
+# ("Explosion Attack" -> "Explosion"). tools/lineup keys on these exact strings,
+# so the established name wins over whatever the wiki currently says.
+NAME_PINS = {"HP Buff": "Defense Buff", "Explosion": "Explosion Attack"}
+# Target talents now link the trait's category page rather than an anchor.
+CATEGORY_TARGET_RE = re.compile(r"^:?Category:(\w+) Enemies$", re.IGNORECASE)
+
+
 def choose_name(anchor: str, label_counter: Counter) -> str:
+    """The wiki's own name for a talent type, before NAME_PINS is applied."""
     if anchor.strip().lower() in GENERIC_ANCHORS:
         return label_counter.most_common(1)[0][0]
+    m = CATEGORY_TARGET_RE.match(anchor.strip())
+    if m:
+        return f"Target {m.group(1).title()}"
     return anchor
 
 
@@ -182,16 +198,20 @@ def main() -> None:
     for tid, c in sorted(label_votes.items()):
         total = sum(c.values())
         anchor = anchor_votes[tid].most_common(1)[0][0]
-        name = choose_name(anchor, c)
+        wiki_name = choose_name(anchor, c)
+        name = NAME_PINS.get(wiki_name, wiki_name)
+        # Votes count bullets that used either the pinned or the wiki's name.
+        votes = c.get(wiki_name, 0) + (c.get(name, 0) if name != wiki_name else 0)
+        votes = votes or c.most_common(1)[0][1]
         table[str(tid)] = {
             "name": name,
             "anchor": anchor,
             "name_zh": zh_by_type.get(tid),
             "source": "wiki-aligned",
-            "votes": c.get(name, c.most_common(1)[0][1]),
+            "votes": votes,
             "total": total,
-            "agreement": round(c.get(name, c.most_common(1)[0][1]) / total, 4),
-            "alternatives": {k: v for k, v in c.items() if k != name} or None,
+            "agreement": round(votes / total, 4),
+            "alternatives": {k: v for k, v in c.items() if k not in {name, wiki_name}} or None,
         }
 
     # Talents no aligned unit covered: translate from Chinese with known patterns.
@@ -212,8 +232,55 @@ def main() -> None:
                 "alternatives": None,
             }
 
+    # Fallback for types no unit aligned on, typically brand-new Ultra Talents
+    # whose units the wiki has not caught up on (bullet count or NP off by one
+    # talent, so the strict pass skips the whole unit). Within the same section
+    # (talents vs ultra talents) of one unit, look for the single bullet with the
+    # same NP cost once bullets naming an already-resolved talent on that unit
+    # are set aside. Only a unique candidate votes, and every vote must agree.
+    np_votes: dict[int, Counter] = defaultdict(Counter)
+    np_anchor: dict[int, Counter] = defaultdict(Counter)
+    for uid, bullets in per_unit_bullets.items():
+        tals = units[uid].get("talents") or []
+        taken = set()
+        for t in tals:
+            info = table.get(str(t["type_id"]))
+            if info:
+                taken.add(info["name"].lower())
+                taken |= {w.lower() for w, p in NAME_PINS.items() if p == info["name"]}
+        for t in tals:
+            if str(t["type_id"]) in table:
+                continue
+            section = "ultra talents" if t.get("kind") == "ultra_talent" else "talents"
+            cands = [
+                b for b in bullets
+                if b["section"] == section and b["np"] == t.get("np_cost_total")
+                and b["label"].lower() not in taken and b["anchor"].lower() not in taken
+            ]
+            if len(cands) == 1:
+                np_votes[t["type_id"]][cands[0]["label"]] += 1
+                np_anchor[t["type_id"]][cands[0]["anchor"]] += 1
+    for tid, c in sorted(np_votes.items()):
+        if len(c) != 1:
+            continue
+        label, votes = c.most_common(1)[0]
+        table[str(tid)] = {
+            "name": NAME_PINS.get(label, label),
+            "anchor": np_anchor[tid].most_common(1)[0][0],
+            "name_zh": zh_by_type.get(tid),
+            "source": "np-matched",
+            "votes": votes,
+            "total": votes,
+            "agreement": 1.0,
+            "alternatives": None,
+        }
+
     log(f"[talents] resolved {len(table)} talent type IDs")
     for tid, info in sorted(table.items(), key=lambda kv: int(kv[0])):
+        if info["source"] == "np-matched":
+            log(f"  ~~ type {tid:>3} -> {info['name']:<22} (NP-matched on {info['votes']} unit(s), "
+                f"from {info['name_zh']})")
+            continue
         if info["source"] == "translated":
             log(f"  ~~ type {tid:>3} -> {info['name']:<22} (translated from {info['name_zh']})")
             continue
@@ -239,11 +306,18 @@ def main() -> None:
     # agrees with what the bullet was called, so a skip cannot silently shift
     # every later effect onto the wrong talent.
     def names_agree(tid: int, bullet: dict) -> bool:
-        known = (table.get(str(tid)) or {}).get("name")
+        entry = table.get(str(tid)) or {}
+        known = entry.get("name")
         if not known:
             return False
-        k = known.lower()
-        return k in (bullet["label"].lower(), bullet["anchor"].lower())
+        accept = {known.lower()}
+        accept |= {w.lower() for w, pinned in NAME_PINS.items() if pinned == known}
+        anchor = (entry.get("anchor") or "").lower()
+        # A generic anchor such as "Stat Enhancements" covers several talents,
+        # so it cannot confirm which one a bullet is.
+        if anchor and anchor not in GENERIC_ANCHORS:
+            accept.add(anchor)
+        return bool(accept & {bullet["label"].lower(), bullet["anchor"].lower()})
 
     matched_units = 0
     for uid, bullets in per_unit_bullets.items():
@@ -251,6 +325,7 @@ def main() -> None:
         i = 0
         hits = 0
         for b in bullets:
+            start = i
             while i < len(tals):
                 t = tals[i]
                 i += 1
@@ -262,6 +337,11 @@ def main() -> None:
                         }
                     hits += 1
                     break
+            else:
+                # Nothing matched this bullet (the wiki's NP or name disagrees
+                # with the game data). Rewind so it does not use up the talents
+                # that later bullets still need to pair with.
+                i = start
         if hits:
             matched_units += 1
 

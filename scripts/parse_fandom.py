@@ -19,10 +19,14 @@ import re
 from common import PARSED, RAW, load_source_manifest, log, write_json
 from wikitext import split_sections, to_plain
 
-# Section headings that actually contain advice.
+# Section headings that actually contain advice. Editors number and qualify
+# them ("Strategy 1", "Strategy 2 (4 Crown Restrictions)", "Recommended Ubers:"),
+# and by late 2026 most stage pages used the numbered form, so an optional
+# number, parenthetical and trailing colon are accepted after the keyword.
 WANTED = re.compile(
-    r"^(strategy|strategies|strategy/?usage|walkthrough|tips|how to beat|"
-    r"recommended (?:lineup|units)|battleground|guide)s?$",
+    r"^(?:strategy|strategies|strategy/?usage|walkthrough|tips|how to beat|cheese|"
+    r"recommended (?:lineup|units|ubers(?:/legends)?)|recommendations|battleground|guide)s?"
+    r"(?:\s*\d+)?\s*(?:\(.*\))?\s*:?$",
     re.IGNORECASE,
 )
 MIN_WORDS = 40

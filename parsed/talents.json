@@ -5,8 +5,8 @@
    "anchor": "Weaken",
    "name_zh": "攻擊力下降",
    "source": "wiki-aligned",
-   "votes": 16,
-   "total": 16,
+   "votes": 22,
+   "total": 22,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -15,8 +15,8 @@
    "anchor": "Freeze",
    "name_zh": "使動作停止",
    "source": "wiki-aligned",
-   "votes": 13,
-   "total": 13,
+   "votes": 16,
+   "total": 16,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -25,8 +25,8 @@
    "anchor": "Slow",
    "name_zh": "使動作變慢",
    "source": "wiki-aligned",
-   "votes": 22,
-   "total": 22,
+   "votes": 28,
+   "total": 28,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -35,21 +35,23 @@
    "anchor": "Strong Against",
    "name_zh": "善於攻擊",
    "source": "wiki-aligned",
-   "votes": 1,
-   "total": 1,
-   "agreement": 1.0,
-   "alternatives": null
+   "votes": 2,
+   "total": 3,
+   "agreement": 0.6667,
+   "alternatives": {
+    "Strong": 1
+   }
   },
   "6": {
    "name": "Resistant",
    "anchor": "Resistant",
    "name_zh": "很耐打",
    "source": "wiki-aligned",
-   "votes": 1,
-   "total": 1,
+   "votes": 2,
+   "total": 2,
    "agreement": 1.0,
    "alternatives": {
-    "Tough Vs": 1
+    "Tough Vs": 2
    }
   },
   "7": {
@@ -67,8 +69,8 @@
    "anchor": "Knockback",
    "name_zh": "打飛敵人",
    "source": "wiki-aligned",
-   "votes": 13,
-   "total": 13,
+   "votes": 15,
+   "total": 15,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -77,11 +79,11 @@
    "anchor": "Strengthen",
    "name_zh": "攻擊力上升",
    "source": "wiki-aligned",
-   "votes": 6,
-   "total": 20,
-   "agreement": 0.3,
+   "votes": 8,
+   "total": 24,
+   "agreement": 0.3333,
    "alternatives": {
-    "Attack Up": 14
+    "Attack Up": 16
    }
   },
   "11": {
@@ -90,10 +92,10 @@
    "name_zh": "死前存活",
    "source": "wiki-aligned",
    "votes": 1,
-   "total": 24,
-   "agreement": 0.0417,
+   "total": 32,
+   "agreement": 0.0312,
    "alternatives": {
-    "Survives": 23
+    "Survives": 31
    }
   },
   "13": {
@@ -111,8 +113,8 @@
    "anchor": "Zombie Killer",
    "name_zh": "終結不死",
    "source": "wiki-aligned",
-   "votes": 4,
-   "total": 4,
+   "votes": 6,
+   "total": 6,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -121,8 +123,8 @@
    "anchor": "Barrier Breaker",
    "name_zh": "破壞護盾",
    "source": "wiki-aligned",
-   "votes": 8,
-   "total": 8,
+   "votes": 11,
+   "total": 11,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -131,11 +133,11 @@
    "anchor": "Money Up",
    "name_zh": "得到很多金錢",
    "source": "wiki-aligned",
-   "votes": 1,
-   "total": 1,
+   "votes": 2,
+   "total": 2,
    "agreement": 1.0,
    "alternatives": {
-    "Extra Bounties": 1
+    "Extra Bounties": 2
    }
   },
   "17": {
@@ -143,8 +145,8 @@
    "anchor": "Wave Attack",
    "name_zh": "波動",
    "source": "wiki-aligned",
-   "votes": 4,
-   "total": 4,
+   "votes": 8,
+   "total": 8,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -153,8 +155,8 @@
    "anchor": "Resist",
    "name_zh": "抗擊耐性",
    "source": "wiki-aligned",
-   "votes": 11,
-   "total": 11,
+   "votes": 16,
+   "total": 16,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -163,9 +165,9 @@
    "anchor": "Resist",
    "name_zh": "動止耐性",
    "source": "wiki-aligned",
-   "votes": 23,
-   "total": 24,
-   "agreement": 0.9583,
+   "votes": 30,
+   "total": 31,
+   "agreement": 0.9677,
    "alternatives": {
     "Resist Slow": 1
    }
@@ -175,9 +177,9 @@
    "anchor": "Resist",
    "name_zh": "動慢耐性",
    "source": "wiki-aligned",
-   "votes": 24,
-   "total": 25,
-   "agreement": 0.96,
+   "votes": 30,
+   "total": 31,
+   "agreement": 0.9677,
    "alternatives": {
     "Resist Freeze": 1
    }
@@ -187,8 +189,8 @@
    "anchor": "Resist",
    "name_zh": "抗飛耐性",
    "source": "wiki-aligned",
-   "votes": 5,
-   "total": 5,
+   "votes": 6,
+   "total": 6,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -197,8 +199,8 @@
    "anchor": "Resist",
    "name_zh": "抗波耐性",
    "source": "wiki-aligned",
-   "votes": 15,
-   "total": 15,
+   "votes": 16,
+   "total": 16,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -207,8 +209,8 @@
    "anchor": "Stat Enhancements",
    "name_zh": "成本減少",
    "source": "wiki-aligned",
-   "votes": 26,
-   "total": 26,
+   "votes": 34,
+   "total": 34,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -217,8 +219,8 @@
    "anchor": "Stat Enhancements",
    "name_zh": "生產加快",
    "source": "wiki-aligned",
-   "votes": 6,
-   "total": 6,
+   "votes": 10,
+   "total": 10,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -227,8 +229,8 @@
    "anchor": "Stat Enhancements",
    "name_zh": "移動加快",
    "source": "wiki-aligned",
-   "votes": 14,
-   "total": 14,
+   "votes": 18,
+   "total": 18,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -237,11 +239,12 @@
    "anchor": "Immune to Curse",
    "name_zh": "古代詛咒無效",
    "source": "wiki-aligned",
-   "votes": 26,
-   "total": 26,
-   "agreement": 1.0,
+   "votes": 42,
+   "total": 43,
+   "agreement": 0.9767,
    "alternatives": {
-    "Curse Immunity": 26
+    "Curse Immunity": 42,
+    "Immune to Warp": 1
    }
   },
   "30": {
@@ -249,8 +252,8 @@
    "anchor": "Resist",
    "name_zh": "抗古代詛咒耐性",
    "source": "wiki-aligned",
-   "votes": 13,
-   "total": 13,
+   "votes": 18,
+   "total": 18,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -259,9 +262,9 @@
    "anchor": "Stat Enhancements",
    "name_zh": "基本攻擊力上升",
    "source": "wiki-aligned",
-   "votes": 128,
-   "total": 129,
-   "agreement": 0.9922,
+   "votes": 172,
+   "total": 173,
+   "agreement": 0.9942,
    "alternatives": {
     "Attack Frequency Up": 1
    }
@@ -271,19 +274,129 @@
    "anchor": "Stat Enhancements",
    "name_zh": "基本體力上升",
    "source": "wiki-aligned",
-   "votes": 133,
-   "total": 133,
+   "votes": 178,
+   "total": 179,
+   "agreement": 0.9944,
+   "alternatives": {
+    "Hp Buff": 1
+   }
+  },
+  "33": {
+   "name": "Target Red",
+   "anchor": ":Category:Red Enemies",
+   "name_zh": "屬性 紅色敵人",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
    "agreement": 1.0,
-   "alternatives": null
+   "alternatives": {
+    "Red": 2
+   }
+  },
+  "34": {
+   "name": "Target Floating",
+   "anchor": ":Category:Floating Enemies",
+   "name_zh": "屬性 飄浮敵人",
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": {
+    "Floating": 1
+   }
+  },
+  "35": {
+   "name": "Target Dark",
+   "anchor": ":Category:Dark Enemies",
+   "name_zh": "屬性 黑色敵人",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": {
+    "Dark": 2
+   }
+  },
+  "36": {
+   "name": "Target Metal",
+   "anchor": ":Category:Metal Enemies",
+   "name_zh": "屬性 鋼鐵敵人",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": {
+    "Metal": 2
+   }
+  },
+  "37": {
+   "name": "Target Angel",
+   "anchor": ":Category:Angel Enemies",
+   "name_zh": "屬性 天使敵人",
+   "source": "wiki-aligned",
+   "votes": 7,
+   "total": 7,
+   "agreement": 1.0,
+   "alternatives": {
+    "Angel": 7
+   }
+  },
+  "38": {
+   "name": "Target Alien",
+   "anchor": ":Category:Alien Enemies",
+   "name_zh": "屬性 異星戰士",
+   "source": "wiki-aligned",
+   "votes": 3,
+   "total": 3,
+   "agreement": 1.0,
+   "alternatives": {
+    "Alien": 3
+   }
+  },
+  "39": {
+   "name": "Target Zombie",
+   "anchor": ":Category:Zombie Enemies",
+   "name_zh": "屬性 不死生物",
+   "source": "wiki-aligned",
+   "votes": 5,
+   "total": 5,
+   "agreement": 1.0,
+   "alternatives": {
+    "Zombie": 5
+   }
+  },
+  "40": {
+   "name": "Target Relic",
+   "anchor": ":Category:Relic Enemies",
+   "name_zh": "屬性 古代種",
+   "source": "wiki-aligned",
+   "votes": 15,
+   "total": 15,
+   "agreement": 1.0,
+   "alternatives": {
+    "Relic": 15
+   }
+  },
+  "41": {
+   "name": "Target Traitless",
+   "anchor": ":Category:Traitless Enemies",
+   "name_zh": "無屬性敵人",
+   "source": "wiki-aligned",
+   "votes": 2,
+   "total": 2,
+   "agreement": 1.0,
+   "alternatives": {
+    "Traitless": 2
+   }
   },
   "44": {
    "name": "Immune to Weaken",
    "anchor": "Immune to Weaken",
    "name_zh": "攻擊力下降無效",
    "source": "wiki-aligned",
-   "votes": 7,
-   "total": 10,
-   "agreement": 0.7,
+   "votes": 10,
+   "total": 13,
+   "agreement": 0.7692,
    "alternatives": {
     "Weaken Immunity": 3
    }
@@ -293,9 +406,9 @@
    "anchor": "Immune to Freeze",
    "name_zh": "使動作停止無效",
    "source": "wiki-aligned",
-   "votes": 8,
-   "total": 9,
-   "agreement": 0.8889,
+   "votes": 10,
+   "total": 11,
+   "agreement": 0.9091,
    "alternatives": {
     "Freeze Immunity": 1
    }
@@ -318,10 +431,10 @@
    "name_zh": "打飛敵人無效",
    "source": "wiki-aligned",
    "votes": 8,
-   "total": 10,
-   "agreement": 0.8,
+   "total": 11,
+   "agreement": 0.7273,
    "alternatives": {
-    "Knockback Immunity": 2
+    "Knockback Immunity": 3
    }
   },
   "48": {
@@ -329,8 +442,8 @@
    "anchor": "Immune to Waves",
    "name_zh": "波動傷害無效",
    "source": "wiki-aligned",
-   "votes": 13,
-   "total": 13,
+   "votes": 17,
+   "total": 17,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -339,12 +452,13 @@
    "anchor": "Immune to Warp",
    "name_zh": "傳送無效",
    "source": "wiki-aligned",
-   "votes": 7,
-   "total": 9,
-   "agreement": 0.7778,
+   "votes": 8,
+   "total": 12,
+   "agreement": 0.6667,
    "alternatives": {
     "Warp Blocker": 1,
-    "Warp Immunity": 1
+    "Curse Immunity": 1,
+    "Warp Immunity": 2
    }
   },
   "50": {
@@ -352,8 +466,8 @@
    "anchor": "Savage Blow",
    "name_zh": "渾身一擊",
    "source": "wiki-aligned",
-   "votes": 7,
-   "total": 7,
+   "votes": 8,
+   "total": 8,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -362,8 +476,8 @@
    "anchor": "Dodge Attack",
    "name_zh": "攻擊無效",
    "source": "wiki-aligned",
-   "votes": 18,
-   "total": 18,
+   "votes": 22,
+   "total": 22,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -392,8 +506,8 @@
    "anchor": "Resist",
    "name_zh": "抗烈波耐性",
    "source": "wiki-aligned",
-   "votes": 5,
-   "total": 5,
+   "votes": 9,
+   "total": 9,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -402,9 +516,9 @@
    "anchor": "Immune to Surge",
    "name_zh": "烈波傷害無效",
    "source": "wiki-aligned",
-   "votes": 13,
-   "total": 16,
-   "agreement": 0.8125,
+   "votes": 16,
+   "total": 19,
+   "agreement": 0.8421,
    "alternatives": {
     "Surge Immunity": 3
    }
@@ -414,11 +528,23 @@
    "anchor": "Surge Attacks",
    "name_zh": "烈波攻擊",
    "source": "wiki-aligned",
-   "votes": 4,
-   "total": 4,
+   "votes": 5,
+   "total": 5,
    "agreement": 1.0,
    "alternatives": {
-    "Surge Attack": 4
+    "Surge Attack": 5
+   }
+  },
+  "57": {
+   "name": "Target Aku",
+   "anchor": ":Category:Aku Enemies",
+   "name_zh": "屬性 惡魔",
+   "source": "wiki-aligned",
+   "votes": 10,
+   "total": 10,
+   "agreement": 1.0,
+   "alternatives": {
+    "Aku": 10
    }
   },
   "58": {
@@ -426,8 +552,8 @@
    "anchor": "Shield Piercing",
    "name_zh": "破壞惡魔盾",
    "source": "wiki-aligned",
-   "votes": 5,
-   "total": 5,
+   "votes": 7,
+   "total": 7,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -446,8 +572,8 @@
    "anchor": "Curse",
    "name_zh": "詛咒",
    "source": "wiki-aligned",
-   "votes": 4,
-   "total": 4,
+   "votes": 6,
+   "total": 6,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -456,9 +582,9 @@
    "anchor": "Stat Enhancements",
    "name_zh": "攻擊間隔縮短",
    "source": "wiki-aligned",
-   "votes": 3,
-   "total": 4,
-   "agreement": 0.75,
+   "votes": 7,
+   "total": 8,
+   "agreement": 0.875,
    "alternatives": {
     "Attack Buff": 1
    }
@@ -468,8 +594,8 @@
    "anchor": "Mini-Wave",
    "name_zh": "小波動",
    "source": "wiki-aligned",
-   "votes": 8,
-   "total": 8,
+   "votes": 7,
+   "total": 7,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -478,8 +604,8 @@
    "anchor": "Colossus Slayer",
    "name_zh": "超生命體特效",
    "source": "wiki-aligned",
-   "votes": 5,
-   "total": 5,
+   "votes": 6,
+   "total": 6,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -488,8 +614,8 @@
    "anchor": "Behemoth Slayer",
    "name_zh": "超獸特效",
    "source": "wiki-aligned",
-   "votes": 1,
-   "total": 1,
+   "votes": 2,
+   "total": 2,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -498,8 +624,8 @@
    "anchor": "Mini-Surge",
    "name_zh": "小烈波",
    "source": "wiki-aligned",
-   "votes": 3,
-   "total": 3,
+   "votes": 4,
+   "total": 4,
    "agreement": 1.0,
    "alternatives": null
   },
@@ -508,138 +634,60 @@
    "anchor": "Sage Slayer",
    "name_zh": "超賢者特效",
    "source": "wiki-aligned",
-   "votes": 2,
-   "total": 2,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "33": {
-   "name": "Target Red",
-   "anchor": null,
-   "name_zh": "屬性 紅色敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "34": {
-   "name": "Target Floating",
-   "anchor": null,
-   "name_zh": "屬性 飄浮敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "35": {
-   "name": "Target Dark",
-   "anchor": null,
-   "name_zh": "屬性 黑色敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "36": {
-   "name": "Target Metal",
-   "anchor": null,
-   "name_zh": "屬性 鋼鐵敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "37": {
-   "name": "Target Angel",
-   "anchor": null,
-   "name_zh": "屬性 天使敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "38": {
-   "name": "Target Alien",
-   "anchor": null,
-   "name_zh": "屬性 異星戰士",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "39": {
-   "name": "Target Zombie",
-   "anchor": null,
-   "name_zh": "屬性 不死生物",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "40": {
-   "name": "Target Relic",
-   "anchor": null,
-   "name_zh": "屬性 古代種",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "41": {
-   "name": "Target Traitless",
-   "anchor": null,
-   "name_zh": "無屬性敵人",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
-   "agreement": 1.0,
-   "alternatives": null
-  },
-  "57": {
-   "name": "Target Aku",
-   "anchor": null,
-   "name_zh": "屬性 惡魔",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
+   "votes": 4,
+   "total": 4,
    "agreement": 1.0,
    "alternatives": null
   },
   "67": {
    "name": "Explosion Attack",
-   "anchor": null,
+   "anchor": "Explosion",
    "name_zh": "爆波攻撃",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
    "agreement": 1.0,
    "alternatives": null
   },
   "68": {
    "name": "Counter-Surge",
-   "anchor": null,
+   "anchor": "Counter-Surge",
    "name_zh": "烈波反擊",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
    "agreement": 1.0,
    "alternatives": null
   },
   "69": {
    "name": "Immune to Explosions",
-   "anchor": null,
+   "anchor": "Immune to Explosions",
    "name_zh": "爆波傷害無效",
-   "source": "translated",
-   "votes": 0,
-   "total": 0,
+   "source": "wiki-aligned",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": {
+    "Immune to Explosion": 1
+   }
+  },
+  "71": {
+   "name": "HP Buff+",
+   "anchor": "Stat Enhancements",
+   "name_zh": "基本體力上升+",
+   "source": "np-matched",
+   "votes": 1,
+   "total": 1,
+   "agreement": 1.0,
+   "alternatives": null
+  },
+  "72": {
+   "name": "Shortened Cooldown",
+   "anchor": "Shortened Cooldown",
+   "name_zh": "縮短生產時間",
+   "source": "np-matched",
+   "votes": 1,
+   "total": 1,
    "agreement": 1.0,
    "alternatives": null
   }
@@ -655,7 +703,7 @@
   },
   "9:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "9:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -667,7 +715,7 @@
   },
   "10:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "10:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -679,7 +727,7 @@
   },
   "11:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "11:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -695,11 +743,15 @@
   },
   "12:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "12:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
    "wiki_label": "Attack Buff"
+  },
+  "13:0": {
+   "effect": "Adds a 5% chance to create a level 6 wave attack, improves by ~1.11% per level up to 15%",
+   "wiki_label": "Wave Attack"
   },
   "13:2": {
    "effect": "Reduces deploy cost by 20/30/40¢ per level up to 200/300/400¢",
@@ -707,7 +759,7 @@
   },
   "13:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "13:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -719,7 +771,7 @@
   },
   "14:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "14:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -735,7 +787,7 @@
   },
   "15:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "15:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -751,7 +803,7 @@
   },
   "18:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "18:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -771,7 +823,7 @@
   },
   "19:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "19:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -791,7 +843,7 @@
   },
   "20:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "20:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -799,7 +851,7 @@
   },
   "21:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "21:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -819,7 +871,7 @@
   },
   "22:4": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "23:0": {
    "effect": "Upgrades chance to break barriers by 2% per level up to 20%",
@@ -831,7 +883,7 @@
   },
   "23:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "23:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -851,11 +903,15 @@
   },
   "24:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "24:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
    "wiki_label": "Attack Buff"
+  },
+  "25:0": {
+   "effect": "Adds a 28% chance to create an explosion at 200 range on 1st hit, improves by 8% per level up to 100%",
+   "wiki_label": "Explosion"
   },
   "25:1": {
    "effect": "Upgrades movement speed by 1 per level up to 10",
@@ -871,7 +927,7 @@
   },
   "30:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "30:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -895,7 +951,7 @@
   },
   "31:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "31:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -903,7 +959,7 @@
   },
   "32:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "32:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -921,6 +977,10 @@
    "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
    "wiki_label": "Resist Slow"
   },
+  "33:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
   "34:0": {
    "effect": "Increases freeze duration by 12f 0.4s, improves by 2f 0.07s per level up to 30f 1s",
    "wiki_label": "Freeze"
@@ -931,7 +991,7 @@
   },
   "34:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "34:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -979,7 +1039,7 @@
   },
   "36:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "36:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -999,7 +1059,7 @@
   },
   "37:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "37:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1019,7 +1079,7 @@
   },
   "38:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "38:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1043,7 +1103,7 @@
   },
   "39:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "39:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1063,7 +1123,7 @@
   },
   "40:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "40:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1079,7 +1139,7 @@
   },
   "41:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "41:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1095,7 +1155,7 @@
   },
   "42:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "42:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1119,14 +1179,14 @@
   },
   "43:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "43:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   },
   "43:5": {
-   "effect": "Decreases time between attacks by 17f 0.57s per level up to 62f 2.07s",
+   "effect": "Decreases time between attacks by 17f 0.57s when unlocked and 5f per additional level up to 62f 2.07s",
    "wiki_label": "Attack Frequency Up"
   },
   "43:7": {
@@ -1143,7 +1203,7 @@
   },
   "44:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "44:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1163,7 +1223,7 @@
   },
   "46:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "46:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1183,7 +1243,7 @@
   },
   "47:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "48:0": {
    "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
@@ -1195,7 +1255,7 @@
   },
   "48:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "48:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1207,7 +1267,7 @@
   },
   "49:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "49:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1231,7 +1291,7 @@
   },
   "50:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "51:0": {
    "effect": "Reduces knockback push by 5% per level up to 50%",
@@ -1243,7 +1303,7 @@
   },
   "51:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "51:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1259,7 +1319,7 @@
   },
   "52:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "52:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1275,7 +1335,7 @@
   },
   "55:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "55:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1283,7 +1343,7 @@
   },
   "56:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "56:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1299,7 +1359,7 @@
   },
   "57:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "57:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1319,7 +1379,7 @@
   },
   "58:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "58:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1339,7 +1399,7 @@
   },
   "59:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "59:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1355,7 +1415,7 @@
   },
   "61:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "61:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1371,7 +1431,7 @@
   },
   "66:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "66:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1391,7 +1451,7 @@
   },
   "71:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "71:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1411,11 +1471,15 @@
   },
   "72:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "72:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
+  },
+  "72:6": {
+   "effect": "Adds a 2% chance to create a level 3 wave attack, improves by 2% per level up to 20%",
+   "wiki_label": "Wave Attack"
   },
   "73:0": {
    "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
@@ -1427,7 +1491,7 @@
   },
   "73:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "73:4": {
    "effect": "Upgrades movement speed by 1 per level up to 10",
@@ -1443,7 +1507,7 @@
   },
   "75:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "75:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1459,7 +1523,7 @@
   },
   "76:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "76:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1471,7 +1535,7 @@
   },
   "83:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "83:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1491,7 +1555,7 @@
   },
   "84:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "84:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1507,7 +1571,7 @@
   },
   "85:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "85:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1527,7 +1591,7 @@
   },
   "86:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "86:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1551,7 +1615,7 @@
   },
   "87:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "87:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1567,7 +1631,7 @@
   },
   "105:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "105:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1599,7 +1663,7 @@
   },
   "106:7": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "107:0": {
    "effect": "Reduces wave damage by 5% per level up to 50%",
@@ -1615,7 +1679,7 @@
   },
   "107:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "107:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1639,7 +1703,7 @@
   },
   "124:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "124:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1649,13 +1713,17 @@
    "effect": "Adds a 10% chance to perform a level 5 mini-wave, improves by 10% per level up to 100%",
    "wiki_label": "Mini-Wave"
   },
+  "124:6": {
+   "effect": "Adds a 2% chance to perform a savage blow (3x damage), improves by 2% per level up to 20%",
+   "wiki_label": "Savage Blow"
+  },
   "125:0": {
    "effect": "Adds a 32% chance to break barriers, improves by 2% per level up to 50%",
    "wiki_label": "Barrier Breaker"
   },
   "125:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "125:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1679,7 +1747,7 @@
   },
   "134:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "134:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1699,7 +1767,7 @@
   },
   "135:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "135:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1719,7 +1787,7 @@
   },
   "136:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "136:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1775,7 +1843,7 @@
   },
   "143:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "143:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1795,7 +1863,7 @@
   },
   "145:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "145:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1815,7 +1883,7 @@
   },
   "146:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "146:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1831,7 +1899,7 @@
   },
   "147:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "147:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1851,7 +1919,7 @@
   },
   "148:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "148:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1871,7 +1939,7 @@
   },
   "149:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "149:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1887,7 +1955,7 @@
   },
   "150:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "150:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1907,7 +1975,7 @@
   },
   "151:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "151:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1927,7 +1995,7 @@
   },
   "152:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "152:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1939,7 +2007,7 @@
   },
   "153:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "153:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1955,7 +2023,7 @@
   },
   "158:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "158:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1967,7 +2035,7 @@
   },
   "159:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "159:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -1983,7 +2051,7 @@
   },
   "161:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "161:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2003,7 +2071,7 @@
   },
   "168:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "168:4": {
    "effect": "Reduces cost by 40/60/80¢ per level up to 400/600/800¢",
@@ -2019,7 +2087,7 @@
   },
   "169:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "169:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2035,7 +2103,7 @@
   },
   "170:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "170:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2059,7 +2127,7 @@
   },
   "171:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "174:0": {
    "effect": "Adds a 17% chance to dodge all enemy attacks for 30f 1s, improves by 7% per level up to 80%",
@@ -2087,7 +2155,7 @@
   },
   "177:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "177:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2107,7 +2175,7 @@
   },
   "180:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "180:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2123,7 +2191,7 @@
   },
   "185:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "185:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2139,7 +2207,7 @@
   },
   "188:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "188:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2159,7 +2227,7 @@
   },
   "194:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "194:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2183,7 +2251,7 @@
   },
   "195:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "195:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2199,7 +2267,7 @@
   },
   "196:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "196:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2219,7 +2287,7 @@
   },
   "197:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "198:0": {
    "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
@@ -2231,7 +2299,7 @@
   },
   "198:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "198:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2247,7 +2315,7 @@
   },
   "199:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "199:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2259,7 +2327,7 @@
   },
   "203:1": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "203:2": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2287,7 +2355,7 @@
   },
   "209:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "209:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2319,7 +2387,7 @@
   },
   "211:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "211:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2331,9 +2399,17 @@
   },
   "212:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "212:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "226:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
+  "226:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   },
@@ -2347,9 +2423,25 @@
   },
   "240:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "240:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "241:0": {
+   "effect": "Adds a 100% chance to Freeze enemies for 24f 0.8s, improves by 4f 0.13s per level up to 60f 2s",
+   "wiki_label": "Freeze"
+  },
+  "241:2": {
+   "effect": "Adds a 19% chance to break Barriers, improves by 9% per level up to 100%",
+   "wiki_label": "Barrier Breaker"
+  },
+  "241:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
+  "241:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   },
@@ -2367,7 +2459,7 @@
   },
   "245:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "245:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2383,7 +2475,7 @@
   },
   "246:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "246:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2395,7 +2487,7 @@
   },
   "247:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "247:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2418,12 +2510,16 @@
    "wiki_label": "Attack Buff"
   },
   "257:5": {
-   "effect": "5% chance to dodge behemoth enemies' attacks for 30f 1s",
+   "effect": "5% chance to Dodge Behemoth enemies' attacks for 30f 1s",
    "wiki_label": "Behemoth Slayer"
   },
   "257:6": {
-   "effect": "Adds a 100% chance to slow enemies for 10f 0.33s, improves by ~2.22f per level up to 30f 1s",
+   "effect": "Adds a 100% chance to slow enemies for 24f 0.8s, improves by ~3.6f per level up to 60f 2s",
    "wiki_label": "Slow"
+  },
+  "257:7": {
+   "effect": "On every other deployment, this unit starts with 5% of its cooldown already completed, improves by 5% per level up to 50%",
+   "wiki_label": "Shortened Cooldown"
   },
   "258:0": {
    "effect": "Adds a 3% chance to create a level 1 surge attack between 200~450 range, improves by 3% per level up to 30%",
@@ -2487,7 +2583,7 @@
   },
   "261:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "261:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2511,7 +2607,7 @@
   },
   "270:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "270:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2527,7 +2623,7 @@
   },
   "271:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "271:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2571,7 +2667,7 @@
   },
   "283:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "283:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2587,7 +2683,7 @@
   },
   "286:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "286:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2599,7 +2695,7 @@
   },
   "302:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "302:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2619,7 +2715,7 @@
   },
   "304:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "304:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2675,7 +2771,7 @@
   },
   "307:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "307:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2691,7 +2787,7 @@
   },
   "308:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "308:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2703,7 +2799,7 @@
   },
   "310:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "310:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2719,7 +2815,7 @@
   },
   "311:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "311:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2735,7 +2831,7 @@
   },
   "312:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "312:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2751,7 +2847,7 @@
   },
   "313:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "313:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2783,7 +2879,7 @@
   },
   "322:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "322:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2799,7 +2895,7 @@
   },
   "325:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "325:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2811,7 +2907,7 @@
   },
   "330:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "330:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2823,7 +2919,7 @@
   },
   "334:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "334:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2843,7 +2939,7 @@
   },
   "335:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "335:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2863,7 +2959,7 @@
   },
   "336:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "336:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2883,7 +2979,7 @@
   },
   "337:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "337:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2899,7 +2995,7 @@
   },
   "338:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "338:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2919,7 +3015,7 @@
   },
   "341:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "341:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2935,7 +3031,7 @@
   },
   "344:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "344:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2947,7 +3043,7 @@
   },
   "345:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "345:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2963,7 +3059,7 @@
   },
   "351:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "351:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2987,7 +3083,7 @@
   },
   "355:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "355:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -2999,7 +3095,7 @@
   },
   "357:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "357:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3019,11 +3115,15 @@
   },
   "358:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "358:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
+  },
+  "358:7": {
+   "effect": "Upgrades health by 10% per level up to 50%",
+   "wiki_label": "HP Buff+"
   },
   "359:0": {
    "effect": "Adds 5% attack power at 33% health, increases by 5% per level up to 50%",
@@ -3053,6 +3153,14 @@
    "effect": "Reduces slow duration by 16%, improves by 6% per level up to 70%",
    "wiki_label": "Resist Slow"
   },
+  "360:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "Defense Buff"
+  },
+  "360:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
   "361:0": {
    "effect": "Adds a 50% chance to weaken enemies to 50% for 39f 1.3s, improves by 9f 0.3s per level up to 120f 4s",
    "wiki_label": "Weaken"
@@ -3073,6 +3181,14 @@
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   },
+  "362:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
+  "362:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
   "376:0": {
    "effect": "Adds a 1% chance to break barriers, improves by 1% per level up to 10%",
    "wiki_label": "Barrier Breaker"
@@ -3083,7 +3199,7 @@
   },
   "376:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "376:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3099,7 +3215,7 @@
   },
   "377:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "377:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3115,7 +3231,7 @@
   },
   "396:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "396:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3151,7 +3267,7 @@
   },
   "417:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "417:5": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3167,7 +3283,7 @@
   },
   "427:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "427:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3179,7 +3295,7 @@
   },
   "431:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "Hp Buff"
   },
   "431:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3195,7 +3311,7 @@
   },
   "436:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "436:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3211,7 +3327,7 @@
   },
   "437:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "437:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -3231,7 +3347,7 @@
   },
   "439:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "439:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3251,7 +3367,7 @@
   },
   "456:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "456:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3267,7 +3383,7 @@
   },
   "462:3": {
    "effect": "Upgrades health by 8% per level up to 80%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "462:4": {
    "effect": "Upgrades attack power by 8% per level up to 80%",
@@ -3279,7 +3395,7 @@
   },
   "467:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "467:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3291,7 +3407,7 @@
   },
   "468:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "468:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3303,7 +3419,7 @@
   },
   "469:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "469:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3319,7 +3435,7 @@
   },
   "482:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "482:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3335,7 +3451,7 @@
   },
   "495:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "495:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3351,7 +3467,7 @@
   },
   "496:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "496:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3363,7 +3479,7 @@
   },
   "502:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "502:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3383,7 +3499,7 @@
   },
   "505:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "505:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3411,7 +3527,7 @@
   },
   "519:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "519:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3423,7 +3539,7 @@
   },
   "522:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "522:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3439,7 +3555,7 @@
   },
   "523:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "523:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3455,7 +3571,7 @@
   },
   "525:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "525:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3471,7 +3587,7 @@
   },
   "533:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "533:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3506,8 +3622,8 @@
    "wiki_label": "Mini-Wave"
   },
   "546:1": {
-   "effect": "Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
-   "wiki_label": "Survives"
+   "effect": "s''': Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100%",
+   "wiki_label": "Survive"
   },
   "546:2": {
    "effect": "Reduces wave damage by 5% per level up to 50%",
@@ -3531,7 +3647,7 @@
   },
   "559:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "559:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3555,7 +3671,7 @@
   },
   "584:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "584:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3569,6 +3685,14 @@
    "effect": "Reduces freeze duration by 16%, improves by 6% per level up to 70%",
    "wiki_label": "Resist Freeze"
   },
+  "594:4": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
+  "594:5": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
   "607:0": {
    "effect": "Upgrades movement speed by 1 per level up to 10",
    "wiki_label": "Move Speed Up"
@@ -3579,7 +3703,7 @@
   },
   "607:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "607:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3591,7 +3715,7 @@
   },
   "617:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "617:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3603,7 +3727,7 @@
   },
   "618:2": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "618:3": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3623,7 +3747,7 @@
   },
   "619:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "619:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3635,7 +3759,7 @@
   },
   "620:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "620:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3655,7 +3779,7 @@
   },
   "625:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "625:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3671,7 +3795,7 @@
   },
   "631:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "631:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3679,7 +3803,7 @@
   },
   "632:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "632:5": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3699,7 +3823,7 @@
   },
   "633:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "633:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3715,7 +3839,7 @@
   },
   "634:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "634:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3731,7 +3855,7 @@
   },
   "642:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "642:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3747,7 +3871,7 @@
   },
   "647:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "647:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3763,7 +3887,7 @@
   },
   "649:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "649:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
@@ -3783,9 +3907,21 @@
   },
   "655:3": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "655:4": {
+   "effect": "Upgrades attack power by 2% per level up to 20%",
+   "wiki_label": "Attack Buff"
+  },
+  "660:1": {
+   "effect": "Adds a 10% chance to survive a lethal strike, improves by 10% per level up to 100%",
+   "wiki_label": "Survives"
+  },
+  "660:3": {
+   "effect": "Upgrades health by 2% per level up to 20%",
+   "wiki_label": "HP Buff"
+  },
+  "660:4": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   },
@@ -3803,14 +3939,16 @@
   },
   "674:4": {
    "effect": "Upgrades health by 2% per level up to 20%",
-   "wiki_label": "Defense Buff"
+   "wiki_label": "HP Buff"
   },
   "674:5": {
    "effect": "Upgrades attack power by 2% per level up to 20%",
    "wiki_label": "Attack Buff"
   }
  },
- "aligned_units": 136,
- "skipped_units": 54,
- "unresolved_type_ids": {}
+ "aligned_units": 183,
+ "skipped_units": 10,
+ "unresolved_type_ids": {
+  "73": "新增聯組"
+ }
 }

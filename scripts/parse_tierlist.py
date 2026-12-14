@@ -40,8 +40,10 @@ TIER_RANK = {t: i + 1 for i, t in enumerate(TIERS)}
 _TIER_ALT = "|".join(re.escape(t) for t in sorted(TIERS, key=len, reverse=True))
 # Tier markers can repeat inside one paragraph on the cumulative list, e.g.
 # "... Dioramos (UF) S+ - Cat Clan Heroes ...", so we scan for every marker
-# rather than matching the paragraph as a single line.
-TIER_MARKER_RE = re.compile(r"(?:(?<=^)|(?<=\s))(" + _TIER_ALT + r")\s*[-–:]\s*")
+# rather than matching the paragraph as a single line. Since the v16.0 refresh
+# the cumulative list writes markers in brackets ("[SS]: Luna, ... [S+]: Cat
+# Clan Heroes") while banner pages keep "SS - Luna"; both forms are accepted.
+TIER_MARKER_RE = re.compile(r"(?:(?<=^)|(?<=\s))\[?(" + _TIER_ALT + r")\]?\s*[-–:]\s*")
 
 # Only these pages carry actual rankings. The methodology pages describe what each
 # tier *means* ("SSS: Exclusive to units considered..."), which looks identical to

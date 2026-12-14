@@ -43,6 +43,20 @@ FLOORS = {
     "unit_group": 700,
 }
 
+# Slices of a table that can collapse while the table total still looks
+# healthy. Each happened in the v16.0 refresh: XSkull's cumulative list
+# switched to "[SS]:" markers and parsed to nothing, Fandom renamed
+# "Strategy" to "Strategy 1 (4 Crown)", and Miraheze re-linked talent bullets
+# so most lost their effect text. They join the shrink check below too.
+SLICES = {
+    "rating[cumulative]": ("SELECT COUNT(*) FROM rating WHERE scope = 'cumulative'", 200),
+    "rating[banner]": ("SELECT COUNT(*) FROM rating WHERE scope = 'banner'", 400),
+    "doc[fandom]": ("SELECT COUNT(*) FROM doc WHERE source = 'fandom'", 4500),
+    "doc[miraheze]": ("SELECT COUNT(*) FROM doc WHERE source = 'miraheze'", 3000),
+    "doc[xskull]": ("SELECT COUNT(*) FROM doc WHERE source = 'xskull'", 400),
+    "talent[with effect]": ("SELECT COUNT(*) FROM talent WHERE effect IS NOT NULL AND effect <> ''", 600),
+}
+
 results: list[tuple[str, str, str]] = []
 
 
@@ -64,6 +78,9 @@ def main() -> None:
     counts = {t: one(f"SELECT COUNT(*) FROM {t}") for t in FLOORS}
     for t, floor in FLOORS.items():
         check("FAIL", f"{t} has >= {floor} rows", counts[t] >= floor, f"got {counts[t]:,}")
+    for name, (sql, floor) in SLICES.items():
+        counts[name] = one(sql)
+        check("FAIL", f"{name} has >= {floor} rows", counts[name] >= floor, f"got {counts[name]:,}")
 
     prev = read_json(PREV, {}) or {}
     for t, n in counts.items():
@@ -178,7 +195,10 @@ def main() -> None:
     for k, v in q("SELECT key, value FROM meta ORDER BY key"):
         log(f"  meta: {k} = {v}")
 
-    write_json(PREV, counts)
+    # A failed build must not become the baseline, or rerunning it would pass
+    # the shrink check against its own bad numbers.
+    if not fails:
+        write_json(PREV, counts)
     log(f"\n[verify] {len(results) - fails - warns} passed, {warns} warnings, {fails} failures")
     if fails:
         log("[verify] FAILED - do not trust this database until the above is fixed")
