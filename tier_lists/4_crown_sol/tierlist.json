@@ -234,15 +234,6 @@
           "standing": 0,
           "dim": null,
           "tag": null
-        },
-        {
-          "id": "p28c541d1",
-          "unit_id": 58,
-          "form": "true",
-          "talents": true,
-          "standing": 0,
-          "dim": null,
-          "tag": null
         }
       ]
     },
@@ -527,6 +518,15 @@
           "tag": null
         },
         {
+          "id": "p28c541d1",
+          "unit_id": 58,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
+        },
+        {
           "id": "p2b71e463",
           "unit_id": 145,
           "form": "true",
@@ -702,7 +702,7 @@
       "description": "A 310-range area unit with a 50% chance to knock back Angels; talents add a 30% surge at 400-700 range and wave immunity. Outranges Gabriel, Angelic Gory, Mr. Angel and Boraphim, but not Angelic Sleipnir or Sunfish Jones. Angels appear in 30% of stages from chapter 18 on."
     },
     "58": {
-      "description": "Massive Damage against Red, extended to Angels by talents: about 24K DPS to them at Lv50, on 32K HP, for 630¢ on a 13-second recharge. Its 155 range outranges Bore, Pigge, One Horn and Shy Boy, but Sir Seal, St. Pigge, J.K. Bun Bun and Berserkory hit first."
+      "description": "Massive Damage against Red, extended to Angels by talents: about 24K DPS to them at Lv50, on 32K HP, for 630¢. Courier does the Red job far better: similar damage from 250 range with hits out to 400, while Duelist's 155 range lets Sir Seal, St. Pigge, J.K. Bun Bun and Berserkory hit first."
     },
     "145": {
       "description": "A 320-range Dark slower: a 30% chance to slow for 4 seconds, single target. Its Relic target talent does nothing in SoL. Outranges Gory Dark, Shadow Boxer K, Dark Otter and Bun Bun Black, but not Assassin Bear, Director Kurosawah, Tackey or Le'noir. The wiki recommends it mainly against lone Dark bosses."
