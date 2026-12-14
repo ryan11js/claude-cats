@@ -26,7 +26,6 @@ button.on { background: var(--accent); color: #1a1a1a; border-color: var(--accen
 .card { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 7px; cursor: pointer; width: 230px; }
 .card:hover { border-color: var(--accent); }
 .card.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
-.card.na { opacity: .5; }
 .card .hd { display: flex; gap: 6px; align-items: baseline; }
 .card .n { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
 .card .sc { font-size: 11px; color: var(--muted); }
@@ -35,12 +34,11 @@ button.on { background: var(--accent); color: #1a1a1a; border-color: var(--accen
 .m { position: relative; width: 52px; height: 40px; }
 .m img { width: 52px; height: 40px; display: block; }
 .m .q { position: absolute; right: 0; bottom: 0; font: 700 9px sans-serif; padding: 0 3px; border-radius: 3px 0 0 0; color: #111; }
-.m .c { position: absolute; left: 0; top: 0; background: #d72626; color: #fff; font: 700 9px sans-serif; padding: 0 3px; border-radius: 0 0 3px 0; }
 .m.dead img { filter: grayscale(.85) brightness(.7); }
 .tag { display: inline-block; font-size: 10px; padding: 0 5px; border-radius: 999px; border: 1px solid var(--line); margin-left: 4px; }
 .tag.meta { border-color: var(--accent); color: var(--accent); }
 .tag.ov { border-color: var(--link); color: var(--link); }
-.tag.na { border-color: var(--danger); color: var(--danger); }
+.tag.na { color: var(--muted); }
 h3 { margin: 10px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
 .kv { display: flex; justify-content: space-between; border-bottom: 1px dashed var(--line); padding: 3px 0; font-size: 12px; }
 .mrow { display: flex; gap: 8px; align-items: center; padding: 4px 0; border-bottom: 1px dashed var(--line); font-size: 12px; }
@@ -51,11 +49,10 @@ code { background: var(--panel3); padding: 0 4px; border-radius: 3px; }
 <body>
 <div id="top">
   <span class="brand">Cat Combo Tiers</span>
-  <select id="restriction"></select>
   <select id="effect"><option value="">All effects</option></select>
   <input id="q" placeholder="Combo or member name" style="min-width:180px">
-  <button id="meta" class="on" title="Only the combos lineups/README.md calls meta">Meta only</button>
-  <button id="avail" title="Only combos whose members you own (non-limited non-Ubers count as owned)">Owned only</button>
+  <button id="meta" title="Only combos rated S or better">Meta only</button>
+  <button id="avail" title="A filter, never a penalty: only combos whose members you own (non-limited non-Ubers count as owned)">Owned only</button>
   <button id="battle" class="on" title="Hide research-free bookkeeping like XP and Study Power">Battle effects</button>
   <span class="grow"></span>
   <a href="/" style="color:var(--link)">Lineup builder</a>
@@ -63,8 +60,11 @@ code { background: var(--panel3); padding: 0 4px; border-radius: 3px; }
 <div id="main">
   <div id="board"></div>
   <div id="side"><div class="help">
-    <p>Each combo is scored on <b>effect value per dead slot</b>. A member counts as a dead slot unless it is good in its own right (your 4-crown tier lists under 4-crown, XSkull otherwise). A member the restriction will not deploy is a full dead slot. Members that also power other worthwhile combos add a sharing bonus.</p>
-    <p>Grey icons are dead weight, a red <b>C</b> marks a combo-only member. Click a combo to see why, or to set your own tier, which is saved to <code>lineups/_combo_tiers.json</code> and wins over the computed one.</p>
+    <p>A combo is meta when its effect is big, it costs few slots, and its members pull double duty. Each is scored on <b>effect value per dead slot</b>, with a bonus for members that also power other worthwhile combos. <b>Meta</b> means S or better.</p>
+    <p><b>Effect sizes</b> (game data): Attack and Speed 10 / 15 / 20 / 30%. Defense and every ability boost 10 / 20 / 30 / 50%. <b>Research</b> is different: a flat 0.88 / 1.76 / 2.64 / 4.4 s off every recharge, down to the 2 s floor, so it is huge on 4-10 s units and next to nothing on a 100 s Uber or a meatshield already at 2 s.</p>
+    <p id="research" class="help"></p>
+    <p>A member is a dead slot unless it is good in its own right: the best of XSkull's rating and your tier lists. Ubers and limited units count at their real strength; ownership and restrictions never lower a tier (the planner checks them when it builds a lineup). Grey icons are weak members.</p>
+    <p>Click a combo to see why, or to set your own tier, saved to <code>lineups/_combo_tiers.json</code>.</p>
   </div></div>
 </div>
 <script src="/combos.js"></script>

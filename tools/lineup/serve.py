@@ -73,11 +73,12 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/stages":
             return self._json(planner.find_stages((query.get("q") or [""])[0], 30))
         if path == "/combo-scores":
-            restriction = (query.get("restriction") or ["4crown"])[0]
-            if restriction not in engine.RESTRICTIONS:
-                return self._json({"error": f"unknown restriction {restriction}"}, 400)
-            return self._json({"restriction": restriction, "tiers": combos.TIERS,
-                               "combos": combos.score_all(self.catalog, restriction),
+            cds = list(combos.fielded_recharges())
+            return self._json({"tiers": combos.TIERS, "meta_tiers": sorted(combos.META_TIERS, key=combos.TIERS.index),
+                               "combos": combos.score_all(self.catalog),
+                               "research": {"units": len(cds), "gain": {
+                                   lv: round(combos.research_gain(v, cds), 3) if cds else None
+                                   for lv, v in (("Sm", 10), ("M", 20), ("L", 30), ("XL", 50))}},
                                "weights": {"effect": combos.EFFECT_WEIGHT, "conditional": combos.CONDITIONAL,
                                            "size_cost": combos.SIZE_COST, "share_bonus": combos.SHARE_BONUS}})
         if path in SCRIPTS:
@@ -116,7 +117,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(planner.plan(int(body["stage_id"]), body.get("crown"),
                                                int(body.get("ubers") or 0), self.catalog))
             if path == "/combo-tier":
-                combos.save_override(body["restriction"], int(body["id"]), body.get("tier"))
+                combos.save_override(int(body["id"]), body.get("tier"))
                 return self._json({"ok": True})
             if path == "/new":
                 slug = body.get("slug") or engine.slugify(body.get("title", ""))

@@ -185,6 +185,12 @@ rather than picking units by hand. For what a combo is worth, use `tools/lineup/
 (it reads your tier overrides in `lineups/_combo_tiers.json`). Both are heuristic, and
 their weights are named constants at the top of each file.
 
+Combo sizes are not one scale. Attack and Speed go 10/15/20/30%, Defense and every ability
+boost 10/20/30/50%. Research is a flat cut off every recharge: 0.88 s per 10 points, down to
+the 2 s floor. So its worth depends on the lineup: large on 4–10 s units, near zero on Ubers
+or meatshields already at 2 s. The combo tier list never penalises Ubers, limited units or
+ownership. `lineups/README.md` ("Meta combos") has the tables and the source.
+
 ## Answering
 
 Cite `unit_id` and the source URL, and name which source a claim came from. Read

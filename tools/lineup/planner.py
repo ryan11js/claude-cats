@@ -27,9 +27,12 @@ How a plan is made
    anti-Red unit is worth less than the first anti-Angel one. Crowd control and
    immunity to what this stage does add on top. The Uber carry setting caps
    how many Ubers and Legends may be picked as deployers.
-5. **Meta combos.** Then combos.py's model decides what earns page 1: a combo
-   whose members are already picked is free; one that needs new members swaps
-   out the weakest picks only if its value beats what they contributed.
+5. **Combos.** Every combo combos.py rates TRY_COMBOS_FROM or better, whose
+   members you own, is tried best first: a combo whose members are already
+   picked is free; one that needs new members swaps out the weakest picks only
+   if its value beats what they contributed. Research is valued on this
+   lineup's own recharges, since a flat cut helps a 6 s unit far more than a
+   100 s one.
 6. engine.evaluate() checks the result, so combos and warnings match the builder.
 
 Everything heuristic is a named constant below.
@@ -62,14 +65,16 @@ ENEMY_HAZARD = {"Wave Attack": "Waves", "Mini-Wave": "Waves", "Surge Attacks": "
 OUTRANGED = 0.6          # damage and CC kept when the enemy outranges the unit
 KILL_WINDOW = 12         # seconds: coverage saturates as 1 - exp(-share_per_s * window)
 MAX_COPIES = 3           # copies of one unit on the field at once, from its recharge
-COPY_WINDOW = 40         # seconds over which copies are counted (recharge 13s -> 3)
+COPY_WINDOW = 40         # seconds over which copies are counted (maxed recharge 13s -> 3)
 CC_BONUS = 0.35          # weight of crowd control coverage against damage
 IMMUNITY_BONUS = 0.25    # weight of being immune to what this stage does
 MEATSHIELDS = 2          # how many slots are reserved for meatshields
 MEAT_MAX_COST = 600      # Chapter 2 price ceiling for a meatshield
-MEAT_MAX_RECHARGE = 15.0
+MEAT_MAX_RECHARGE = 6.5   # seconds on a maxed account (15 s raw before research and treasure)
 TIER_NUDGE = 0.03        # per tier from B on your 4-crown lists: a tiebreaker, not a driver
 COMBO_SCALE = 0.04       # one point of combo value is worth 4% of the lineup's score
+TRY_COMBOS_FROM = "B"    # combos rated this or better on the combo tier list are tried
+COMBO_MARGIN = 0.02      # a combo that evicts a fighter must net at least +2%: a wash is not worth a slot
 TIER_ORDER = ["SSS", "SS", "S", "A", "B", "C", "D", "E", "F"]
 
 
@@ -233,7 +238,7 @@ def candidates(catalog: dict, profile: dict, uber_cap: int) -> list[dict]:
             "hp": b["hp"] * m * (1 + bf.get("Defense Buff", 0) / 100),
             "dps": (b["dps"] or 0) * m * (1 + bf.get("Attack Buff", 0) / 100),
             "range": b["range"] or 0, "reach": max(b["range"] or 0, (b["ld_start"] or 0) + (b["ld_range"] or 0)),
-            "cost": cost, "recharge": b["recharge_s"] or 99, "kb": b["knockbacks"] or 1,
+            "cost": cost, "recharge": _recharge(b["recharge_s"]), "kb": b["knockbacks"] or 1,
             "traits": kit["traits"], "abilities": kit["abilities"], "immunities": kit["immunities"],
             "crit": crit / 100, "tier": _my_tier(u, profile["restriction"]),
         })
@@ -321,18 +326,23 @@ def plan(stage_id: int, crown: int | None = None, uber_cap: int = 0, catalog: di
         picks.append(best)
         roles.setdefault(best["unit_id"], "attacker")
 
-    # Meta combos. Each is judged by scoring the lineup with and without it: the
+    # Combos. Each is judged by scoring the lineup with and without it: the
     # members it brings fight too (Riceball, Hyper Mr.), the units it evicts stop
     # fighting, and the combo's own value (combos.py) is added on top.
     lineup_abilities = set().union(*(p["abilities"] for p in picks)) if picks else set()
-    scored = cmb.score_all(catalog, profile["restriction"])
+    scored = cmb.score_all(catalog)
     by_id = {c["id"]: c for c in catalog["combos"]}
     by_cand = {c["unit_id"]: c for c in cands}
     page1: list[int] = []
     combo_notes = []
-    for r in sorted((r for r in scored if r["meta"] and r["available"]), key=lambda r: -r["score"]):
+    floor = TIER_ORDER.index(TRY_COMBOS_FROM)
+    tried = (r for r in scored if TIER_ORDER.index(r["tier"]) <= floor and r["available"])
+    for r in sorted(tried, key=lambda r: -r["score"]):
         combo = by_id[r["id"]]
-        E, _ = cmb.effect_value(combo, lineup_abilities)
+        if combo["effect"] == "Research Power":
+            E = _research_value(combo, picks)
+        else:
+            E, _ = cmb.effect_value(combo, lineup_abilities)
         if E <= 0:
             continue
         members = list(dict.fromkeys(m["unit_id"] for m in combo["members"]))
@@ -341,7 +351,6 @@ def plan(stage_id: int, crown: int | None = None, uber_cap: int = 0, catalog: di
             continue
         have = {p["unit_id"] for p in picks}
         need = [uid for uid in members if uid not in have]
-        new_members = [by_cand.get(uid) or _combo_only(units[uid]) for uid in need]
         n_drop = max(0, len(picks) + len(need) - engine.SLOTS)
         removable = [p for p in picks if roles[p["unit_id"]] != "meatshield" and p["unit_id"] not in page1
                      and p["unit_id"] not in members]
@@ -351,11 +360,23 @@ def plan(stage_id: int, crown: int | None = None, uber_cap: int = 0, catalog: di
         drop = sorted(removable, key=lambda p: contrib[id(p)] * _tier_factor(p) ** 4)[:n_drop]
         if len(drop) < n_drop:
             continue
+        # The Uber carry setting caps Ubers that fight. An Uber member past the cap
+        # still sits on page 1 for the combo, but is not counted as fighting.
+        fighting_ubers = sum(1 for p in picks if p not in drop and p["uber"] and not p.get("combo_only"))
+        new_members = []
+        for uid in need:
+            c = by_cand.get(uid)
+            if c and c["uber"]:
+                if fighting_ubers < uber_cap:
+                    fighting_ubers += 1
+                else:
+                    c = None
+            new_members.append(c or _combo_only(units[uid]))
         trial = [p for p in picks if p not in drop] + new_members
         delta = (_score(trial, profile, mats) - before) / before
         value = E * COMBO_SCALE
         verdict = f"combo worth +{value:.0%}, lineup {delta:+.0%}"
-        if value + delta <= 0:
+        if value + delta <= (COMBO_MARGIN if drop else 0):
             combo_notes.append(f"Skipped {combo['name']} ({combo['effect']} {combo['level']}): {verdict}")
             continue
         picks = trial
@@ -391,6 +412,24 @@ def plan(stage_id: int, crown: int | None = None, uber_cap: int = 0, catalog: di
             "effects": ev["effects"], "warnings": ev["warnings"], "summary": ev["summary"]}
 
 
+def _recharge(raw_s: float | None) -> float:
+    """Seconds between spawns on a maxed account: unit_form holds the raw game
+    value, before Lv30 research and the treasure take 264 frames off, down to
+    the 2 s floor (battlecatsinfo unit.mjs)."""
+    if not raw_s:
+        return 99.0
+    return max(cmb.RECHARGE_FLOOR, round(raw_s * 30) - cmb.MAXED_RESEARCH_CUT) / 30
+
+
+def _research_value(combo: dict, picks: list[dict]) -> float:
+    """combos.research_value, measured on the units this lineup fields."""
+    cds = [round(p["recharge"] * 30) for p in picks if p.get("recharge")]
+    if not cds:
+        return cmb.effect_value(combo)[0]
+    v = engine._parse_value(combo["value"])
+    return cmb.research_gain(v, cds) * 10 * cmb.RESEARCH_EFFECTIVENESS
+
+
 def _combo_only(u: dict) -> dict:
     """A member that is in the lineup only for its combo (it cannot deploy here)."""
     lo = _loadout(u)
@@ -404,7 +443,7 @@ def _combo_only(u: dict) -> dict:
 
 def _reason(p: dict, profile: dict, mats: dict, role: str) -> str:
     if p.get("combo_only"):
-        return "combo-only: powers a meta combo"
+        return "combo-only: sits on page 1 for its combo, not deployed"
     m = mats.get(id(p), {})
     top = profile["enemies"][:6]
     bits = []

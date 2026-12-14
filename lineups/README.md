@@ -57,34 +57,40 @@ its note. `tools/lineup/planner.py` explains the method. In short:
   by threat, sqrt(HP × DPS). The 4th crown applies the Rare + Special rule.
 - **Ownership.** Every non-limited non-Uber counts as owned, in max form with talents at
   Lv50. Ubers and Legends come from `user/inventory.yaml`.
-- **Uber carry.** The most Ubers and Legends the plan may deploy. Locked to 0 on 4-crown,
-  where they can still sit on page 1 for a combo (Vigler for Cheating Heart?).
+- **Uber carry.** The most Ubers and Legends the plan may deploy. Locked to 0 on 4-crown.
+  An Uber past the cap can still sit on page 1 for a combo (Vigler for Cheating Heart?),
+  without fighting.
+- **Recharge.** Every recharge is the maxed-account one: the raw game value less the 264
+  frames that Lv30 research and the treasure take off, down to the 2 s floor.
 - **Picks.** Two meatshields first, then units added one at a time by what they add over
   the units already picked: trait multipliers, Metal only taking crits, outranging,
   crowd control and immunity to what the stage does. Your 4-crown tier placements break
   ties and protect units from being evicted for a combo.
-- **Meta combos.** Each meta combo is tried in order of its combo-tier score. It goes in if
-  its value beats the change in the lineup's score from the units it adds and evicts. The
-  plan's notes show that arithmetic for every combo, taken or skipped.
+- **Combos.** Every combo rated B or better on the combo tier list, with members you own,
+  is tried best first. It goes in if its value beats the change in the lineup's score from
+  the units it adds and evicts, by at least 2% when it evicts anyone. Research is valued on
+  the planned lineup's own recharges. The plan's notes show that arithmetic for every combo,
+  taken or skipped.
 - Every weight is a named constant at the top of `planner.py`. They are judgment calls.
 
 ## Combo tier list
 
 Open **Combo tiers** in the builder's top bar (`http://127.0.0.1:8733/combos`), or run
-`python tools/lineup/combos.py 4crown` in the terminal. `tools/lineup/combos.py` scores
-every combo under a restriction:
+`python tools/lineup/combos.py` in the terminal. It is one list for all content.
+`tools/lineup/combos.py` scores every combo on three things:
 
-- **Effect value.** Research Power and Unit Attack weigh most. Boosts to an ability count
-  only when the lineup has that ability.
-- **Dead slots.** Each member costs 1 minus its quality. Quality comes from your 4-crown
-  tier lists under 4-crown, XSkull otherwise. A member the restriction will not deploy is a
-  full dead slot.
+- **Effect value.** Sizes are game data (see [Meta combos](#meta-combos)). Attack is the
+  reference: +10% is worth 1.0. Defense counts at 0.8. Research is the spawn-rate gain it
+  gives the units in your saved lineups. Boosts to an ability count only when the lineup
+  has that ability.
+- **Dead slots.** Each member costs 1 minus its quality. Quality is the best of XSkull's
+  rating and your own tier lists, and 0.3 for a unit nobody has rated.
 - **Sharing.** A combo earns a bonus for members that also power other worthwhile combos.
 
-With no restriction, Cheating Heart? is SSS, because Riceball and Vigler both earn their
-slots. On 4-crown it drops to A, because Vigler cannot deploy there. Set your own tier on any
-combo; overrides are saved per restriction in `lineups/_combo_tiers.json` and win over
-the computed tier.
+Ubers and limited units count at their real strength. Ownership and restrictions never
+lower a tier: "Owned only" is a filter, not a penalty. The planner checks both when it builds
+a real lineup. **Meta** means S or better. Set your own tier on any combo; overrides are saved
+in `lineups/_combo_tiers.json` and win over the computed tier.
 
 ## Rules the engine applies
 
@@ -164,34 +170,68 @@ combos remain in this version.
 
 ### Meta combos
 
-**Research.** Combos that lower recharge are the backbone of meatshield spam. Wiki prose
-pairs Biohazard + Bony Bone with Ramen, Stone Cat and Cameraman again and again.
+**Effect sizes are game data, in four scales.** From battlecatsinfo's `combos_scheme.json`:
 
-| Combo | Effect | Members | Cost in slots |
+| Effect | Sm | M | L | XL |
+|---|---|---|---|---|
+| Unit Attack, Unit Speed | +10% | +15% | +20% | +30% |
+| Unit Defense, every ability boost (Slow, Freeze, Resistant…) | +10% | +20% | +30% | +50% |
+| Research Power | 10 | 20 | 30 | 50 |
+| Starting Money | +300 | +500 | +1,000 | +2,000 |
+
+**Research works differently.** It is not a percentage of anything. battlecatsinfo's
+`unit.mjs` computes recharge as `max(60, cd − research − treasure − combo/10)` frames, and
+the combo term is value × 26.4. So every Research combo takes a **flat** amount off every
+unit's recharge: Sm 0.88 s, M 1.76 s, L 2.64 s, XL 4.4 s. A maxed account already takes 264
+frames (8.8 s) off, so the 2 s floor is close for cheap units.
+
+| Maxed recharge | Sm | M | L | XL |
+|---|---|---|---|---|
+| 3 s | +42% | +50% (floor) | +50% | +50% |
+| 4 s | +28% | +79% | +100% (floor) | +100% |
+| 6 s | +17% | +42% | +79% | +200% (floor) |
+| 10 s | +10% | +21% | +36% | +79% |
+| 30 s | +3% | +6% | +10% | +17% |
+| 97 s (most Ubers) | +1% | +2% | +3% | +5% |
+
+The figures are spawn-rate gains. Research makes 4–10 s walls and attackers spammable, which is
+why it is the backbone of 4-crown spam lineups. It does almost nothing for a meatshield
+already at 2 s or for an Uber carry. Over the 48 units fielded in these lineups, Sm is worth
++11% spawn rate, M +26%, L +42% and XL +65%. Over XSkull's top-rated units, mostly Ubers,
+the same combos are worth +4/10/15/24%. The tier list values Research at 0.8× its
+spawn-rate gain, because on money-bound stages faster recharge goes partly unused.
+
+**What makes a combo meta**, in the order it matters:
+
+1. A big effect on what you field. Research M or L on spam units, or Attack.
+2. Few dead slots. Members you would field anyway make a combo free.
+3. Members that pull double duty. Riceball sits in Cheating Heart? and Pork on Rice.
+
+**The computed tiers, v16.0:**
+
+| Tier | Combo | Effect | Members |
 |---|---|---|---|
-| Cheating Heart? | Research M | Riceball + Vigler | One combo-only slot |
-| Mini-Saurus | Research Sm | Catasaurus + Li'l Mohawk | Both deployable |
-| Biohazard | Research Sm | Mr. + Zombie Cat | Both deployable |
-| Bony Bone | Research Sm | Skelecat + Necro-Dancer | Both deployable |
-| Kimono Champs | Research L | — | Needs Himeyuri, whom you own |
-| Bad Guys | Research L | — | Needs Lasvoss, whom you own |
+| SSS | Cheating Heart? | Research M | Riceball + Vigler |
+| S | Tiny Ancient Hunt | Attack Sm | Jiangshi + Li'l King Dragon |
+| S | Bad Guys | Research L | Schoolbus Nyandam + Radical Cat + Lasvoss |
+| S | Sigh of Relief | Research M | Crazed Dragon + Kaolan Pasalan |
+| A | Kimono Champs | Research L | Vengeful Cat + Awa-Odori Cat + Himeyuri |
+| A | Love Me To Death | Attack Sm | Verbena alone |
+| A | Biohazard, Bony Bone | Research Sm | Mr. + Zombie Cat; Skelecat + Necromancer |
+| A | Bustin' Phantoms | Research Sm | Chunchun Haunters alone |
+| A | Pork on Rice | Defense Sm | Riceball + Kai |
+| A | Land-Air Assault | Attack M | Manic Flying Cat + Diabolosa |
+| A | Brave Cutter | Attack Sm | Li'l Brave + Power Cutter |
+| B | Mini-Saurus | Research Sm | Jurassic Cat + Li'l Mohawk |
+| B | Little Warriors | Defense Sm | Cameraman + Li'l Eraser |
 
-Kimono Champs and Bad Guys each cost three page-1 slots, two of them weak units.
-
-**Attack and defense.**
-
-| Combo | Effect | Members |
-|---|---|---|
-| Tiny Ancient Hunt | Attack Sm | Jiangshi + LKD |
-| Little Warriors | Defense Sm | Cameraman + Li'l Eraser |
-| Going Stones | Defense Sm | Green Shell Cat + Gravi |
-
-All of these use units the lineups want anyway.
+Bad Guys and Kimono Champs carry two weak members each, but Research L is big enough to pay
+for them. Going Stones (Defense Sm) falls to C: Green Shell and Gravi are both mid units.
 
 **Money.**
 - Offshore Accounts plus Itchy Riches come from one Rich Cat III slot: +500 starting money
   and +1 worker level.
-- Cat Transport is Courier plus Mighty Aethur.
+- Cat Transport is Courier plus Mighty Aethur: Worker Cat +2 with a member who is S on its own.
 - Dark Contract (Starting Money L) takes three deployable members plus Vega.
 
 **Trait boosts.** Primal Fear (Resistant M) is Cadaver BearCat, Cat Chief and Ravenous

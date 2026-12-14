@@ -9,7 +9,7 @@ rem   dev all             all three, each in its own window
 rem   dev update          refresh every source and rebuild db\bc.sqlite
 rem   dev rebuild         rebuild from what is already downloaded (no fetch)
 rem   dev plan "<stage>" [--crown N] [--ubers N] [--save SET]
-rem   dev combos [4crown|none] [N]
+rem   dev combos [N]      the top N of the combo tier list
 rem   dev check [set]     evaluate a lineup set (default 4_crown_sol)
 rem   dev render <list>   render a tier list (or --all)
 rem   dev q "SELECT ..."  query the database
@@ -80,7 +80,7 @@ if "%~2"=="" (echo Usage: dev plan "stage name or id" [--crown N] [--ubers N] [-
 exit /b %errorlevel%
 
 :combos
-"%PY%" tools\lineup\combos.py %2 %3
+"%PY%" tools\lineup\combos.py %2
 exit /b %errorlevel%
 
 :check
@@ -194,12 +194,10 @@ goto done
 
 :m_combos
 cls
-set "restr=4crown"
-set /p "restr=  Restriction, 4crown or none [4crown]: "
 set "top=30"
 set /p "top=  How many [30]: "
 echo.
-"%PY%" tools\lineup\combos.py %restr% %top%
+"%PY%" tools\lineup\combos.py %top%
 goto done
 
 :m_check
