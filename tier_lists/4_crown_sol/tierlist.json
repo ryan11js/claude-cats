@@ -47,7 +47,7 @@
           "id": "p9f7e4ce6",
           "unit_id": 148,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -56,7 +56,7 @@
           "id": "p23eba25d",
           "unit_id": 149,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -143,7 +143,7 @@
           "id": "pc021fa97",
           "unit_id": 312,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -176,7 +176,7 @@
           "id": "p14ea0a8b",
           "unit_id": 37,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -185,7 +185,7 @@
           "id": "p70860ab6",
           "unit_id": 46,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -234,6 +234,15 @@
           "standing": 0,
           "dim": null,
           "tag": null
+        },
+        {
+          "id": "p28c541d1",
+          "unit_id": 58,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
         }
       ]
     },
@@ -272,7 +281,7 @@
           "id": "p92e3ab27",
           "unit_id": 41,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -281,7 +290,7 @@
           "id": "pd3b690b8",
           "unit_id": 50,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -290,7 +299,7 @@
           "id": "p63fbc1f6",
           "unit_id": 198,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -299,7 +308,7 @@
           "id": "pa8cb771d",
           "unit_id": 523,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -348,6 +357,15 @@
           "standing": 0,
           "dim": null,
           "tag": null
+        },
+        {
+          "id": "p5cc5abb6",
+          "unit_id": 38,
+          "form": "true",
+          "talents": true,
+          "standing": 0,
+          "dim": null,
+          "tag": null
         }
       ]
     },
@@ -359,7 +377,7 @@
           "id": "p60fc96aa",
           "unit_id": 22,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -368,7 +386,7 @@
           "id": "pfb47b7e1",
           "unit_id": 56,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -377,7 +395,7 @@
           "id": "p5963da76",
           "unit_id": 197,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -386,7 +404,7 @@
           "id": "p472d3995",
           "unit_id": 308,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -410,7 +428,7 @@
           "id": "p6d3e953b",
           "unit_id": 48,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -419,7 +437,7 @@
           "id": "pb4e47d32",
           "unit_id": 51,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -428,7 +446,7 @@
           "id": "p7d36d772",
           "unit_id": 52,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -437,7 +455,7 @@
           "id": "pe86bf034",
           "unit_id": 325,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -452,7 +470,7 @@
           "id": "p48fe8367",
           "unit_id": 376,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -461,7 +479,7 @@
           "id": "p35c22267",
           "unit_id": 47,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -470,7 +488,7 @@
           "id": "pf37251ef",
           "unit_id": 495,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -482,19 +500,10 @@
       "color": "f",
       "items": [
         {
-          "id": "p5cc5abb6",
-          "unit_id": 38,
-          "form": "true",
-          "talents": false,
-          "standing": 0,
-          "dim": null,
-          "tag": null
-        },
-        {
           "id": "peb8093a9",
           "unit_id": 49,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -503,7 +512,7 @@
           "id": "p333ce2cd",
           "unit_id": 55,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -512,16 +521,7 @@
           "id": "p3d05d82a",
           "unit_id": 146,
           "form": "true",
-          "talents": false,
-          "standing": 0,
-          "dim": null,
-          "tag": null
-        },
-        {
-          "id": "p28c541d1",
-          "unit_id": 58,
-          "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -530,7 +530,7 @@
           "id": "p2b71e463",
           "unit_id": 145,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -539,7 +539,7 @@
           "id": "p01199af4",
           "unit_id": 147,
           "form": "true",
-          "talents": false,
+          "talents": true,
           "standing": 0,
           "dim": null,
           "tag": null
@@ -547,5 +547,168 @@
       ]
     }
   ],
-  "units": {}
+  "units": {
+    "25": {
+      "description": {
+        "true": "A rusher with monumental speed and DPS. Explosion doubles his damage and adds pierce, making him the strongest offensive unit allowed in 4-crown. Levels help him least of any Mythic (x1.29 from 30 to 50), so max Explosion first.",
+        "evolved": "A backliner with a 110K nuke every 20 seconds at 450 range. Extremely long foreswing and slow movement. Rated without his True Form."
+      }
+    },
+    "801": {
+      "description": "A super backliner with 600 range and no blindspot, in a restriction where almost nothing else stands that far back. Slows Red and Floating, which bring a major threat to half of SoL 18-49, and outranges nearly all of them. Hits for 59K at Lv50."
+    },
+    "653": {
+      "description": "A Long Distance mid-ranger with the best raw stats after Bahamut, at 135K HP at Lv50. No Relics appear in SoL, so it plays as a generalist: it tanks the short-ranged pushers that dominate these stages while its LD hits past them. Real DPS is about a third of its listed figure."
+    },
+    "613": {
+      "description": "A kamikaze who lands one surge and disappears. Freeze and knockback only touch Relics, so in SoL he is a 30K chipper on a short recharge. His huge HP is irrelevant because he dies when he attacks."
+    },
+    "554": {
+      "description": "A bulky backliner whose surges deal steady damage to everything. Slow and curse only affect Relic and Aku, which never appear in SoL, but 140K HP and generalist surge DPS keep him valuable."
+    },
+    "568": {
+      "description": "A fast rusher with 20K DPS at Lv50 but only 175 range and 49K HP. Her Relic damage does nothing in SoL, so she plays as a weaker Awakened Bahamut."
+    },
+    "622": {
+      "description": "Juggles Traitless with guaranteed knockback, Strong Against and surges. Excellent against R.Ost, Kory, Dober P.D and Rain D., all frequent here. Outranged by Master A., THE SLOTH, Camelle, Mr. Mole and Henry."
+    },
+    "464": {
+      "description": "A Traitless tank with 157K HP at Lv50 and an 80-second recharge. Traitless is the most common threat trait in SoL 18-49, which keeps him busy."
+    },
+    "854": {
+      "description": "A mid-ranged tank against Red, Angel and Alien, which bring a major threat to over half of these stages. 167K HP with weaken and curse at about 60% uptime. Slow, so anything that outranges him gets the first hit."
+    },
+    "728": {
+      "description": "A rapid-hitting rusher who freezes Angels, a major threat in about a fifth of these stages. 149K HP and a weaken conjure make him a solid Angel answer."
+    },
+    "172": {
+      "description": "A 551-range backliner with an unreliable slow and very low damage. Newtone does everything he does, better."
+    },
+    "658": {
+      "description": "A fast, cheap Long Distance striker with Massive Damage against Red, which appear in 45% of SoL stages. Its 250 standing range outranges every common Red here, including Sir Seal, Bore, Pigge, Shy Boy and Berserkory, and its hits land out to 400. About 45K per hit against Red at Lv50, for 690¢ on a 15-second recharge."
+    },
+    "581": {
+      "description": "A 360¢ wall with 540K HP at Lv50 and immunity to freeze, knockback, slow, surge, warp, waves and weaken. It despawns right after its one attack, so it exists to absorb a big hit rather than hold a line. Research combos make it spammable, which is why it sits on page 1 of the early SoL lineup."
+    },
+    "148": {
+      "description": "A rapid-hitting meatshield with 34K HP at Lv50 that takes a fifth of the damage from Angels, who appear in 30% of stages from chapter 18 on. 5.8K DPS is unusually high for 315¢, so it chips while it blocks. Named in 36 of Fandom's SoL stage guides."
+    },
+    "149": {
+      "description": "A cheap 250-range attacker that is Strong against Floating, which appear in 34% of SoL stages and 44% from chapter 18 on. About 19K per hit to Floating at Lv50, and its 2% critical talent gives a stack some reach into Metal. Outranges Shy Boy, Brollow, Pigeon de Sable and the Bun Buns, but not Mooth, The Face or Owlbrow."
+    },
+    "700": {
+      "description": "A Long Distance sniper with Massive Damage against Traitless, who appear in every SoL stage. About 119K per hit to them at Lv50, landing between 250 and 450. Of the common Traitless, only Master A. and Ms. Sign outrange it. Immune to freeze and waves. 960¢ on a 20-second recharge."
+    },
+    "527": {
+      "description": "A 450¢ suicide bomber: a 40K area hit plus a guaranteed level 7 wave that reaches deep into the backline, every 9 seconds. Only 2,700 HP at Lv50, so it dies to almost anything and needs a wall in front. It has no target trait, so it works in any stage."
+    },
+    "312": {
+      "description": "A 400-range area backliner with no target trait, so it works in every stage. Talents add a 40% level 4 mini-wave, surge immunity and a guaranteed survive, for 13K per hit and 29K HP at Lv50. Pricey at 1,500¢ with a 26-second recharge, but the wiki calls it one of the best non-Mythic ranged attackers, and it completes Tiny Ancient Hunt (Attack Sm) with Jiangshi."
+    },
+    "656": {
+      "description": "A 135¢ meatshield on an 8-second recharge that is Resistant to Traitless, taking a fifth of their damage for about 43K effective HP at Lv50. Traitless appear in every SoL stage. It barely attacks, and at speed 4 it is slow to reach the front."
+    },
+    "37": {
+      "description": "The primary meatshield of the SoL lineups. A guaranteed survive lets one deploy block two lethal hits, at 240¢ on a 9-second recharge. Talents add 20% HP and attack, wave and slow resistance, and +10 speed. Completes Tiny Ancient Hunt (Attack Sm) with Li'l King Dragon."
+    },
+    "46": {
+      "description": "A 180-range fighter that attacks every second, with 31K HP at Lv50 and a 12% critical chance with talents, which makes it a Metal answer. Metal appears in 13% of SoL stages, and it outranges Metal Hippoe, Sir Metal Seal and Super Metal Hippoe. Cost Down brings it to 375¢. Completes Mini-Saurus (Research Sm) with Li'l Mohawk."
+    },
+    "697": {
+      "description": "An anti-Zombie striker with Massive Damage and Zombie Killer, about 58K per hit to Zombies at Lv50, plus a chance of a mini-wave. Its 200 range outranges every common SoL Zombie except Zamelle and Lord Gravey. Zombies only appear in chapters 34 to 48, 8% of stages, which limits it. 1,050¢."
+    },
+    "819": {
+      "description": "A 360¢ meatshield that is Resistant to Red and Floating, which between them appear in 59% of SoL stages. About 115K effective HP against them at Lv50, immune to freeze and waves, and fast at speed 25. The wiki notes its recharge is long for a meatshield, so it works best with Research combos."
+    },
+    "452": {
+      "description": "A 105¢ wall that is Insanely Tough against Metal, taking a seventh of their damage for about 123K effective HP at Lv50. Metal appears in 13% of SoL stages, including Sir Metal Seal and Super Metal Hippoe from chapter 34 on. Almost no damage, and a 14-second recharge is long for a meatshield."
+    },
+    "528": {
+      "description": "A spammable anti-Alien fighter: Massive Damage gives about 34K DPS against Aliens at Lv50, on 38K HP with curse and wave immunity, for 600¢ on a 13-second recharge. Aliens appear in 28% of stages from chapter 18 on. Its 165 range only outranges Shibalien, Shibalien Elite and Nimoy Bore; Scissoroo, Imperator Sael and the ranged Aliens hit first."
+    },
+    "531": {
+      "description": "Insane Damage and Zombie Killer against Zombies: about 78K per hit at Lv50, for 660¢ on a 13-second recharge. Its 140 range is short, outranging only Znache, Zoge and Zroco. Zombies only appear in chapters 34 to 48, 8% of stages."
+    },
+    "41": {
+      "description": "A generalist 350-range backliner with no target trait, so it hits everything. With talents, 10K per hit and 19K HP at Lv50, weaken immunity, and an 11-second recharge for 900¢. Fandom's SoL guides name it in 84 stages, more than any unit on this list except Bahamut."
+    },
+    "50": {
+      "description": "A rapid-hitting 250-range slower: 20% chance to slow Floating for 5 seconds, extended to Angels by talents, which also add a 30% weaken. Floating or Angels appear in 62% of stages from chapter 18 on. Outranges the Bun Buns, Shy Boy, Brollow and most melee Angels, but not Mooth, The Face, Owlbrow or Angelic Sleipnir. Very low damage."
+    },
+    "198": {
+      "description": "A 310-range area weakener that targets every trait, Traitless included: every hit weakens to 50% for nearly 7 seconds, longer than its 4.4-second attack cycle. Damage is negligible and its foreswing is slow. The wiki names R.Ost, Bore and Dober P.D as threats it can stall when little else can."
+    },
+    "523": {
+      "description": "An anti-Zombie meatshield that hits back: Resistant against Zombies for about 156K effective HP at Lv50, Zombie Killer, 4.9K DPS, and slow and warp immunity, for 360¢. Zombies only appear in chapters 34 to 48, so it is a specialist pick."
+    },
+    "724": {
+      "description": "A 108K HP wall at Lv50 that effectively never attacks, immune to freeze, knockback, slow, surge, warp and weaken. Like Green Shell Cat it stalls peons for a long time, with less HP and surge immunity in place of wave immunity. 750¢ on a 43-second recharge."
+    },
+    "676": {
+      "description": "A wave-immune anti-Angel striker: Massive Damage gives about 41K per hit against Angels at Lv50, from 290 range. Angels appear in 30% of stages from chapter 18 on. Outranges Gabriel, Angelic Gory, Mr. Angel and Boraphim, but not Angelic Sleipnir, Sunfish Jones or Cala Maria. 660¢."
+    },
+    "324": {
+      "description": "The early-stage staller: 162K HP at Lv50, a single knockback, and immunity to freeze, knockback, slow, warp, waves and weaken, for 720¢. It barely attacks, so it holds peons for a long time while the backline works. 40-second recharge. Completes Going Stones (Defense Sm) with Gravi."
+    },
+    "851": {
+      "description": "A fast 330-range attacker whose Insane Damage targets Relic and Aku, neither of which appears in SoL. That leaves a generalist with 13.5K per two-hit attack and 21K HP at Lv50, curse and surge immunity, and speed 25. 750¢."
+    },
+    "539": {
+      "description": "A Long Distance backliner that is Strong against Dark, which appear in 42% of stages from chapter 18 on. About 12K per hit to Dark at Lv50, reaching out to 475, and immune to surges and waves. Its 325 standing range outranges Gory Dark, Shadow Boxer K, Dark Otter and Bun Bun Black, but not Assassin Bear, Director Kurosawah, Tackey or Le'noir. 900¢."
+    },
+    "22": {
+      "description": "The cheapest meatshield here at 75¢ on an 8-second recharge. Talents add 80% HP, for about 9.7K at Lv50, plus surge immunity and better knockback odds. Very slow at speed 6, so it reaches the front late."
+    },
+    "56": {
+      "description": "A 390-range area attacker with Massive Damage against Floating, extended to Zombies by talents. It outranges every common Floating in SoL, Mooth, The Face and Owlbrow included, for about 19K per hit at Lv50. Fragile at 12K HP and expensive at 1,230¢."
+    },
+    "197": {
+      "description": "A 365-range Alien slower: 50% chance to slow for 5 seconds with talents, which also add a 30% weaken and Zombie targeting. Outranges Shibalien, Nimoy Bore, Scissoroo, Imperator Sael and Ursamajor; Calamary, I.M. Phace and Project A outrange it. Aliens appear in 28% of stages from chapter 18 on. Very low damage."
+    },
+    "308": {
+      "description": "A Zombie freezer that attacks every 0.3 seconds, so its 5% chance to freeze for 4 seconds triggers often. Zombie Killer stops revives. Its 250 range outranges every common SoL Zombie except Zamelle and Lord Gravey. Zombies only appear in chapters 34 to 48, 8% of stages."
+    },
+    "48": {
+      "description": "A 300-range area unit with a 40% chance to knock back Red, outranging every common SoL Red. Talents add a guaranteed survive and wave immunity, with 29K HP at Lv50. Damage is low, so it controls rather than kills. Red appears in 45% of SoL stages."
+    },
+    "51": {
+      "description": "A 240-range area unit with a 40% chance to knock back Floating. Its Relic target talent does nothing in SoL. Outranges the Bun Buns, Shy Boy, Brollow and Pigeon de Sable, but Mooth, The Face and Owlbrow outrange it. Low damage."
+    },
+    "52": {
+      "description": "A 300-range area freezer: 20% chance to freeze Floating for 3 seconds, plus a 30% level 2 wave with talents. Only 12K HP at Lv50. Outranges most Floating peons, but not Mooth, The Face or Owlbrow. Completes Bony Bone (Research Sm) with Skelecat."
+    },
+    "325": {
+      "description": "A 280-range area unit that knocks back Zombies 16% of the time and has Zombie Killer; talents add Alien targeting and a 10% savage blow. 31K HP at Lv50. Zombies only appear in chapters 34 to 48, and the wiki rates it best against slow ones."
+    },
+    "376": {
+      "description": "A 270¢ meatshield that is Strong against Aliens, about 65K effective HP against them at Lv50, immune to slow, warp and weaken, and to curse with talents. Its 120 range is matched or beaten by every common Alien, so it blocks rather than fights. Aliens appear in 28% of stages from chapter 18 on."
+    },
+    "47": {
+      "description": "A sturdy Red fighter: Strong against Red, with 50K HP at Lv50 (about 124K effective against Red) and slow and weaken immunity with talents. Its 140 range is short: it outranges Bore, B.B.Bunny and One Horn, but Sir Seal, Pigge, Shy Boy and Berserkory hit first. 525¢."
+    },
+    "495": {
+      "description": "A 190-range Red specialist with a 30% chance to dodge Red attacks for 2 seconds; talents add a 30% slow and bring it to 39K HP at Lv50. Outranges every common SoL Red except J.K. Bun Bun. Low damage for 540¢."
+    },
+    "38": {
+      "description": "Massive Damage against Aliens: about 24K DPS to them at Lv50, with a 40% knockback talent and Cost Down to 750¢. Aliens appear in 28% of stages from chapter 18 on. Its 200 range outranges Shibalien, Shibalien Elite, Nimoy Bore and Scissoroo, but Imperator Sael, Ursamajor and the ranged Aliens hit first."
+    },
+    "49": {
+      "description": "A 200-range generalist that earns extra money from kills. Talents add Zombie Killer, 20% HP and attack, and Strengthen of up to +150% attack below a third of its health. About 3.1K DPS and 17K HP at Lv50 is modest for 495¢."
+    },
+    "55": {
+      "description": "A 250-range area slower that outranges every common SoL Red: a 20% chance to slow them for 6 seconds with talents, which also add Zombie targeting and up to a 50% survive. Red appears in 45% of SoL stages. Low damage."
+    },
+    "146": {
+      "description": "A 310-range area unit with a 50% chance to knock back Angels; talents add a 30% surge at 400-700 range and wave immunity. Outranges Gabriel, Angelic Gory, Mr. Angel and Boraphim, but not Angelic Sleipnir or Sunfish Jones. Angels appear in 30% of stages from chapter 18 on."
+    },
+    "58": {
+      "description": "Massive Damage against Red, extended to Angels by talents: about 24K DPS to them at Lv50, on 32K HP, for 630¢ on a 13-second recharge. Its 155 range outranges Bore, Pigge, One Horn and Shy Boy, but Sir Seal, St. Pigge, J.K. Bun Bun and Berserkory hit first."
+    },
+    "145": {
+      "description": "A 320-range Dark slower: a 30% chance to slow for 4 seconds, single target. Its Relic target talent does nothing in SoL. Outranges Gory Dark, Shadow Boxer K, Dark Otter and Bun Bun Black, but not Assassin Bear, Director Kurosawah, Tackey or Le'noir. The wiki recommends it mainly against lone Dark bosses."
+    },
+    "147": {
+      "description": "A 345-range area unit with a 50% chance to knock back Dark; talents add knockback immunity and a 20% dodge. Dark appears in 42% of stages from chapter 18 on. Outranges the common Dark brawlers, but not Assassin Bear, Director Kurosawah, Tackey or Le'noir."
+    }
+  }
 }
